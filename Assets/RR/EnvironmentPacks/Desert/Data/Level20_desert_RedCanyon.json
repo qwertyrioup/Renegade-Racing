@@ -1,0 +1,411 @@
+{
+  "schema_version": "rr_custom_environment_level_v2_concept",
+  "level_number": 20,
+  "level_id": "Level20_RedCanyon",
+  "display_name": "Red Canyon Run",
+  "biome": "desert",
+  "difficulty": "hard",
+  "pattern_name": "canyon ridges and dry wash crossings, alternating climb and descent",
+  "design_intent": "Technical sandstone escarpment: successive canyon ridges, two dry washes, careful landings and a short bridge-like traverse.",
+  "status": "DESIGN_ONLY_not_tested_in_Unity",
+  "is_additive_new_scene": true,
+  "target_scene": "Assets/RR/Scenes/Custom/Level20_RedCanyon.unity",
+  "shared_art_root": "Art/desert/",
+  "concept_reference": "References/desert/Desert01_level_concept.png",
+  "terrain": {
+    "ground_type": "dry_sandstone_sand",
+    "track_length_meters_approx": 380,
+    "sample_step_meters_proposed": 0.33,
+    "interpolation_proposed": "monotonic_piecewise_cubic_or_existing_project_spline_with_no_overshoot",
+    "continuous_ground_profile": true,
+    "knots": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 14,
+        "y": 0
+      },
+      {
+        "x": 28,
+        "y": 1.2
+      },
+      {
+        "x": 41,
+        "y": 3.1
+      },
+      {
+        "x": 54,
+        "y": 4.1
+      },
+      {
+        "x": 68,
+        "y": 2.0
+      },
+      {
+        "x": 81,
+        "y": -1.9
+      },
+      {
+        "x": 94,
+        "y": -3.1
+      },
+      {
+        "x": 108,
+        "y": -1.2
+      },
+      {
+        "x": 121,
+        "y": 2.8
+      },
+      {
+        "x": 134,
+        "y": 6.2
+      },
+      {
+        "x": 147,
+        "y": 7.0
+      },
+      {
+        "x": 160,
+        "y": 3.2
+      },
+      {
+        "x": 173,
+        "y": -1.5
+      },
+      {
+        "x": 186,
+        "y": -3.7
+      },
+      {
+        "x": 199,
+        "y": -2.5
+      },
+      {
+        "x": 212,
+        "y": 0.5
+      },
+      {
+        "x": 225,
+        "y": 4.0
+      },
+      {
+        "x": 238,
+        "y": 5.9
+      },
+      {
+        "x": 251,
+        "y": 3.7
+      },
+      {
+        "x": 264,
+        "y": 0.3
+      },
+      {
+        "x": 277,
+        "y": -2.2
+      },
+      {
+        "x": 290,
+        "y": -0.9
+      },
+      {
+        "x": 303,
+        "y": 2.7
+      },
+      {
+        "x": 316,
+        "y": 4.9
+      },
+      {
+        "x": 329,
+        "y": 3.8
+      },
+      {
+        "x": 342,
+        "y": 0.8
+      },
+      {
+        "x": 355,
+        "y": -0.5
+      },
+      {
+        "x": 368,
+        "y": 0
+      },
+      {
+        "x": 380,
+        "y": 0
+      }
+    ],
+    "note": "World unit is assumed to approximate 1 meter only for initial design; Codex must reconcile with current scene/collider scale."
+  },
+  "start": {
+    "x": 8,
+    "spawn_on_terrain_with_vehicle_clearance": true
+  },
+  "finish": {
+    "x": 371,
+    "trigger_only": true
+  },
+  "checkpoints": [
+    {
+      "id": "cp1",
+      "x": 105,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp2",
+      "x": 213,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp3",
+      "x": 320,
+      "activation": "crossing_trigger"
+    }
+  ],
+  "coins": [
+    {
+      "x": 19,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 30,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 43,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 55,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 65,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 78,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 91,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 102,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 113,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 124,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 137,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 150,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 159,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 172,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 186,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 196,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 207,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 220,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 233,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 244,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 256,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 268,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 281,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 292,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 302,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 316,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 326,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 338,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 350,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 364,
+      "height_above_ground_m_proposed": 1.35
+    }
+  ],
+  "course_landmarks": [
+    {
+      "id": "canyon_ridge_one",
+      "from_x": 28,
+      "to_x": 81
+    },
+    {
+      "id": "dry_wash_one",
+      "from_x": 81,
+      "to_x": 108
+    },
+    {
+      "id": "canyon_ridge_two",
+      "from_x": 121,
+      "to_x": 173
+    },
+    {
+      "id": "dry_wash_two",
+      "from_x": 173,
+      "to_x": 199
+    },
+    {
+      "id": "final_switchback",
+      "from_x": 290,
+      "to_x": 355
+    }
+  ],
+  "decorations": [
+    {
+      "asset_id": "rocks",
+      "x": 38,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_fence",
+      "x": 66,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "rocks",
+      "x": 90,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "shrub",
+      "x": 116,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_fence",
+      "x": 151,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "barrel",
+      "x": 183,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "rocks",
+      "x": 207,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "flag_pole",
+      "x": 240,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_fence",
+      "x": 262,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "rocks",
+      "x": 287,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_fence",
+      "x": 326,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "finish_banner",
+      "x": 373,
+      "collision": "none_until_individually_tested"
+    }
+  ],
+  "weather": {
+    "sky": "canyon_haze",
+    "sun": "late_afternoon",
+    "sand_haze": 0.22,
+    "wind_speed": "medium",
+    "parallax_tint": "terracotta"
+  },
+  "puddles": [],
+  "physics_guards": {
+    "no_changes_to_shared_vehicle_code": true,
+    "wet_surface_friction": "not_applicable",
+    "no_invisible_blocking_props": true,
+    "no_collision_gaps_without_tested_vehicle_speeds": true,
+    "rough_track_surface": "art_and_particles_not_wheel_snagging_small_collision_teeth",
+    "no_global_physics_material_changes": true
+  },
+  "rivals": {
+    "reuse_level_1_replays": false,
+    "requires_new_per_level_recordings_or_safe_adaptive_AI": true,
+    "rival_count": "match_existing_game_scaling_only_after_test"
+  },
+  "testing_requirements": [
+    "Avoid airborne landings on the steep cliff descent at x 160–186",
+    "Verify dry wash dips do not trap small-wheel cars",
+    "Vehicle can reach finish with starter car and all available original vehicles",
+    "Real ground collision profile matches visible track edge",
+    "Start, checkpoints, coins and finish trigger once",
+    "No edits to scenes or recorded AI of levels 01–18",
+    "Android device/profile visual and frame-rate test"
+  ]
+}

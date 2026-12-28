@@ -1,0 +1,172 @@
+{
+  "items": [
+    {
+      "id": "morris/rear",
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 286
+    },
+    {
+      "id": "morris/front",
+      "x": 1,
+      "y": 0,
+      "width": 277,
+      "height": 284
+    },
+    {
+      "id": "littlefoot/rear",
+      "x": 18,
+      "y": 2,
+      "width": 438,
+      "height": 434
+    },
+    {
+      "id": "littlefoot/front",
+      "x": 26,
+      "y": 2,
+      "width": 442,
+      "height": 434
+    },
+    {
+      "id": "the_bug/rear",
+      "x": 1,
+      "y": 6,
+      "width": 272,
+      "height": 279
+    },
+    {
+      "id": "the_bug/front",
+      "x": 0,
+      "y": 7,
+      "width": 272,
+      "height": 297
+    },
+    {
+      "id": "mr_whiffy/rear",
+      "x": 5,
+      "y": 5,
+      "width": 268,
+      "height": 272
+    },
+    {
+      "id": "mr_whiffy/front",
+      "x": 0,
+      "y": 5,
+      "width": 272,
+      "height": 291
+    },
+    {
+      "id": "the_duke/rear",
+      "x": 7,
+      "y": 1,
+      "width": 273,
+      "height": 287
+    },
+    {
+      "id": "the_duke/front",
+      "x": 1,
+      "y": 1,
+      "width": 272,
+      "height": 278
+    },
+    {
+      "id": "routemaster/rear",
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 302
+    },
+    {
+      "id": "routemaster/front",
+      "x": 0,
+      "y": 0,
+      "width": 278,
+      "height": 302
+    },
+    {
+      "id": "big_blue/rear",
+      "x": 6,
+      "y": 2,
+      "width": 271,
+      "height": 273
+    },
+    {
+      "id": "big_blue/front",
+      "x": 0,
+      "y": 2,
+      "width": 272,
+      "height": 288
+    },
+    {
+      "id": "bandit/rear",
+      "x": 7,
+      "y": 1,
+      "width": 273,
+      "height": 287
+    },
+    {
+      "id": "bandit/front",
+      "x": 1,
+      "y": 1,
+      "width": 272,
+      "height": 278
+    },
+    {
+      "id": "micro_machine/rear",
+      "x": 9,
+      "y": 9,
+      "width": 263,
+      "height": 268
+    },
+    {
+      "id": "micro_machine/front",
+      "x": 0,
+      "y": 10,
+      "width": 270,
+      "height": 299
+    },
+    {
+      "id": "death_ink/rear",
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 312
+    },
+    {
+      "id": "death_ink/front",
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 309
+    },
+    {
+      "id": "the_delorean/rear",
+      "x": 7,
+      "y": 0,
+      "width": 273,
+      "height": 284
+    },
+    {
+      "id": "the_delorean/front",
+      "x": 0,
+      "y": 0,
+      "width": 273,
+      "height": 288
+    },
+    {
+      "id": "legendary/rear",
+      "x": 0,
+      "y": 0,
+      "width": 273,
+      "height": 296
+    },
+    {
+      "id": "legendary/front",
+      "x": 0,
+      "y": 0,
+      "width": 273,
+      "height": 294
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "id": "desert_fang",
+      "x": 123,
+      "y": 161,
+      "top": 192,
+      "width": 1203,
+      "height": 714
+    },
+    {
+      "id": "crimson_viper",
+      "x": 76,
+      "y": 249,
+      "top": 264,
+      "width": 1297,
+      "height": 499
+    },
+    {
+      "id": "thunder_beast",
+      "x": 46,
+      "y": 159,
+      "top": 212,
+      "width": 1347,
+      "height": 713
+    },
+    {
+      "id": "iron_scorpion",
+      "x": 77,
+      "y": 167,
+      "top": 208,
+      "width": 1256,
+      "height": 653
+    }
+  ]
+}

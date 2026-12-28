@@ -1,0 +1,520 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3095a231fcd183c438602ee83ef3166d, type: 3}
+  m_Name: ModernVehicleVisuals
+  m_EditorClassIdentifier: RR.Frontend::RR.Frontend.ModernVehicleVisualCatalog
+  cars:
+  - id: morris
+    bodyGfx: car2
+    carType: 3
+    width: 1321
+    height: 555
+    rear:
+      x: 226.782
+      y: 525.474
+      radius: 126.015
+    front:
+      x: 1047.06
+      y: 525.534
+      radius: 124.664
+    rearWheel: {fileID: 21300000, guid: eda29dfcd8881664c99a4565676a3921, type: 2}
+    frontWheel: {fileID: 21300000, guid: b1c8c6aac0193d646819e1db864fa5da, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: f5209ae93145a7f48b680644016c4fd8, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 44fd60ce14e12f2469aa7d81182c7fd7, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 4a7fdda6051865742aa9ce993738aa84, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 31ac098b8804b5e44916e62d6c9d5556, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: ba63d346cdd8df646aa81089996c0817, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: a02b943cbe0021a40b75bd4df31bd93e, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: a7a532baee6fc9648aa6f8d4f459838a, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 86928516b1b18454a9111533fbd112ce, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: c24898f7ba1cdb64e8d5e07a589f27ca, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: e7f8faa0325762f4ab96d5547e5f3c81, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: ee2590421dc00404582a2edcc2391e15, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: 2374bbcbdca2370419bc3a760268ce20, type: 3}
+    assemblePreview: 0
+  - id: littlefoot
+    bodyGfx: car5
+    carType: 0
+    width: 1322
+    height: 540
+    rear:
+      x: 310.629
+      y: 542.187
+      radius: 146.685
+    front:
+      x: 991.925
+      y: 555.673
+      radius: 159.72
+    rearWheel: {fileID: 21300000, guid: 87b3adcb96106a44ea2d84337851a821, type: 2}
+    frontWheel: {fileID: 21300000, guid: 7e9a7cd3ebb44bc4a93a6b0adb2b8d6c, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 96f8a3beb9c0803429f0aa35471d7bd7, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: e0d02503c3d53564eb54c6a116c89fba, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 037cc0522e26bc945bebc72cfeb8c6eb, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: aaa342f8d202ef54faec7eb83fe47fa4, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: f108fa36422963546bfe3e4fd102ff2f, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: ffe43c4e0a214cd4f9b9b5232f1454be, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: da4a1160988a93245abb9b4732a6c48e, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 435b86fb8502b6046871fe48041b38aa, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: de226c41fc03871488dd914827737db6, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: ff87460e760f6cc409b7907e5251f838, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 2fa4f5f9e82b1db419b3c99f50e13ffc, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: a9275154b9522eb4092a245bbd2d2b4e, type: 3}
+    assemblePreview: 0
+  - id: the_bug
+    bodyGfx: car1
+    carType: 4
+    width: 960
+    height: 447
+    rear:
+      x: 172.048
+      y: 390.758
+      radius: 84.838
+    front:
+      x: 677.244
+      y: 391.221
+      radius: 78.468
+    rearWheel: {fileID: 21300000, guid: c541d27ba53fcc442965b087c3f3a114, type: 2}
+    frontWheel: {fileID: 21300000, guid: 0dfd1a715ce72b44e8647485ec196af1, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 48e179f749ee00047a0e16945c355957, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 7102b5fe4952c744dbeb82abf488f9fd, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 0738316e160755347a01f981ebfbcb25, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 466b2786251e7224f8072b1ff19d7218, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 597f532fb0442de4fbb14c21494f557a, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: e89f54a0f5b844647a7362c09ac8d21b, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: a76e3e8bf5270544385f8f082e42172e, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: ca48d47f7b00cda4d80998db2458c33e, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: a5a76ec236558454981b3332420abde0, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 0eb02548d1609e7458a783fc72d62037, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: f5dae83555464ee4b8b4f14057edaadc, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: e4c9aaa8ae3e98f4d8c6d91c61b65f4d, type: 3}
+    assemblePreview: 1
+  - id: mr_whiffy
+    bodyGfx: car6
+    carType: 5
+    width: 960
+    height: 549
+    rear:
+      x: 207.822
+      y: 577.239
+      radius: 86.693
+    front:
+      x: 688.419
+      y: 587.458
+      radius: 87.959
+    rearWheel: {fileID: 21300000, guid: 1293910630c3a7a47808094caa78e2c1, type: 2}
+    frontWheel: {fileID: 21300000, guid: ef8d82cbce6e03342adf90688b0f9df4, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 786086bae70dfaa4898aeb68051b3bca, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: a1e81e95ecb0bf546bc596c3da267b85, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 8e84f6b42dd95314b81593785322fb3c, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 0c911adb279556e448f1c11cbd3c6fb4, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 4e410e5b363da1f419252388ced97544, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: 6d74aefb4bf5c3a488c9c03896465bd3, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: 05aa9716addc0d747a2da6724407a5f9, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 927b1f16bb8d3d640bb3acf8e48041df, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: a3ebde3f708ab2f4fb969c4e5b7ccca4, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: e8adc8ddebe3d374884085d8ede456b6, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 916f0639a9b9c5c4092ab608c88dabe8, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: a8fe895d8d424274f9b33918bb30890f, type: 3}
+    assemblePreview: 1
+  - id: the_duke
+    bodyGfx: car4
+    carType: 1
+    width: 960
+    height: 334
+    rear:
+      x: 163.341
+      y: 317.581
+      radius: 94.136
+    front:
+      x: 682.241
+      y: 330.23
+      radius: 94.548
+    rearWheel: {fileID: 21300000, guid: 0d8a55b65c1340b4bbda156cbb120a76, type: 2}
+    frontWheel: {fileID: 21300000, guid: 337b44a5106d53a42844c4925d3226cc, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 4020b46aeaeabdd47b63a8a376852161, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 22131bbd3a894ba4d80541160393d065, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 7f42c104ec43caa4a94c6b91f0a275da, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: caf41adb8deb87d4f81496843c6d21a4, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: f328f9c039b581f4caf3992aa31e098d, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: b7d3ac35fdef4d9438e7a49f02a29de9, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: aad9d75408b0f184bb55ceb93cd5d36a, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 61dcf2b3f8bd76b468499a682bd5c13f, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: aacb9c13ad2c67c46956f07330bd5644, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 8924fef48e7cc5645852f21cc1ba8140, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 52a49a9d97df3a748a27be6c4c20eb1e, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: 4d85f72b9cb7df84798e74b2c73a93cb, type: 3}
+    assemblePreview: 1
+  - id: routemaster
+    bodyGfx: car3
+    carType: 2
+    width: 960
+    height: 504
+    rear:
+      x: 212.112
+      y: 519.353
+      radius: 78.956
+    front:
+      x: 714.733
+      y: 520.679
+      radius: 78.783
+    rearWheel: {fileID: 21300000, guid: 26db6805c46cf3448aa37bb00ebc02fa, type: 2}
+    frontWheel: {fileID: 21300000, guid: 4880ab6023f2105448b925a4713fc00b, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 737251960c26f414396f159bee3e93ff, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 8284f10381d7ba04aafdf5078b5c6059, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: f4d0d53376102b049b7380d50ec1eda1, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 34adc7dcf8510e94781cc3c693a4e9b4, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: fa62d6c9f38746140ac909ecadfad62a, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: eb3d4e79301cdf3499c2decaf2a0aac4, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: 51e8459eedd2e544d9423b1c4245a34d, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 7c8247938b2fdfa47a29166a56af6573, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 56aad930b4c3853429556c6fe4968cbb, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 3945829630263a64598a97e1544a04c1, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: cf9d2eae089cea14fa0481b93e71fc81, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: e827a291b936aaf48ac113878dd14516, type: 3}
+    assemblePreview: 1
+  - id: big_blue
+    bodyGfx: car7
+    carType: 6
+    width: 960
+    height: 418
+    rear:
+      x: 157.234
+      y: 358.108
+      radius: 75.855
+    front:
+      x: 667.766
+      y: 365.46
+      radius: 81.123
+    rearWheel: {fileID: 21300000, guid: 471886898cc0ce843bef6fcdf8a0b5a6, type: 2}
+    frontWheel: {fileID: 21300000, guid: e6807c02cfc247c45b3ed40a3b0e361b, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 5907448dc54261b45aa15b2441a78ee9, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: afac1f5ab0baec241ad1945939d6de6c, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 4d6497ccbcacf3b4299954f7e040afee, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: e541fa46937c9bd4fa2fa24e649e2770, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 3945bf8389127e845a659230975ab80f, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: 99dc3539df8bb9e4fb0f4c8bc14ef9e7, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: ac28ecb1a32b6f84385290290bb4e565, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 9d03755131e6b5c489fb1cb898c784fb, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: a369e86343cf9e14e9810cb27dcaf488, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 10cfb90542833b843942c315a47f1cb2, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 23cc2920b73919c44ad6c8990a214e69, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: 5716189212452ef4d9090f23962fd13e, type: 3}
+    assemblePreview: 1
+  - id: bandit
+    bodyGfx: car8
+    carType: 7
+    width: 960
+    height: 359
+    rear:
+      x: 170.949
+      y: 280.812
+      radius: 74.096
+    front:
+      x: 650.874
+      y: 286.381
+      radius: 76.55
+    rearWheel: {fileID: 21300000, guid: 258dd7c7d3c88ac43b9ff309406984d5, type: 2}
+    frontWheel: {fileID: 21300000, guid: 4557959d487e8e34c884f2a51efba11a, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 6f8b1b8cd0ae0704a94ad8d687d081da, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 756609f35d63b06468ccb372acbe3231, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: c70527999c465024abde57f2e512edf3, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 4a8818cc8a68d124f95a949af630ecb4, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: b2668651ca9839642a52a21bfdab3b6d, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: cf6e3b111c5c7864d93f08fe061ace5a, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: a49809285e3609f4f9becc82c6511e04, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 23fcbf8da62d27f4f8d18059e4af3df8, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 19e8d683c974aae47acc252af4100ab4, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 5cb6175e8f2606e4b8cec882152d80cf, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 957275bcb98b6d44fac1db8a045d7e17, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: 67f2f322305859049af86405067c2410, type: 3}
+    assemblePreview: 1
+  - id: micro_machine
+    bodyGfx: car10
+    carType: 9
+    width: 960
+    height: 548
+    rear:
+      x: 177.529
+      y: 485.681
+      radius: 100.145
+    front:
+      x: 696.576
+      y: 485.76
+      radius: 96.775
+    rearWheel: {fileID: 21300000, guid: aa5124f9d695a7d408944e91a590ff61, type: 2}
+    frontWheel: {fileID: 21300000, guid: 826e5dfb0de454d4885adbbc4178abdd, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 34fa2f7bf6e133948aafd29c2a11d5f3, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 008ae5fad6d33514a9c497b5f929e985, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 0287bd936dd059245af5ec2508c1e562, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 5b6ab0bdd6bdde44997cedc458f227fe, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: f07f30a1773deb14aa1f03db771a1e3b, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: b223fcd03413fc24aac381f22186e0b1, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: 96dd5f5e2648aa14a903f2a01c3fb44e, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 33334982a45fc9047ae17af0a5415c33, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 6a3815904e6142546aca90fd047c30a9, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 75e53c8efc5d63342bd7200732970993, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 3a666c673d22bc848a28ca2bec950ebe, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: b6a30a112469fac4f90061cf0b287a03, type: 3}
+    assemblePreview: 1
+  - id: death_ink
+    bodyGfx: car11
+    carType: 10
+    width: 960
+    height: 469
+    rear:
+      x: 175.572
+      y: 429.542
+      radius: 100.066
+    front:
+      x: 666.687
+      y: 424.28
+      radius: 96.449
+    rearWheel: {fileID: 21300000, guid: a6a5c79baf1812541aea712e4be855a8, type: 2}
+    frontWheel: {fileID: 21300000, guid: bea620d2ab0bb9444b98dffb912d232e, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: b6dae77a97e15464cb8c0c138f70daf1, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 96a4a09ade4c3ab4ebbb390a1621ab7d, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 2bdf0b9f64ec63843b6a8d0443f0a7c1, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: f65477f74262651418e0b42447445e70, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: d9faff424c68f954885ffb85a8569896, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: b33b2bb83e04ed14da2dca7daa17558f, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: b0d0b2582fdaad24dbc2831175795ec7, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 3eec8675442366e4282dae1a0b67019b, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 8df9f0acdebf3e14b894b13ecc1c35b6, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: f58b957556c52ad46825109576115c62, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 842857544297a8f4aa6e6b43aa4453c3, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: 56ae7e9b82b51c0418d3355451c81c3f, type: 3}
+    assemblePreview: 1
+  - id: the_delorean
+    bodyGfx: car9
+    carType: 8
+    width: 960
+    height: 347
+    rear:
+      x: 153.851
+      y: 310.54
+      radius: 93.171
+    front:
+      x: 671.111
+      y: 318.743
+      radius: 89.532
+    rearWheel: {fileID: 21300000, guid: 74d4b7ba4feae3e40a10aaa253188dbf, type: 2}
+    frontWheel: {fileID: 21300000, guid: 299ed0f2e03e9204ab5f7ceec30b7d0e, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 124612cc841258647b01f3f7ae5dba15, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: f116478d46103014896e84ca1d43263b, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: d791049c696fd824f9e983cd2842989a, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 7fe520f27012c5740911c1bb222c4d4f, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 005381a926a5a3741a42f27e10754c35, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: af9b4510353d3f44eb00137e8cfd7c54, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: 49bf9855b2dc68245b9c511667022b3b, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 99a8ddf9729f39b42b1b8f337a8f8260, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: c044503de7694114da1f646246999e57, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 42e5a26550bc92548959948e34d182e0, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: 02a1a6e09dfdabd479dbbece7598ccc0, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: b508aa41157e68748914aa88e926056a, type: 3}
+    assemblePreview: 1
+  - id: legendary
+    bodyGfx: car12
+    carType: 11
+    width: 960
+    height: 344
+    rear:
+      x: 180.339
+      y: 270.449
+      radius: 81.17
+    front:
+      x: 699.482
+      y: 280.155
+      radius: 88.201
+    rearWheel: {fileID: 21300000, guid: b9eb12ea723606e4e8d1a6b7908148fa, type: 2}
+    frontWheel: {fileID: 21300000, guid: 4a652e9b18f7fd04e941a8004b7c4569, type: 2}
+    bodies:
+    - key: default
+      sprite: {fileID: 21300000, guid: 41c482f77b38d4c4abdce34de605b0d1, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: 3a087489d5a272648bbb406004e395a9, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 5365a40b50dc20340b8736d09ef5844f, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 201ba0be43266304abcdfd75ef4fa911, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: dc1408032d9bae040be3874522ea1619, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: c24bdec4f64cb8349b299a6d74bcc397, type: 3}
+    previews:
+    - key: default
+      sprite: {fileID: 21300000, guid: 06d81f4a118dcb5489ad02296e332fd6, type: 3}
+    - key: shadow
+      sprite: {fileID: 21300000, guid: de0fb1a7323fc654fa43d2c10e184551, type: 3}
+    - key: frost
+      sprite: {fileID: 21300000, guid: 36371e8d23472e849939f7241bb7b0b8, type: 3}
+    - key: flame
+      sprite: {fileID: 21300000, guid: 0b04c95c010b3a8459ef5b0636405100, type: 3}
+    - key: gold
+      sprite: {fileID: 21300000, guid: b4fa974ffdf90724e8bb76372f2543fe, type: 3}
+    - key: neon
+      sprite: {fileID: 21300000, guid: 0f47bb9bf059b184ba412a6a8e09fc90, type: 3}
+    assemblePreview: 1
+  bodyMaterial: {fileID: 2100000, guid: 3aa1608cdb92b334e88df65cc136d5e2, type: 2}

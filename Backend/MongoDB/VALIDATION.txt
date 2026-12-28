@@ -1,0 +1,6 @@
+Static checks passed against the Unity garage catalog and GarageAssets.
+The validator, defaults and example contain exactly 18 car flags, 108 catalog skin flags and 20 additional original paint flags.
+Morris and its default skin are the only unlocked flags in the defaults. Starting credits is zero.
+The mock document has all required fields, with credits encoded as a BSON long and timestamps as Extended JSON dates.
+The mongosh collection script passed a JavaScript syntax check.
+Live Atlas verification passed on crazyrace_dev.users. MongoDB rejected a negative credits value and a string in a boolean skin flag. The Example Player document was accepted and read back with zero credits and the expected ownership flags.

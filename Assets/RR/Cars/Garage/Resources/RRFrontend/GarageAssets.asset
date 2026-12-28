@@ -1,0 +1,1290 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1553643a853a1b4894d0bc861ceceed, type: 3}
+  m_Name: GarageAssets
+  m_EditorClassIdentifier: RR.Frontend::RR.Frontend.GarageAssets
+  font: {fileID: 12800000, guid: 5cc6a30e804122446bb8bbb8ed5550a8, type: 3}
+  titleFont: {fileID: 11400000, guid: ada75119fd28b494a82514cb434f52c4, type: 2}
+  bodyFont: {fileID: 11400000, guid: ada75119fd28b494a82514cb434f52c4, type: 2}
+  coinIcon: {fileID: 21300000, guid: 4b4a0481632b82d44ab64e9fbc7d5a1a, type: 2}
+  equippedIcon: {fileID: 21300000, guid: 8d3180369fdc3bc4faea76e21d2c616d, type: 3}
+  buttonFace: {fileID: 21300000, guid: a37e2b08204b0e44bb447cea327b0476, type: 3}
+  garageWall: {fileID: 2800000, guid: eba8e22d518547a89663a134369812fd, type: 3}
+  blueBackdrop: {fileID: 21300000, guid: 0874712359637ec4b986a4afeb08763b, type: 3}
+  carCard: {fileID: 21300000, guid: 007e5fc85f462f24899a637f308d57be, type: 3}
+  selectedCard: {fileID: 21300000, guid: f16f21b14989dd34dbdcd962eb327bb3, type: 3}
+  greenBuy: {fileID: 21300000, guid: ffdb350fc668ecf41b588266330787cf, type: 3}
+  statGradient: {fileID: 21300000, guid: bb1dfa879b7d95042b2b22dbff4ff43e, type: 3}
+  originalLogo: {fileID: 21300000, guid: dfa598f89e729364d880aa444c0cf553, type: 3}
+  raceFlag: {fileID: 21300000, guid: b0eaf3473c9ea294cad247b763a8e575, type: 3}
+  detailPanel: {fileID: 21300000, guid: a10b2a5297066ea4896b6b65d689edaf, type: 3}
+  titleMusic: {fileID: 8300000, guid: 91e379c9866538949b13a9b75a9945e3, type: 3}
+  cars:
+  - id: morris
+    description: A comfortable car to drive with average top speed and acceleration
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: 9801a972cac93e04fa85ffcf0214e3ee, type: 3}
+    rearWheel: {fileID: 21300000, guid: 6afdd1363937b4644be2f099986d4ba9, type: 3}
+    frontWheel: {fileID: 21300000, guid: 6afdd1363937b4644be2f099986d4ba9, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: 1297a9b626925a5479f4cdd4cfbf2fea, type: 3}
+    - key: original_paint_03
+      sprite: {fileID: 21300000, guid: 59141c73cbeface40bef1b313b293232, type: 3}
+    - key: original_paint_04
+      sprite: {fileID: 21300000, guid: 978b65da8ebcbf847ab840ba51423cc2, type: 3}
+    racePrefab: {fileID: 495883188976845167, guid: 46e582746da85a54ebfaa47bf1f411bc, type: 3}
+    configuration:
+      statsTurbo: 7
+      name: morris
+      bodyGfx: car2
+      backWheelGfx: wheel4
+      frontWheelGfx: wheel4
+      width: 110
+      height: 38
+      backX: 9.8
+      backY: 29
+      frontX: 82.8
+      frontY: 29
+      backRadius: 10
+      frontRadius: 10
+      velocity: 11.4
+      maxVelocity: 27
+      jumpPower: 13
+      angularVelocity: 220
+      suspensionFrequency: 20
+      suspensionDamping: 0.01
+      brakeMultiplier: 1.5
+      wheelFriction: 1
+      bodyDensity: 0.1
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.25
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 6
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.8
+      angularVelocityMax: 6.5
+      angularVelocityWheelCollisionMultiplier: 99
+      frontWheelieAngleMax: 0.1
+      backWheelieAngleMax: 0.5
+      gripMultiplier: 0.05
+      engineSoundVelocityMultiplier: 0.04
+      vertices:
+      - {x: -0.54, y: -0.05}
+      - {x: -0.15, y: 0.19}
+      - {x: 0.55, y: -0.05}
+      - {x: 0.46, y: -0.19}
+      - {x: -0.43, y: -0.19}
+  - id: littlefoot
+    description: Giant wheels make it good over rough terrain, and it can do front and back wheelies
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: 509150ec2cc7a9b4489d9b857330f02b, type: 3}
+    rearWheel: {fileID: 21300000, guid: eaacb6f565bd3814f92a819b48eda201, type: 3}
+    frontWheel: {fileID: 21300000, guid: eaacb6f565bd3814f92a819b48eda201, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: 4edab10f3ecb41349af0c457fb2cb089, type: 3}
+    - key: original_paint_03
+      sprite: {fileID: 21300000, guid: f8c25e0af015e6940a8b26c82d14e7b9, type: 3}
+    racePrefab: {fileID: 9075565885891234280, guid: 1669a8d0fd5315a40b115257ce9b1a87, type: 3}
+    configuration:
+      statsTurbo: 7
+      name: littlefoot
+      bodyGfx: car5
+      backWheelGfx: wheel5
+      frontWheelGfx: wheel5
+      width: 180
+      height: 70
+      backX: 8
+      backY: 58
+      frontX: 122
+      frontY: 58
+      backRadius: 30
+      frontRadius: 30
+      velocity: 24
+      maxVelocity: 27
+      jumpPower: 23
+      angularVelocity: 700
+      suspensionFrequency: 14
+      suspensionDamping: 0.01
+      brakeMultiplier: 1.7
+      wheelFriction: 1
+      bodyDensity: 0.07
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 8
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.7
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 12
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.9
+      angularVelocityMax: 7
+      angularVelocityWheelCollisionMultiplier: 350
+      frontWheelieAngleMax: 0.6
+      backWheelieAngleMax: 0.5
+      gripMultiplier: 0.06
+      engineSoundVelocityMultiplier: 0.065
+      vertices:
+      - {x: -0.9, y: 0.1}
+      - {x: 0.16, y: 0.31}
+      - {x: 0.9, y: 0.05}
+      - {x: 0.74, y: -0.13}
+      - {x: -0.7, y: -0.13}
+  - id: the_bug
+    description: Great all round car that can also do front wheelies. Yeeeehaaaaaw
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: 41ae5c43c0c00b74bb73fbe272463bdf, type: 3}
+    rearWheel: {fileID: 21300000, guid: 908dae0f5ac73db4f9f6b7ab5f789e00, type: 3}
+    frontWheel: {fileID: 21300000, guid: 908dae0f5ac73db4f9f6b7ab5f789e00, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: f90ee7e3c67f14a438f65867e5d4dd4b, type: 3}
+    - key: original_paint_03
+      sprite: {fileID: 21300000, guid: ce420cf1863f131459aa5699b88d53dc, type: 3}
+    racePrefab: {fileID: 4223839233102538372, guid: c7297546bda3d65438f7074e12718418, type: 3}
+    configuration:
+      statsTurbo: 6
+      name: the bug
+      bodyGfx: car1
+      backWheelGfx: wheel6
+      frontWheelGfx: wheel6
+      width: 145
+      height: 48
+      backX: 17
+      backY: 33
+      frontX: 109
+      frontY: 33
+      backRadius: 14
+      frontRadius: 14
+      velocity: 12.3
+      maxVelocity: 27.8
+      jumpPower: 13
+      angularVelocity: 465
+      suspensionFrequency: 20
+      suspensionDamping: 0.01
+      brakeMultiplier: 1
+      wheelFriction: 1
+      bodyDensity: 0.1
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.25
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 5
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.8
+      angularVelocityMax: 8
+      angularVelocityWheelCollisionMultiplier: 150
+      frontWheelieAngleMax: 0.7
+      backWheelieAngleMax: 0.7
+      gripMultiplier: 0.08
+      engineSoundVelocityMultiplier: 0.05
+      vertices:
+      - {x: -0.715, y: -0.04}
+      - {x: -0.085, y: 0.24}
+      - {x: 0.725, y: -0.04}
+      - {x: 0.575, y: -0.2}
+      - {x: -0.525, y: -0.2}
+  - id: mr_whiffy
+    description: Great little vehicle... for selling ice cream
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: 82ed6b53878dc5b4d8c44f1fbfe280e0, type: 3}
+    rearWheel: {fileID: 21300000, guid: c395a7d199ed9cb4c9c7860b1913880d, type: 3}
+    frontWheel: {fileID: 21300000, guid: c395a7d199ed9cb4c9c7860b1913880d, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: 748b5ed2de24b6f419fcf892e1ae86bc, type: 3}
+    racePrefab: {fileID: 6629109067420893655, guid: 8caf33e805f956941ab696e9c1362388, type: 3}
+    configuration:
+      statsTurbo: 8
+      name: mr whiffy
+      bodyGfx: car6
+      backWheelGfx: wheel1
+      frontWheelGfx: wheel1
+      width: 170
+      height: 80
+      backX: 17.5
+      backY: 65
+      frontX: 125
+      frontY: 65
+      backRadius: 14
+      frontRadius: 14
+      velocity: 11.1
+      maxVelocity: 26.8
+      jumpPower: 10
+      angularVelocity: 360
+      suspensionFrequency: 18
+      suspensionDamping: 0.01
+      brakeMultiplier: 1.35
+      wheelFriction: 1
+      bodyDensity: 0.03
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.7
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 4
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.9
+      angularVelocityMax: 40
+      angularVelocityWheelCollisionMultiplier: 300
+      frontWheelieAngleMax: 0.1
+      backWheelieAngleMax: 0.1
+      gripMultiplier: 0.04
+      engineSoundVelocityMultiplier: 0.025
+      vertices:
+      - {x: -0.76, y: 0.36}
+      - {x: -0.51, y: 0.74}
+      - {x: 0.33, y: 0.36}
+      - {x: 0.79, y: -0.2}
+      - {x: 0.61, y: -0.36}
+      - {x: -0.6, y: -0.36}
+      - {x: -0.81, y: -0.2}
+  - id: the_duke
+    description: Speedy car that loves flat terrain, not very good for stunts
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: ccdeee3292402cd4fa66cd4311693518, type: 3}
+    rearWheel: {fileID: 21300000, guid: b571e39c02e97dd4a8f0c8e071c0dfe3, type: 3}
+    frontWheel: {fileID: 21300000, guid: b571e39c02e97dd4a8f0c8e071c0dfe3, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: 757593c5030be03438a6b8c837d74df5, type: 3}
+    - key: original_paint_03
+      sprite: {fileID: 21300000, guid: 33d7ca6fe5077354bbfd2ec6245ef092, type: 3}
+    racePrefab: {fileID: 6578568000585423910, guid: 0bc6cbea297268e4c8f0b21e6f710489, type: 3}
+    configuration:
+      statsTurbo: 4
+      name: the duke
+      bodyGfx: car4
+      backWheelGfx: wheel2
+      frontWheelGfx: wheel2
+      width: 189
+      height: 43
+      backX: 33
+      backY: 29
+      frontX: 139.5
+      frontY: 29
+      backRadius: 14
+      frontRadius: 14
+      velocity: 15
+      maxVelocity: 28.9
+      jumpPower: 10
+      angularVelocity: 400
+      suspensionFrequency: 17
+      suspensionDamping: 0.01
+      brakeMultiplier: 1.1
+      wheelFriction: 1
+      bodyDensity: 0.1
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.4
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 8
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.8
+      angularVelocityMax: 40
+      angularVelocityWheelCollisionMultiplier: 180
+      frontWheelieAngleMax: 0.1
+      backWheelieAngleMax: 0.5
+      gripMultiplier: 0.005
+      engineSoundVelocityMultiplier: 0.035
+      vertices:
+      - {x: -0.945, y: 0.035}
+      - {x: -0.045, y: 0.215}
+      - {x: 0.935, y: -0.005}
+      - {x: 0.635, y: -0.185}
+      - {x: -0.535, y: -0.185}
+  - id: routemaster
+    description: It's a Bus... use only when needed as it will struggle to get around most levels
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: 5c35f798c5a59f44495b625333b7aa05, type: 3}
+    rearWheel: {fileID: 21300000, guid: cb22d3d038a9fd641a12e17d23968cb5, type: 3}
+    frontWheel: {fileID: 21300000, guid: cb22d3d038a9fd641a12e17d23968cb5, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: c24891379613539489a3b95f1d4eebd7, type: 3}
+    racePrefab: {fileID: 8467638720938622902, guid: f91cae44e07347246babce65b84e04e6, type: 3}
+    configuration:
+      statsTurbo: 7
+      name: routemaster
+      bodyGfx: car3
+      backWheelGfx: wheel9
+      frontWheelGfx: wheel9
+      width: 260
+      height: 128
+      backX: 53
+      backY: 100
+      frontX: 209
+      frontY: 100
+      backRadius: 21
+      frontRadius: 21
+      velocity: 8
+      maxVelocity: 26.3
+      jumpPower: 13
+      angularVelocity: 420
+      suspensionFrequency: 18
+      suspensionDamping: 0.01
+      brakeMultiplier: 2
+      wheelFriction: 1
+      bodyDensity: 0.01
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 0.8
+      bodyAngularDampingWheelCollisionMultiplier: 0.4
+      airResistance: 2.7
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 8
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.9
+      angularVelocityMax: 40
+      angularVelocityWheelCollisionMultiplier: 240
+      frontWheelieAngleMax: 0.1
+      backWheelieAngleMax: 0.3
+      gripMultiplier: 0.04
+      engineSoundVelocityMultiplier: 0.03
+      vertices:
+      - {x: -1.14, y: 0.56}
+      - {x: 1.12, y: 0.56}
+      - {x: 1.23, y: -0.56}
+      - {x: -1.2, y: -0.56}
+  - id: big_blue
+    description: It's got cop shocks, cop tyres, cop brakes, cop engine. Very fast car with lots of turbo. Cigarette lighter needs fixing
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: 0da0902e69dd39c479c8387f01340ae3, type: 3}
+    rearWheel: {fileID: 21300000, guid: 908dae0f5ac73db4f9f6b7ab5f789e00, type: 3}
+    frontWheel: {fileID: 21300000, guid: 908dae0f5ac73db4f9f6b7ab5f789e00, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: 0cea2cd252823194e93168ba85a5dc7a, type: 3}
+    racePrefab: {fileID: 351263272300621222, guid: 75f99f79ed5759940817718766fef926, type: 3}
+    configuration:
+      statsTurbo: 8
+      name: big blue
+      bodyGfx: car7
+      backWheelGfx: wheel6
+      frontWheelGfx: wheel6
+      width: 185
+      height: 46
+      backX: 36
+      backY: 31.5
+      frontX: 142
+      frontY: 31.5
+      backRadius: 13
+      frontRadius: 13
+      velocity: 15.6
+      maxVelocity: 29.1
+      jumpPower: 9
+      angularVelocity: 420
+      suspensionFrequency: 17
+      suspensionDamping: 0.01
+      brakeMultiplier: 1.4
+      wheelFriction: 1
+      bodyDensity: 0.1
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.4
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 5
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.8
+      angularVelocityMax: 40
+      angularVelocityWheelCollisionMultiplier: 150
+      frontWheelieAngleMax: 0.1
+      backWheelieAngleMax: 0.5
+      gripMultiplier: 0.005
+      engineSoundVelocityMultiplier: 0.05
+      vertices:
+      - {x: -0.885, y: -0.01}
+      - {x: -0.015, y: 0.23}
+      - {x: 0.895, y: -0.05}
+      - {x: 0.695, y: -0.21}
+      - {x: -0.485, y: -0.21}
+  - id: bandit
+    description: Has a complete lack of respect for the law. And an amazing top speed
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: ea26955a3b8145a44b437bd6dfc93bd6, type: 3}
+    rearWheel: {fileID: 21300000, guid: dcbdeb6257e6eff439e34bd7934a7f6b, type: 3}
+    frontWheel: {fileID: 21300000, guid: dcbdeb6257e6eff439e34bd7934a7f6b, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: 7f685ca134fed424995fedf0bc48ea76, type: 3}
+    - key: original_paint_03
+      sprite: {fileID: 21300000, guid: 9e726a8198996d2478441ea488d465c8, type: 3}
+    racePrefab: {fileID: 1731823201264819888, guid: 1ff7955ed57099a4d8338ad0210da1b9, type: 3}
+    configuration:
+      statsTurbo: 6
+      name: bandit
+      bodyGfx: car8
+      backWheelGfx: wheel7
+      frontWheelGfx: wheel7
+      width: 184
+      height: 40
+      backX: 28
+      backY: 22
+      frontX: 128
+      frontY: 22
+      backRadius: 14
+      frontRadius: 14
+      velocity: 18
+      maxVelocity: 29.4
+      jumpPower: 13
+      angularVelocity: 720
+      suspensionFrequency: 20
+      suspensionDamping: 0.01
+      brakeMultiplier: 2
+      wheelFriction: 1
+      bodyDensity: 0.1
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.25
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 5
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.8
+      angularVelocityMax: 40
+      angularVelocityWheelCollisionMultiplier: 120
+      frontWheelieAngleMax: 0.1
+      backWheelieAngleMax: 0.7
+      gripMultiplier: 0.08
+      engineSoundVelocityMultiplier: 0.03
+      vertices:
+      - {x: -0.91, y: 0.02}
+      - {x: -0.12, y: 0.2}
+      - {x: 0.8, y: 0.03}
+      - {x: 0.82, y: -0.08}
+      - {x: 0.58, y: -0.18}
+      - {x: -0.56, y: -0.18}
+      - {x: -0.91, y: -0.08}
+  - id: micro_machine
+    description: Very agile car with a very fast spin speed. Unable to do front wheelies
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: 552920e54b462604588fe95020ad4dd4, type: 3}
+    rearWheel: {fileID: 21300000, guid: c395a7d199ed9cb4c9c7860b1913880d, type: 3}
+    frontWheel: {fileID: 21300000, guid: c395a7d199ed9cb4c9c7860b1913880d, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: 4c13fb91484e0ab41abc4ba9cbca3682, type: 3}
+    - key: original_paint_03
+      sprite: {fileID: 21300000, guid: ff5efb4ac4866164bbe2fa484a6d552d, type: 3}
+    racePrefab: {fileID: 1476799768783839684, guid: 76c2caca4be30a74881c3d24310d1e02, type: 3}
+    configuration:
+      statsTurbo: 6
+      name: micro machine
+      bodyGfx: car10
+      backWheelGfx: wheel1
+      frontWheelGfx: wheel1
+      width: 90
+      height: 45
+      backX: 2.2
+      backY: 31.5
+      frontX: 65.7
+      frontY: 31.5
+      backRadius: 11
+      frontRadius: 11
+      velocity: 12.6
+      maxVelocity: 27.9
+      jumpPower: 15
+      angularVelocity: 280
+      suspensionFrequency: 20
+      suspensionDamping: 0.01
+      brakeMultiplier: 1.5
+      wheelFriction: 1
+      bodyDensity: 0.1
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.25
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 6
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.8
+      angularVelocityMax: 40
+      angularVelocityWheelCollisionMultiplier: 100
+      frontWheelieAngleMax: 0.1
+      backWheelieAngleMax: 0.45
+      gripMultiplier: 0.05
+      engineSoundVelocityMultiplier: 0.045
+      vertices:
+      - {x: -0.47, y: -0.065}
+      - {x: -0.33, y: 0.215}
+      - {x: 0.11, y: 0.205}
+      - {x: 0.43, y: -0.075}
+      - {x: 0.37, y: -0.215}
+      - {x: -0.35, y: -0.215}
+  - id: death_ink
+    description: The ultimate wheelie machine
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: 5935b223fa58345449269eefb2590069, type: 3}
+    rearWheel: {fileID: 21300000, guid: 57faa5d662ae6554abce748c15b527c7, type: 3}
+    frontWheel: {fileID: 21300000, guid: 57faa5d662ae6554abce748c15b527c7, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: 001ee5548cc975b4eb8a4c092d27eaa5, type: 3}
+    racePrefab: {fileID: 1557705346611893878, guid: 38c3d22eb8ac9cb4fb00e3315da21898, type: 3}
+    configuration:
+      statsTurbo: 6
+      name: death ink
+      bodyGfx: car11
+      backWheelGfx: wheel3
+      frontWheelGfx: wheel3
+      width: 178
+      height: 68
+      backX: -8
+      backY: 55
+      frontX: 114
+      frontY: 55
+      backRadius: 36
+      frontRadius: 36
+      velocity: 24
+      maxVelocity: 28
+      jumpPower: 21
+      angularVelocity: 1200
+      suspensionFrequency: 16
+      suspensionDamping: 0.01
+      brakeMultiplier: 1.7
+      wheelFriction: 1
+      bodyDensity: 0.07
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 8
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.7
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 10
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.9
+      angularVelocityMax: 40
+      angularVelocityWheelCollisionMultiplier: 400
+      frontWheelieAngleMax: 0.8
+      backWheelieAngleMax: 0.6
+      gripMultiplier: 0.1
+      engineSoundVelocityMultiplier: 0.065
+      vertices:
+      - {x: -0.93, y: -0.04}
+      - {x: -0.73, y: 0.32}
+      - {x: -0.03, y: 0.32}
+      - {x: 0.87, y: 0.04}
+      - {x: 0.83, y: -0.14}
+  - id: the_delorean
+    description: So fast it feels like you can time travel, and a spin speed of 1.21 jigawatts
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: e4fb6529189a4484d8b40d17968c2d23, type: 3}
+    rearWheel: {fileID: 21300000, guid: b571e39c02e97dd4a8f0c8e071c0dfe3, type: 3}
+    frontWheel: {fileID: 21300000, guid: b571e39c02e97dd4a8f0c8e071c0dfe3, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: a5ceea2bd002e224790090e68c8e6c5f, type: 3}
+    racePrefab: {fileID: 642542797127898683, guid: 15cf117a8ac059a4ea7136797525c7b1, type: 3}
+    configuration:
+      statsTurbo: 7
+      name: the delorean
+      bodyGfx: car9
+      backWheelGfx: wheel2
+      frontWheelGfx: wheel2
+      width: 150
+      height: 40
+      backX: 18.5
+      backY: 25
+      frontX: 104.8
+      frontY: 25
+      backRadius: 14
+      frontRadius: 14
+      velocity: 19.5
+      maxVelocity: 29.8
+      jumpPower: 14
+      angularVelocity: 495
+      suspensionFrequency: 20
+      suspensionDamping: 0.01
+      brakeMultiplier: 1.9
+      wheelFriction: 1
+      bodyDensity: 0.1
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.25
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 4
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.8
+      oneWheelMultiplier: 0.8
+      angularVelocityMax: 40
+      angularVelocityWheelCollisionMultiplier: 120
+      frontWheelieAngleMax: 0.2
+      backWheelieAngleMax: 0.65
+      gripMultiplier: 0.085
+      engineSoundVelocityMultiplier: 0.04
+      vertices:
+      - {x: -0.72, y: 0.1}
+      - {x: -0.05, y: 0.15}
+      - {x: 0.73, y: -0.02}
+      - {x: 0.5, y: -0.2}
+      - {x: -0.45, y: -0.2}
+  - id: legendary
+    description: The ultimate driving machine!
+    previewIncludesWheels: 0
+    qualityNote: 
+    body: {fileID: 21300000, guid: ca94fe09964bc0240b51663b363b185c, type: 3}
+    rearWheel: {fileID: 21300000, guid: fe4bdff98c291694aad84639b22582e2, type: 3}
+    frontWheel: {fileID: 21300000, guid: fe4bdff98c291694aad84639b22582e2, type: 3}
+    originalPaints:
+    - key: original_paint_02
+      sprite: {fileID: 21300000, guid: ae67e5fb96c1e444e83f67b72b6b7f71, type: 3}
+    - key: original_paint_03
+      sprite: {fileID: 21300000, guid: b805b8e2cddcd294a95de8b95e8e7d11, type: 3}
+    racePrefab: {fileID: 876097659826546161, guid: 6f8c1d0062010c045ac163f53868355c, type: 3}
+    configuration:
+      statsTurbo: 10
+      name: legendary
+      bodyGfx: car12
+      backWheelGfx: wheel8
+      frontWheelGfx: wheel8
+      width: 158
+      height: 40
+      backX: 11.1
+      backY: 19
+      frontX: 110.5
+      frontY: 19
+      backRadius: 15
+      frontRadius: 15
+      velocity: 21
+      maxVelocity: 30
+      jumpPower: 16
+      angularVelocity: 720
+      suspensionFrequency: 20
+      suspensionDamping: 0.01
+      brakeMultiplier: 1.9
+      wheelFriction: 1
+      bodyDensity: 0.1
+      bodyFriction: 2
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 1
+      bodyAngularDampingWheelCollisionMultiplier: 0.6
+      airResistance: 2.25
+      backWheelDensity: 0.05
+      frontWheelDensity: 0.05
+      axilRadius: 4
+      suspensionDepth: 4
+      wheelAngularDamping: 0.25
+      wheelFreeWheelAngularDamping: 5
+      reverseMultiplier: 0.85
+      oneWheelMultiplier: 0.9
+      angularVelocityMax: 40
+      angularVelocityWheelCollisionMultiplier: 120
+      frontWheelieAngleMax: 0.6
+      backWheelieAngleMax: 0.6
+      gripMultiplier: 0.15
+      engineSoundVelocityMultiplier: 0.03
+      vertices:
+      - {x: -0.79, y: 0.1}
+      - {x: -0.09, y: 0.2}
+      - {x: 0.73, y: -0.04}
+      - {x: 0.51, y: -0.18}
+      - {x: -0.59, y: -0.18}
+  - id: desert_fang
+    description: Handling and stable landings
+    previewIncludesWheels: 1
+    qualityNote: Provisionally approved v5 assembled illustration. Gameplay staging review; not production approval.
+    body: {fileID: 21300000, guid: d7b6f4f33e7f039498eabf88f36953b4, type: 2}
+    rearWheel: {fileID: 0}
+    frontWheel: {fileID: 0}
+    originalPaints: []
+    racePrefab: {fileID: 0}
+    configuration:
+      statsTurbo: 0
+      name: 
+      bodyGfx: 
+      backWheelGfx: 
+      frontWheelGfx: 
+      width: 0
+      height: 0
+      backX: 0
+      backY: 0
+      frontX: 0
+      frontY: 0
+      backRadius: 0
+      frontRadius: 0
+      velocity: 0
+      maxVelocity: 0
+      jumpPower: 0
+      angularVelocity: 0
+      suspensionFrequency: 0
+      suspensionDamping: 0
+      brakeMultiplier: 0
+      wheelFriction: 0
+      bodyDensity: 0
+      bodyFriction: 0
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 0
+      bodyAngularDampingWheelCollisionMultiplier: 0
+      airResistance: 0
+      backWheelDensity: 0
+      frontWheelDensity: 0
+      axilRadius: 0
+      suspensionDepth: 0
+      wheelAngularDamping: 0
+      wheelFreeWheelAngularDamping: 0
+      reverseMultiplier: 0
+      oneWheelMultiplier: 0
+      angularVelocityMax: 0
+      angularVelocityWheelCollisionMultiplier: 0
+      frontWheelieAngleMax: 0
+      backWheelieAngleMax: 0
+      gripMultiplier: 0
+      engineSoundVelocityMultiplier: 0
+      vertices: []
+  - id: crimson_viper
+    description: High top speed
+    previewIncludesWheels: 1
+    qualityNote: Provisionally approved v5 assembled illustration. Gameplay staging review; not production approval.
+    body: {fileID: 21300000, guid: 0aed3129441372545982140be83fe11b, type: 2}
+    rearWheel: {fileID: 0}
+    frontWheel: {fileID: 0}
+    originalPaints: []
+    racePrefab: {fileID: 0}
+    configuration:
+      statsTurbo: 0
+      name: 
+      bodyGfx: 
+      backWheelGfx: 
+      frontWheelGfx: 
+      width: 0
+      height: 0
+      backX: 0
+      backY: 0
+      frontX: 0
+      frontY: 0
+      backRadius: 0
+      frontRadius: 0
+      velocity: 0
+      maxVelocity: 0
+      jumpPower: 0
+      angularVelocity: 0
+      suspensionFrequency: 0
+      suspensionDamping: 0
+      brakeMultiplier: 0
+      wheelFriction: 0
+      bodyDensity: 0
+      bodyFriction: 0
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 0
+      bodyAngularDampingWheelCollisionMultiplier: 0
+      airResistance: 0
+      backWheelDensity: 0
+      frontWheelDensity: 0
+      axilRadius: 0
+      suspensionDepth: 0
+      wheelAngularDamping: 0
+      wheelFreeWheelAngularDamping: 0
+      reverseMultiplier: 0
+      oneWheelMultiplier: 0
+      angularVelocityMax: 0
+      angularVelocityWheelCollisionMultiplier: 0
+      frontWheelieAngleMax: 0
+      backWheelieAngleMax: 0
+      gripMultiplier: 0
+      engineSoundVelocityMultiplier: 0
+      vertices: []
+  - id: thunder_beast
+    description: Ramming power
+    previewIncludesWheels: 1
+    qualityNote: Provisionally approved v5 assembled illustration. Gameplay staging review; not production approval.
+    body: {fileID: 21300000, guid: 9284199caf6a98145973fd7682daeb0e, type: 2}
+    rearWheel: {fileID: 0}
+    frontWheel: {fileID: 0}
+    originalPaints: []
+    racePrefab: {fileID: 0}
+    configuration:
+      statsTurbo: 0
+      name: 
+      bodyGfx: 
+      backWheelGfx: 
+      frontWheelGfx: 
+      width: 0
+      height: 0
+      backX: 0
+      backY: 0
+      frontX: 0
+      frontY: 0
+      backRadius: 0
+      frontRadius: 0
+      velocity: 0
+      maxVelocity: 0
+      jumpPower: 0
+      angularVelocity: 0
+      suspensionFrequency: 0
+      suspensionDamping: 0
+      brakeMultiplier: 0
+      wheelFriction: 0
+      bodyDensity: 0
+      bodyFriction: 0
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 0
+      bodyAngularDampingWheelCollisionMultiplier: 0
+      airResistance: 0
+      backWheelDensity: 0
+      frontWheelDensity: 0
+      axilRadius: 0
+      suspensionDepth: 0
+      wheelAngularDamping: 0
+      wheelFreeWheelAngularDamping: 0
+      reverseMultiplier: 0
+      oneWheelMultiplier: 0
+      angularVelocityMax: 0
+      angularVelocityWheelCollisionMultiplier: 0
+      frontWheelieAngleMax: 0
+      backWheelieAngleMax: 0
+      gripMultiplier: 0
+      engineSoundVelocityMultiplier: 0
+      vertices: []
+  - id: iron_scorpion
+    description: High durability
+    previewIncludesWheels: 1
+    qualityNote: Provisionally approved v5 assembled illustration. Gameplay staging review; not production approval.
+    body: {fileID: 21300000, guid: 6129760ad170a8745808de3c430144d5, type: 2}
+    rearWheel: {fileID: 0}
+    frontWheel: {fileID: 0}
+    originalPaints: []
+    racePrefab: {fileID: 0}
+    configuration:
+      statsTurbo: 0
+      name: 
+      bodyGfx: 
+      backWheelGfx: 
+      frontWheelGfx: 
+      width: 0
+      height: 0
+      backX: 0
+      backY: 0
+      frontX: 0
+      frontY: 0
+      backRadius: 0
+      frontRadius: 0
+      velocity: 0
+      maxVelocity: 0
+      jumpPower: 0
+      angularVelocity: 0
+      suspensionFrequency: 0
+      suspensionDamping: 0
+      brakeMultiplier: 0
+      wheelFriction: 0
+      bodyDensity: 0
+      bodyFriction: 0
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 0
+      bodyAngularDampingWheelCollisionMultiplier: 0
+      airResistance: 0
+      backWheelDensity: 0
+      frontWheelDensity: 0
+      axilRadius: 0
+      suspensionDepth: 0
+      wheelAngularDamping: 0
+      wheelFreeWheelAngularDamping: 0
+      reverseMultiplier: 0
+      oneWheelMultiplier: 0
+      angularVelocityMax: 0
+      angularVelocityWheelCollisionMultiplier: 0
+      frontWheelieAngleMax: 0
+      backWheelieAngleMax: 0
+      gripMultiplier: 0
+      engineSoundVelocityMultiplier: 0
+      vertices: []
+  - id: titan_crusher
+    description: Excellent pushing power
+    previewIncludesWheels: 1
+    qualityNote: New v5 garage illustration; visual-only wheels, race rig not supplied
+    body: {fileID: 21300000, guid: fd36d958ceca9594c89ddce97c23d3f8, type: 2}
+    rearWheel: {fileID: 0}
+    frontWheel: {fileID: 0}
+    originalPaints: []
+    racePrefab: {fileID: 0}
+    configuration:
+      statsTurbo: 0
+      name: 
+      bodyGfx: 
+      backWheelGfx: 
+      frontWheelGfx: 
+      width: 0
+      height: 0
+      backX: 0
+      backY: 0
+      frontX: 0
+      frontY: 0
+      backRadius: 0
+      frontRadius: 0
+      velocity: 0
+      maxVelocity: 0
+      jumpPower: 0
+      angularVelocity: 0
+      suspensionFrequency: 0
+      suspensionDamping: 0
+      brakeMultiplier: 0
+      wheelFriction: 0
+      bodyDensity: 0
+      bodyFriction: 0
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 0
+      bodyAngularDampingWheelCollisionMultiplier: 0
+      airResistance: 0
+      backWheelDensity: 0
+      frontWheelDensity: 0
+      axilRadius: 0
+      suspensionDepth: 0
+      wheelAngularDamping: 0
+      wheelFreeWheelAngularDamping: 0
+      reverseMultiplier: 0
+      oneWheelMultiplier: 0
+      angularVelocityMax: 0
+      angularVelocityWheelCollisionMultiplier: 0
+      frontWheelieAngleMax: 0
+      backWheelieAngleMax: 0
+      gripMultiplier: 0
+      engineSoundVelocityMultiplier: 0
+      vertices: []
+  - id: skybreaker
+    description: Strong turbo acceleration
+    previewIncludesWheels: 1
+    qualityNote: New v5 garage illustration; visual-only wheels, race rig not supplied
+    body: {fileID: 21300000, guid: 6230eaddfe04cc74096929d7e291256a, type: 2}
+    rearWheel: {fileID: 0}
+    frontWheel: {fileID: 0}
+    originalPaints: []
+    racePrefab: {fileID: 0}
+    configuration:
+      statsTurbo: 0
+      name: 
+      bodyGfx: 
+      backWheelGfx: 
+      frontWheelGfx: 
+      width: 0
+      height: 0
+      backX: 0
+      backY: 0
+      frontX: 0
+      frontY: 0
+      backRadius: 0
+      frontRadius: 0
+      velocity: 0
+      maxVelocity: 0
+      jumpPower: 0
+      angularVelocity: 0
+      suspensionFrequency: 0
+      suspensionDamping: 0
+      brakeMultiplier: 0
+      wheelFriction: 0
+      bodyDensity: 0
+      bodyFriction: 0
+      bodyFrictionWheelCollision: 0
+      bodyAngularDamping: 0
+      bodyAngularDampingWheelCollisionMultiplier: 0
+      airResistance: 0
+      backWheelDensity: 0
+      frontWheelDensity: 0
+      axilRadius: 0
+      suspensionDepth: 0
+      wheelAngularDamping: 0
+      wheelFreeWheelAngularDamping: 0
+      reverseMultiplier: 0
+      oneWheelMultiplier: 0
+      angularVelocityMax: 0
+      angularVelocityWheelCollisionMultiplier: 0
+      frontWheelieAngleMax: 0
+      backWheelieAngleMax: 0
+      gripMultiplier: 0
+      engineSoundVelocityMultiplier: 0
+      vertices: []
+  skins:
+  - key: desert_fang:default
+    sprite: {fileID: 21300000, guid: d7b6f4f33e7f039498eabf88f36953b4, type: 2}
+  - key: desert_fang:dune_shadow
+    sprite: {fileID: 21300000, guid: 9c2d445405d91d248a80c3a6f9c7fd71, type: 2}
+  - key: desert_fang:oasis_rush
+    sprite: {fileID: 21300000, guid: 11968c7d2b142f249b6e05eb28e724ad, type: 2}
+  - key: desert_fang:sandstorm_fury
+    sprite: {fileID: 21300000, guid: 4898fc974bdb5ce42b940c2bc7bd3d29, type: 2}
+  - key: desert_fang:golden_predator
+    sprite: {fileID: 21300000, guid: 63fc48bc4c61ec64ba83110ca608ce1e, type: 2}
+  - key: desert_fang:desert_mirage
+    sprite: {fileID: 21300000, guid: ead806cdbb64c8c4cbec159572c5fb0a, type: 2}
+  - key: crimson_viper:default
+    sprite: {fileID: 21300000, guid: 0aed3129441372545982140be83fe11b, type: 2}
+  - key: crimson_viper:midnight_viper
+    sprite: {fileID: 21300000, guid: 9d956c474874ae048bfb2a65e2329122, type: 2}
+  - key: crimson_viper:arctic_fang
+    sprite: {fileID: 21300000, guid: 003b594e655739d44b4ebcf15c2e2843, type: 2}
+  - key: crimson_viper:toxic_strike
+    sprite: {fileID: 21300000, guid: b9c47c04da7143948b0d48313ec6f104, type: 2}
+  - key: crimson_viper:royal_crimson
+    sprite: {fileID: 21300000, guid: 86f40f5023f28e54e80a3b0f1f585031, type: 2}
+  - key: crimson_viper:plasma_serpent
+    sprite: {fileID: 21300000, guid: bec27663aecec6941a25bf57874a4cc0, type: 2}
+  - key: thunder_beast:default
+    sprite: {fileID: 21300000, guid: 9284199caf6a98145973fd7682daeb0e, type: 2}
+  - key: thunder_beast:blackout_beast
+    sprite: {fileID: 21300000, guid: 12a32e1ee0755a54aaec5deb907d3dae, type: 2}
+  - key: thunder_beast:frozen_thunder
+    sprite: {fileID: 21300000, guid: bfd9f09b114daa34597ed4877afd496a, type: 2}
+  - key: thunder_beast:molten_thunder
+    sprite: {fileID: 21300000, guid: c3eb5e7c56c6bfa47b282ac6f2d339de, type: 2}
+  - key: thunder_beast:golden_titan
+    sprite: {fileID: 21300000, guid: 385cd8bcaa664974ca39401487a4a79c, type: 2}
+  - key: thunder_beast:volt_overdrive
+    sprite: {fileID: 21300000, guid: 5a8788e0974a74a4e9d74ece5b2c4784, type: 2}
+  - key: iron_scorpion:default
+    sprite: {fileID: 21300000, guid: 6129760ad170a8745808de3c430144d5, type: 2}
+  - key: iron_scorpion:black_scorpion
+    sprite: {fileID: 21300000, guid: fb4aab4ab8eec7844b82018e3b0696ca, type: 2}
+  - key: iron_scorpion:arctic_armor
+    sprite: {fileID: 21300000, guid: 5c71ee22cf116924792346e60c9b1dc7, type: 2}
+  - key: iron_scorpion:venom_strike
+    sprite: {fileID: 21300000, guid: 2a5a6d3a71e6fc34690382b4027ee0b4, type: 2}
+  - key: iron_scorpion:royal_scorpion
+    sprite: {fileID: 21300000, guid: 2393f7b5d598bee4294f5e2c8408c0a4, type: 2}
+  - key: iron_scorpion:plasma_armor
+    sprite: {fileID: 21300000, guid: 4f4838d314100194cb3903d5f764653e, type: 2}
+  - key: titan_crusher:default
+    sprite: {fileID: 21300000, guid: 99e01aa6849fcc149b0d25bcf042db24, type: 2}
+  - key: titan_crusher:night_siege
+    sprite: {fileID: 21300000, guid: 6de2d7785dac99b4881e73cfa7380d84, type: 2}
+  - key: titan_crusher:arctic_siege
+    sprite: {fileID: 21300000, guid: c33adc2c886064240a1677bdaea31fdb, type: 2}
+  - key: titan_crusher:lava_crusher
+    sprite: {fileID: 21300000, guid: 44ce45f88e0b93b49bdb53508f60571c, type: 2}
+  - key: titan_crusher:royal_fortress
+    sprite: {fileID: 21300000, guid: 3a6ad46945e5a664da7c68c6e4dc2f79, type: 2}
+  - key: titan_crusher:toxic_fortress
+    sprite: {fileID: 21300000, guid: 0274c0e46cd4e05449a7b31c2dac491c, type: 2}
+  - key: skybreaker:default
+    sprite: {fileID: 21300000, guid: 3db65e7cedaacbe4789ec89f11ad19ab, type: 2}
+  - key: skybreaker:night_rocket
+    sprite: {fileID: 21300000, guid: 37aace1082f3b6347a51c9393a63cb15, type: 2}
+  - key: skybreaker:glacier_thruster
+    sprite: {fileID: 21300000, guid: 0195312c13f10cf4c8749dd7eff503b1, type: 2}
+  - key: skybreaker:inferno_launch
+    sprite: {fileID: 21300000, guid: ed964199394b9c24ba414c410cd6b373, type: 2}
+  - key: skybreaker:golden_launch
+    sprite: {fileID: 21300000, guid: 823f884c1cae9414ba84f4ddb3cbaf78, type: 2}
+  - key: skybreaker:nebula_rocket
+    sprite: {fileID: 21300000, guid: ec6c462757d6e454bbb59d261441de4b, type: 2}
+  garagePreviews:
+  - key: morris:default
+    sprite: {fileID: 21300000, guid: a7a532baee6fc9648aa6f8d4f459838a, type: 3}
+  - key: morris:shadow
+    sprite: {fileID: 21300000, guid: 86928516b1b18454a9111533fbd112ce, type: 3}
+  - key: morris:frost
+    sprite: {fileID: 21300000, guid: c24898f7ba1cdb64e8d5e07a589f27ca, type: 3}
+  - key: morris:flame
+    sprite: {fileID: 21300000, guid: e7f8faa0325762f4ab96d5547e5f3c81, type: 3}
+  - key: morris:gold
+    sprite: {fileID: 21300000, guid: ee2590421dc00404582a2edcc2391e15, type: 3}
+  - key: morris:neon
+    sprite: {fileID: 21300000, guid: 2374bbcbdca2370419bc3a760268ce20, type: 3}
+  - key: littlefoot:default
+    sprite: {fileID: 21300000, guid: da4a1160988a93245abb9b4732a6c48e, type: 3}
+  - key: littlefoot:shadow
+    sprite: {fileID: 21300000, guid: 435b86fb8502b6046871fe48041b38aa, type: 3}
+  - key: littlefoot:frost
+    sprite: {fileID: 21300000, guid: de226c41fc03871488dd914827737db6, type: 3}
+  - key: littlefoot:flame
+    sprite: {fileID: 21300000, guid: ff87460e760f6cc409b7907e5251f838, type: 3}
+  - key: littlefoot:gold
+    sprite: {fileID: 21300000, guid: 2fa4f5f9e82b1db419b3c99f50e13ffc, type: 3}
+  - key: littlefoot:neon
+    sprite: {fileID: 21300000, guid: a9275154b9522eb4092a245bbd2d2b4e, type: 3}
+  - key: the_bug:default
+    sprite: {fileID: 21300000, guid: 48e179f749ee00047a0e16945c355957, type: 3}
+  - key: the_bug:shadow
+    sprite: {fileID: 21300000, guid: 7102b5fe4952c744dbeb82abf488f9fd, type: 3}
+  - key: the_bug:frost
+    sprite: {fileID: 21300000, guid: 0738316e160755347a01f981ebfbcb25, type: 3}
+  - key: the_bug:flame
+    sprite: {fileID: 21300000, guid: 466b2786251e7224f8072b1ff19d7218, type: 3}
+  - key: the_bug:gold
+    sprite: {fileID: 21300000, guid: 597f532fb0442de4fbb14c21494f557a, type: 3}
+  - key: the_bug:neon
+    sprite: {fileID: 21300000, guid: e89f54a0f5b844647a7362c09ac8d21b, type: 3}
+  - key: mr_whiffy:default
+    sprite: {fileID: 21300000, guid: 786086bae70dfaa4898aeb68051b3bca, type: 3}
+  - key: mr_whiffy:shadow
+    sprite: {fileID: 21300000, guid: a1e81e95ecb0bf546bc596c3da267b85, type: 3}
+  - key: mr_whiffy:frost
+    sprite: {fileID: 21300000, guid: 8e84f6b42dd95314b81593785322fb3c, type: 3}
+  - key: mr_whiffy:flame
+    sprite: {fileID: 21300000, guid: 0c911adb279556e448f1c11cbd3c6fb4, type: 3}
+  - key: mr_whiffy:gold
+    sprite: {fileID: 21300000, guid: 4e410e5b363da1f419252388ced97544, type: 3}
+  - key: mr_whiffy:neon
+    sprite: {fileID: 21300000, guid: 6d74aefb4bf5c3a488c9c03896465bd3, type: 3}
+  - key: the_duke:default
+    sprite: {fileID: 21300000, guid: 4020b46aeaeabdd47b63a8a376852161, type: 3}
+  - key: the_duke:shadow
+    sprite: {fileID: 21300000, guid: 22131bbd3a894ba4d80541160393d065, type: 3}
+  - key: the_duke:frost
+    sprite: {fileID: 21300000, guid: 7f42c104ec43caa4a94c6b91f0a275da, type: 3}
+  - key: the_duke:flame
+    sprite: {fileID: 21300000, guid: caf41adb8deb87d4f81496843c6d21a4, type: 3}
+  - key: the_duke:gold
+    sprite: {fileID: 21300000, guid: f328f9c039b581f4caf3992aa31e098d, type: 3}
+  - key: the_duke:neon
+    sprite: {fileID: 21300000, guid: b7d3ac35fdef4d9438e7a49f02a29de9, type: 3}
+  - key: routemaster:default
+    sprite: {fileID: 21300000, guid: 737251960c26f414396f159bee3e93ff, type: 3}
+  - key: routemaster:shadow
+    sprite: {fileID: 21300000, guid: 8284f10381d7ba04aafdf5078b5c6059, type: 3}
+  - key: routemaster:frost
+    sprite: {fileID: 21300000, guid: f4d0d53376102b049b7380d50ec1eda1, type: 3}
+  - key: routemaster:flame
+    sprite: {fileID: 21300000, guid: 34adc7dcf8510e94781cc3c693a4e9b4, type: 3}
+  - key: routemaster:gold
+    sprite: {fileID: 21300000, guid: fa62d6c9f38746140ac909ecadfad62a, type: 3}
+  - key: routemaster:neon
+    sprite: {fileID: 21300000, guid: eb3d4e79301cdf3499c2decaf2a0aac4, type: 3}
+  - key: big_blue:default
+    sprite: {fileID: 21300000, guid: 5907448dc54261b45aa15b2441a78ee9, type: 3}
+  - key: big_blue:shadow
+    sprite: {fileID: 21300000, guid: afac1f5ab0baec241ad1945939d6de6c, type: 3}
+  - key: big_blue:frost
+    sprite: {fileID: 21300000, guid: 4d6497ccbcacf3b4299954f7e040afee, type: 3}
+  - key: big_blue:flame
+    sprite: {fileID: 21300000, guid: e541fa46937c9bd4fa2fa24e649e2770, type: 3}
+  - key: big_blue:gold
+    sprite: {fileID: 21300000, guid: 3945bf8389127e845a659230975ab80f, type: 3}
+  - key: big_blue:neon
+    sprite: {fileID: 21300000, guid: 99dc3539df8bb9e4fb0f4c8bc14ef9e7, type: 3}
+  - key: bandit:default
+    sprite: {fileID: 21300000, guid: 6f8b1b8cd0ae0704a94ad8d687d081da, type: 3}
+  - key: bandit:shadow
+    sprite: {fileID: 21300000, guid: 756609f35d63b06468ccb372acbe3231, type: 3}
+  - key: bandit:frost
+    sprite: {fileID: 21300000, guid: c70527999c465024abde57f2e512edf3, type: 3}
+  - key: bandit:flame
+    sprite: {fileID: 21300000, guid: 4a8818cc8a68d124f95a949af630ecb4, type: 3}
+  - key: bandit:gold
+    sprite: {fileID: 21300000, guid: b2668651ca9839642a52a21bfdab3b6d, type: 3}
+  - key: bandit:neon
+    sprite: {fileID: 21300000, guid: cf6e3b111c5c7864d93f08fe061ace5a, type: 3}
+  - key: micro_machine:default
+    sprite: {fileID: 21300000, guid: 34fa2f7bf6e133948aafd29c2a11d5f3, type: 3}
+  - key: micro_machine:shadow
+    sprite: {fileID: 21300000, guid: 008ae5fad6d33514a9c497b5f929e985, type: 3}
+  - key: micro_machine:frost
+    sprite: {fileID: 21300000, guid: 0287bd936dd059245af5ec2508c1e562, type: 3}
+  - key: micro_machine:flame
+    sprite: {fileID: 21300000, guid: 5b6ab0bdd6bdde44997cedc458f227fe, type: 3}
+  - key: micro_machine:gold
+    sprite: {fileID: 21300000, guid: f07f30a1773deb14aa1f03db771a1e3b, type: 3}
+  - key: micro_machine:neon
+    sprite: {fileID: 21300000, guid: b223fcd03413fc24aac381f22186e0b1, type: 3}
+  - key: death_ink:default
+    sprite: {fileID: 21300000, guid: b6dae77a97e15464cb8c0c138f70daf1, type: 3}
+  - key: death_ink:shadow
+    sprite: {fileID: 21300000, guid: 96a4a09ade4c3ab4ebbb390a1621ab7d, type: 3}
+  - key: death_ink:frost
+    sprite: {fileID: 21300000, guid: 2bdf0b9f64ec63843b6a8d0443f0a7c1, type: 3}
+  - key: death_ink:flame
+    sprite: {fileID: 21300000, guid: f65477f74262651418e0b42447445e70, type: 3}
+  - key: death_ink:gold
+    sprite: {fileID: 21300000, guid: d9faff424c68f954885ffb85a8569896, type: 3}
+  - key: death_ink:neon
+    sprite: {fileID: 21300000, guid: b33b2bb83e04ed14da2dca7daa17558f, type: 3}
+  - key: the_delorean:default
+    sprite: {fileID: 21300000, guid: 124612cc841258647b01f3f7ae5dba15, type: 3}
+  - key: the_delorean:shadow
+    sprite: {fileID: 21300000, guid: f116478d46103014896e84ca1d43263b, type: 3}
+  - key: the_delorean:frost
+    sprite: {fileID: 21300000, guid: d791049c696fd824f9e983cd2842989a, type: 3}
+  - key: the_delorean:flame
+    sprite: {fileID: 21300000, guid: 7fe520f27012c5740911c1bb222c4d4f, type: 3}
+  - key: the_delorean:gold
+    sprite: {fileID: 21300000, guid: 005381a926a5a3741a42f27e10754c35, type: 3}
+  - key: the_delorean:neon
+    sprite: {fileID: 21300000, guid: af9b4510353d3f44eb00137e8cfd7c54, type: 3}
+  - key: legendary:default
+    sprite: {fileID: 21300000, guid: 41c482f77b38d4c4abdce34de605b0d1, type: 3}
+  - key: legendary:shadow
+    sprite: {fileID: 21300000, guid: 3a087489d5a272648bbb406004e395a9, type: 3}
+  - key: legendary:frost
+    sprite: {fileID: 21300000, guid: 5365a40b50dc20340b8736d09ef5844f, type: 3}
+  - key: legendary:flame
+    sprite: {fileID: 21300000, guid: 201ba0be43266304abcdfd75ef4fa911, type: 3}
+  - key: legendary:gold
+    sprite: {fileID: 21300000, guid: dc1408032d9bae040be3874522ea1619, type: 3}
+  - key: legendary:neon
+    sprite: {fileID: 21300000, guid: c24bdec4f64cb8349b299a6d74bcc397, type: 3}
+  modernVisuals: {fileID: 11400000, guid: d0d44ff288796b341be9969dd7703175, type: 2}

@@ -1,0 +1,4 @@
+{
+    "name": "RenegadeRacing",
+    "references": ["Unity.InputSystem"]
+}

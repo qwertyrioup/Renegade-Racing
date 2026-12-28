@@ -1,0 +1,642 @@
+{
+  "source": "ThunderRidge_AssetSheet.png",
+  "extracted": [
+    {
+      "id": "storm_mountains",
+      "source_box": [
+        0,
+        0,
+        1214,
+        217
+      ],
+      "size": [
+        1214,
+        217
+      ]
+    },
+    {
+      "id": "storm_cloud",
+      "source_box": [
+        1085,
+        0,
+        1311,
+        106
+      ],
+      "size": [
+        226,
+        106
+      ]
+    },
+    {
+      "id": "storm_cloud_wide",
+      "source_box": [
+        1300,
+        0,
+        1536,
+        106
+      ],
+      "size": [
+        236,
+        106
+      ]
+    },
+    {
+      "id": "rain_streaks",
+      "source_box": [
+        1219,
+        114,
+        1532,
+        205
+      ],
+      "size": [
+        313,
+        91
+      ]
+    },
+    {
+      "id": "ground_flat",
+      "source_box": [
+        5,
+        250,
+        146,
+        331
+      ],
+      "size": [
+        141,
+        81
+      ]
+    },
+    {
+      "id": "ground_puddle",
+      "source_box": [
+        156,
+        251,
+        293,
+        331
+      ],
+      "size": [
+        137,
+        80
+      ]
+    },
+    {
+      "id": "ground_ruts",
+      "source_box": [
+        300,
+        252,
+        436,
+        331
+      ],
+      "size": [
+        136,
+        79
+      ]
+    },
+    {
+      "id": "ground_slope",
+      "source_box": [
+        440,
+        241,
+        572,
+        331
+      ],
+      "size": [
+        132,
+        90
+      ]
+    },
+    {
+      "id": "ground_rise",
+      "source_box": [
+        578,
+        214,
+        762,
+        331
+      ],
+      "size": [
+        184,
+        117
+      ]
+    },
+    {
+      "id": "ground_bowl",
+      "source_box": [
+        772,
+        233,
+        964,
+        331
+      ],
+      "size": [
+        192,
+        98
+      ]
+    },
+    {
+      "id": "ground_peak",
+      "source_box": [
+        970,
+        212,
+        1111,
+        331
+      ],
+      "size": [
+        141,
+        119
+      ]
+    },
+    {
+      "id": "ground_flat_wide",
+      "source_box": [
+        1119,
+        260,
+        1272,
+        331
+      ],
+      "size": [
+        153,
+        71
+      ]
+    },
+    {
+      "id": "ground_long_rise",
+      "source_box": [
+        1280,
+        214,
+        1530,
+        331
+      ],
+      "size": [
+        250,
+        117
+      ]
+    },
+    {
+      "id": "cliff_rock",
+      "source_box": [
+        5,
+        351,
+        189,
+        433
+      ],
+      "size": [
+        184,
+        82
+      ]
+    },
+    {
+      "id": "cliff_mud",
+      "source_box": [
+        197,
+        351,
+        373,
+        433
+      ],
+      "size": [
+        176,
+        82
+      ]
+    },
+    {
+      "id": "wood_ramp",
+      "source_box": [
+        385,
+        346,
+        577,
+        435
+      ],
+      "size": [
+        192,
+        89
+      ]
+    },
+    {
+      "id": "wood_bridge_rise",
+      "source_box": [
+        588,
+        346,
+        803,
+        435
+      ],
+      "size": [
+        215,
+        89
+      ]
+    },
+    {
+      "id": "wood_bridge",
+      "source_box": [
+        835,
+        348,
+        1089,
+        435
+      ],
+      "size": [
+        254,
+        87
+      ]
+    },
+    {
+      "id": "rope_bridge",
+      "source_box": [
+        1112,
+        344,
+        1339,
+        435
+      ],
+      "size": [
+        227,
+        91
+      ]
+    },
+    {
+      "id": "wood_ramp_steep",
+      "source_box": [
+        1354,
+        345,
+        1529,
+        435
+      ],
+      "size": [
+        175,
+        90
+      ]
+    },
+    {
+      "id": "rocks_large",
+      "source_box": [
+        9,
+        457,
+        183,
+        538
+      ],
+      "size": [
+        174,
+        81
+      ]
+    },
+    {
+      "id": "rocks_medium",
+      "source_box": [
+        189,
+        478,
+        295,
+        538
+      ],
+      "size": [
+        106,
+        60
+      ]
+    },
+    {
+      "id": "rocks_small",
+      "source_box": [
+        154,
+        552,
+        233,
+        599
+      ],
+      "size": [
+        79,
+        47
+      ]
+    },
+    {
+      "id": "pine_large",
+      "source_box": [
+        331,
+        436,
+        445,
+        596
+      ],
+      "size": [
+        114,
+        160
+      ]
+    },
+    {
+      "id": "pine_medium",
+      "source_box": [
+        444,
+        469,
+        525,
+        596
+      ],
+      "size": [
+        81,
+        127
+      ]
+    },
+    {
+      "id": "pine_small",
+      "source_box": [
+        527,
+        499,
+        590,
+        597
+      ],
+      "size": [
+        63,
+        98
+      ]
+    },
+    {
+      "id": "dead_tree",
+      "source_box": [
+        573,
+        451,
+        716,
+        596
+      ],
+      "size": [
+        143,
+        145
+      ]
+    },
+    {
+      "id": "dead_tree_small",
+      "source_box": [
+        712,
+        504,
+        786,
+        595
+      ],
+      "size": [
+        74,
+        91
+      ]
+    },
+    {
+      "id": "grass",
+      "source_box": [
+        247,
+        531,
+        327,
+        596
+      ],
+      "size": [
+        80,
+        65
+      ]
+    },
+    {
+      "id": "bush",
+      "source_box": [
+        784,
+        525,
+        896,
+        596
+      ],
+      "size": [
+        112,
+        71
+      ]
+    },
+    {
+      "id": "watchtower",
+      "source_box": [
+        18,
+        549,
+        136,
+        711
+      ],
+      "size": [
+        118,
+        162
+      ]
+    },
+    {
+      "id": "puddle_large",
+      "source_box": [
+        888,
+        462,
+        1096,
+        524
+      ],
+      "size": [
+        208,
+        62
+      ]
+    },
+    {
+      "id": "mud_ruts",
+      "source_box": [
+        1103,
+        475,
+        1319,
+        540
+      ],
+      "size": [
+        216,
+        65
+      ]
+    },
+    {
+      "id": "puddle_small",
+      "source_box": [
+        1332,
+        485,
+        1524,
+        532
+      ],
+      "size": [
+        192,
+        47
+      ]
+    },
+    {
+      "id": "fence",
+      "source_box": [
+        920,
+        551,
+        1059,
+        606
+      ],
+      "size": [
+        139,
+        55
+      ]
+    },
+    {
+      "id": "broken_fence",
+      "source_box": [
+        1072,
+        548,
+        1223,
+        606
+      ],
+      "size": [
+        151,
+        58
+      ]
+    },
+    {
+      "id": "fence_short",
+      "source_box": [
+        1237,
+        558,
+        1371,
+        606
+      ],
+      "size": [
+        134,
+        48
+      ]
+    },
+    {
+      "id": "fence_long",
+      "source_box": [
+        1376,
+        549,
+        1530,
+        606
+      ],
+      "size": [
+        154,
+        57
+      ]
+    },
+    {
+      "id": "tires",
+      "source_box": [
+        148,
+        638,
+        252,
+        712
+      ],
+      "size": [
+        104,
+        74
+      ]
+    },
+    {
+      "id": "tire",
+      "source_box": [
+        260,
+        660,
+        327,
+        711
+      ],
+      "size": [
+        67,
+        51
+      ]
+    },
+    {
+      "id": "barrel_red",
+      "source_box": [
+        348,
+        617,
+        415,
+        712
+      ],
+      "size": [
+        67,
+        95
+      ]
+    },
+    {
+      "id": "barrel_rust",
+      "source_box": [
+        432,
+        626,
+        500,
+        712
+      ],
+      "size": [
+        68,
+        86
+      ]
+    },
+    {
+      "id": "slippery_sign",
+      "source_box": [
+        538,
+        594,
+        658,
+        706
+      ],
+      "size": [
+        120,
+        112
+      ]
+    },
+    {
+      "id": "arrow_sign",
+      "source_box": [
+        669,
+        616,
+        781,
+        713
+      ],
+      "size": [
+        112,
+        97
+      ]
+    },
+    {
+      "id": "mossy_rocks",
+      "source_box": [
+        793,
+        609,
+        964,
+        712
+      ],
+      "size": [
+        171,
+        103
+      ]
+    },
+    {
+      "id": "logs",
+      "source_box": [
+        974,
+        650,
+        1068,
+        713
+      ],
+      "size": [
+        94,
+        63
+      ]
+    },
+    {
+      "id": "mud_splash_small",
+      "source_box": [
+        1086,
+        632,
+        1174,
+        712
+      ],
+      "size": [
+        88,
+        80
+      ]
+    },
+    {
+      "id": "mud_splash",
+      "source_box": [
+        1193,
+        629,
+        1318,
+        712
+      ],
+      "size": [
+        125,
+        83
+      ]
+    },
+    {
+      "id": "water_splash",
+      "source_box": [
+        1334,
+        624,
+        1533,
+        712
+      ],
+      "size": [
+        199,
+        88
+      ]
+    }
+  ]
+}

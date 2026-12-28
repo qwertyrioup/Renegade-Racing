@@ -1,0 +1,648 @@
+{
+  "bsonType": "object",
+  "required": [
+    "schemaVersion",
+    "fullName",
+    "credits",
+    "cars",
+    "skins",
+    "createdAt",
+    "updatedAt"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "_id": {
+      "bsonType": "objectId"
+    },
+    "schemaVersion": {
+      "enum": [
+        1
+      ]
+    },
+    "fullName": {
+      "bsonType": "string",
+      "minLength": 1,
+      "maxLength": 120,
+      "pattern": "\\S"
+    },
+    "credits": {
+      "bsonType": [
+        "int",
+        "long"
+      ],
+      "minimum": 0
+    },
+    "entitlements": {
+      "bsonType": "object",
+      "additionalProperties": false,
+      "required": ["noAds"],
+      "properties": { "noAds": { "bsonType": "bool" } }
+    },
+    "cars": {
+      "bsonType": "object",
+      "required": [
+        "morris",
+        "littlefoot",
+        "the_bug",
+        "mr_whiffy",
+        "the_duke",
+        "routemaster",
+        "big_blue",
+        "bandit",
+        "micro_machine",
+        "death_ink",
+        "the_delorean",
+        "legendary",
+        "desert_fang",
+        "crimson_viper",
+        "thunder_beast",
+        "iron_scorpion",
+        "titan_crusher",
+        "skybreaker"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "morris": {
+          "bsonType": "bool"
+        },
+        "littlefoot": {
+          "bsonType": "bool"
+        },
+        "the_bug": {
+          "bsonType": "bool"
+        },
+        "mr_whiffy": {
+          "bsonType": "bool"
+        },
+        "the_duke": {
+          "bsonType": "bool"
+        },
+        "routemaster": {
+          "bsonType": "bool"
+        },
+        "big_blue": {
+          "bsonType": "bool"
+        },
+        "bandit": {
+          "bsonType": "bool"
+        },
+        "micro_machine": {
+          "bsonType": "bool"
+        },
+        "death_ink": {
+          "bsonType": "bool"
+        },
+        "the_delorean": {
+          "bsonType": "bool"
+        },
+        "legendary": {
+          "bsonType": "bool"
+        },
+        "desert_fang": {
+          "bsonType": "bool"
+        },
+        "crimson_viper": {
+          "bsonType": "bool"
+        },
+        "thunder_beast": {
+          "bsonType": "bool"
+        },
+        "iron_scorpion": {
+          "bsonType": "bool"
+        },
+        "titan_crusher": {
+          "bsonType": "bool"
+        },
+        "skybreaker": {
+          "bsonType": "bool"
+        }
+      }
+    },
+    "skins": {
+      "bsonType": "object",
+      "required": [
+        "morris:default",
+        "morris:shadow",
+        "morris:frost",
+        "morris:flame",
+        "morris:gold",
+        "morris:neon",
+        "littlefoot:default",
+        "littlefoot:shadow",
+        "littlefoot:frost",
+        "littlefoot:flame",
+        "littlefoot:gold",
+        "littlefoot:neon",
+        "the_bug:default",
+        "the_bug:shadow",
+        "the_bug:frost",
+        "the_bug:flame",
+        "the_bug:gold",
+        "the_bug:neon",
+        "mr_whiffy:default",
+        "mr_whiffy:shadow",
+        "mr_whiffy:frost",
+        "mr_whiffy:flame",
+        "mr_whiffy:gold",
+        "mr_whiffy:neon",
+        "the_duke:default",
+        "the_duke:shadow",
+        "the_duke:frost",
+        "the_duke:flame",
+        "the_duke:gold",
+        "the_duke:neon",
+        "routemaster:default",
+        "routemaster:shadow",
+        "routemaster:frost",
+        "routemaster:flame",
+        "routemaster:gold",
+        "routemaster:neon",
+        "big_blue:default",
+        "big_blue:shadow",
+        "big_blue:frost",
+        "big_blue:flame",
+        "big_blue:gold",
+        "big_blue:neon",
+        "bandit:default",
+        "bandit:shadow",
+        "bandit:frost",
+        "bandit:flame",
+        "bandit:gold",
+        "bandit:neon",
+        "micro_machine:default",
+        "micro_machine:shadow",
+        "micro_machine:frost",
+        "micro_machine:flame",
+        "micro_machine:gold",
+        "micro_machine:neon",
+        "death_ink:default",
+        "death_ink:shadow",
+        "death_ink:frost",
+        "death_ink:flame",
+        "death_ink:gold",
+        "death_ink:neon",
+        "the_delorean:default",
+        "the_delorean:shadow",
+        "the_delorean:frost",
+        "the_delorean:flame",
+        "the_delorean:gold",
+        "the_delorean:neon",
+        "legendary:default",
+        "legendary:shadow",
+        "legendary:frost",
+        "legendary:flame",
+        "legendary:gold",
+        "legendary:neon",
+        "desert_fang:default",
+        "desert_fang:dune_shadow",
+        "desert_fang:oasis_rush",
+        "desert_fang:sandstorm_fury",
+        "desert_fang:golden_predator",
+        "desert_fang:desert_mirage",
+        "crimson_viper:default",
+        "crimson_viper:midnight_viper",
+        "crimson_viper:arctic_fang",
+        "crimson_viper:toxic_strike",
+        "crimson_viper:royal_crimson",
+        "crimson_viper:plasma_serpent",
+        "thunder_beast:default",
+        "thunder_beast:blackout_beast",
+        "thunder_beast:frozen_thunder",
+        "thunder_beast:molten_thunder",
+        "thunder_beast:golden_titan",
+        "thunder_beast:volt_overdrive",
+        "iron_scorpion:default",
+        "iron_scorpion:black_scorpion",
+        "iron_scorpion:arctic_armor",
+        "iron_scorpion:venom_strike",
+        "iron_scorpion:royal_scorpion",
+        "iron_scorpion:plasma_armor",
+        "titan_crusher:default",
+        "titan_crusher:night_siege",
+        "titan_crusher:arctic_siege",
+        "titan_crusher:lava_crusher",
+        "titan_crusher:royal_fortress",
+        "titan_crusher:toxic_fortress",
+        "skybreaker:default",
+        "skybreaker:night_rocket",
+        "skybreaker:glacier_thruster",
+        "skybreaker:inferno_launch",
+        "skybreaker:golden_launch",
+        "skybreaker:nebula_rocket",
+        "morris:original_paint_02",
+        "morris:original_paint_03",
+        "morris:original_paint_04",
+        "littlefoot:original_paint_02",
+        "littlefoot:original_paint_03",
+        "the_bug:original_paint_02",
+        "the_bug:original_paint_03",
+        "mr_whiffy:original_paint_02",
+        "the_duke:original_paint_02",
+        "the_duke:original_paint_03",
+        "routemaster:original_paint_02",
+        "big_blue:original_paint_02",
+        "bandit:original_paint_02",
+        "bandit:original_paint_03",
+        "micro_machine:original_paint_02",
+        "micro_machine:original_paint_03",
+        "death_ink:original_paint_02",
+        "the_delorean:original_paint_02",
+        "legendary:original_paint_02",
+        "legendary:original_paint_03"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "morris:default": {
+          "bsonType": "bool"
+        },
+        "morris:shadow": {
+          "bsonType": "bool"
+        },
+        "morris:frost": {
+          "bsonType": "bool"
+        },
+        "morris:flame": {
+          "bsonType": "bool"
+        },
+        "morris:gold": {
+          "bsonType": "bool"
+        },
+        "morris:neon": {
+          "bsonType": "bool"
+        },
+        "littlefoot:default": {
+          "bsonType": "bool"
+        },
+        "littlefoot:shadow": {
+          "bsonType": "bool"
+        },
+        "littlefoot:frost": {
+          "bsonType": "bool"
+        },
+        "littlefoot:flame": {
+          "bsonType": "bool"
+        },
+        "littlefoot:gold": {
+          "bsonType": "bool"
+        },
+        "littlefoot:neon": {
+          "bsonType": "bool"
+        },
+        "the_bug:default": {
+          "bsonType": "bool"
+        },
+        "the_bug:shadow": {
+          "bsonType": "bool"
+        },
+        "the_bug:frost": {
+          "bsonType": "bool"
+        },
+        "the_bug:flame": {
+          "bsonType": "bool"
+        },
+        "the_bug:gold": {
+          "bsonType": "bool"
+        },
+        "the_bug:neon": {
+          "bsonType": "bool"
+        },
+        "mr_whiffy:default": {
+          "bsonType": "bool"
+        },
+        "mr_whiffy:shadow": {
+          "bsonType": "bool"
+        },
+        "mr_whiffy:frost": {
+          "bsonType": "bool"
+        },
+        "mr_whiffy:flame": {
+          "bsonType": "bool"
+        },
+        "mr_whiffy:gold": {
+          "bsonType": "bool"
+        },
+        "mr_whiffy:neon": {
+          "bsonType": "bool"
+        },
+        "the_duke:default": {
+          "bsonType": "bool"
+        },
+        "the_duke:shadow": {
+          "bsonType": "bool"
+        },
+        "the_duke:frost": {
+          "bsonType": "bool"
+        },
+        "the_duke:flame": {
+          "bsonType": "bool"
+        },
+        "the_duke:gold": {
+          "bsonType": "bool"
+        },
+        "the_duke:neon": {
+          "bsonType": "bool"
+        },
+        "routemaster:default": {
+          "bsonType": "bool"
+        },
+        "routemaster:shadow": {
+          "bsonType": "bool"
+        },
+        "routemaster:frost": {
+          "bsonType": "bool"
+        },
+        "routemaster:flame": {
+          "bsonType": "bool"
+        },
+        "routemaster:gold": {
+          "bsonType": "bool"
+        },
+        "routemaster:neon": {
+          "bsonType": "bool"
+        },
+        "big_blue:default": {
+          "bsonType": "bool"
+        },
+        "big_blue:shadow": {
+          "bsonType": "bool"
+        },
+        "big_blue:frost": {
+          "bsonType": "bool"
+        },
+        "big_blue:flame": {
+          "bsonType": "bool"
+        },
+        "big_blue:gold": {
+          "bsonType": "bool"
+        },
+        "big_blue:neon": {
+          "bsonType": "bool"
+        },
+        "bandit:default": {
+          "bsonType": "bool"
+        },
+        "bandit:shadow": {
+          "bsonType": "bool"
+        },
+        "bandit:frost": {
+          "bsonType": "bool"
+        },
+        "bandit:flame": {
+          "bsonType": "bool"
+        },
+        "bandit:gold": {
+          "bsonType": "bool"
+        },
+        "bandit:neon": {
+          "bsonType": "bool"
+        },
+        "micro_machine:default": {
+          "bsonType": "bool"
+        },
+        "micro_machine:shadow": {
+          "bsonType": "bool"
+        },
+        "micro_machine:frost": {
+          "bsonType": "bool"
+        },
+        "micro_machine:flame": {
+          "bsonType": "bool"
+        },
+        "micro_machine:gold": {
+          "bsonType": "bool"
+        },
+        "micro_machine:neon": {
+          "bsonType": "bool"
+        },
+        "death_ink:default": {
+          "bsonType": "bool"
+        },
+        "death_ink:shadow": {
+          "bsonType": "bool"
+        },
+        "death_ink:frost": {
+          "bsonType": "bool"
+        },
+        "death_ink:flame": {
+          "bsonType": "bool"
+        },
+        "death_ink:gold": {
+          "bsonType": "bool"
+        },
+        "death_ink:neon": {
+          "bsonType": "bool"
+        },
+        "the_delorean:default": {
+          "bsonType": "bool"
+        },
+        "the_delorean:shadow": {
+          "bsonType": "bool"
+        },
+        "the_delorean:frost": {
+          "bsonType": "bool"
+        },
+        "the_delorean:flame": {
+          "bsonType": "bool"
+        },
+        "the_delorean:gold": {
+          "bsonType": "bool"
+        },
+        "the_delorean:neon": {
+          "bsonType": "bool"
+        },
+        "legendary:default": {
+          "bsonType": "bool"
+        },
+        "legendary:shadow": {
+          "bsonType": "bool"
+        },
+        "legendary:frost": {
+          "bsonType": "bool"
+        },
+        "legendary:flame": {
+          "bsonType": "bool"
+        },
+        "legendary:gold": {
+          "bsonType": "bool"
+        },
+        "legendary:neon": {
+          "bsonType": "bool"
+        },
+        "desert_fang:default": {
+          "bsonType": "bool"
+        },
+        "desert_fang:dune_shadow": {
+          "bsonType": "bool"
+        },
+        "desert_fang:oasis_rush": {
+          "bsonType": "bool"
+        },
+        "desert_fang:sandstorm_fury": {
+          "bsonType": "bool"
+        },
+        "desert_fang:golden_predator": {
+          "bsonType": "bool"
+        },
+        "desert_fang:desert_mirage": {
+          "bsonType": "bool"
+        },
+        "crimson_viper:default": {
+          "bsonType": "bool"
+        },
+        "crimson_viper:midnight_viper": {
+          "bsonType": "bool"
+        },
+        "crimson_viper:arctic_fang": {
+          "bsonType": "bool"
+        },
+        "crimson_viper:toxic_strike": {
+          "bsonType": "bool"
+        },
+        "crimson_viper:royal_crimson": {
+          "bsonType": "bool"
+        },
+        "crimson_viper:plasma_serpent": {
+          "bsonType": "bool"
+        },
+        "thunder_beast:default": {
+          "bsonType": "bool"
+        },
+        "thunder_beast:blackout_beast": {
+          "bsonType": "bool"
+        },
+        "thunder_beast:frozen_thunder": {
+          "bsonType": "bool"
+        },
+        "thunder_beast:molten_thunder": {
+          "bsonType": "bool"
+        },
+        "thunder_beast:golden_titan": {
+          "bsonType": "bool"
+        },
+        "thunder_beast:volt_overdrive": {
+          "bsonType": "bool"
+        },
+        "iron_scorpion:default": {
+          "bsonType": "bool"
+        },
+        "iron_scorpion:black_scorpion": {
+          "bsonType": "bool"
+        },
+        "iron_scorpion:arctic_armor": {
+          "bsonType": "bool"
+        },
+        "iron_scorpion:venom_strike": {
+          "bsonType": "bool"
+        },
+        "iron_scorpion:royal_scorpion": {
+          "bsonType": "bool"
+        },
+        "iron_scorpion:plasma_armor": {
+          "bsonType": "bool"
+        },
+        "titan_crusher:default": {
+          "bsonType": "bool"
+        },
+        "titan_crusher:night_siege": {
+          "bsonType": "bool"
+        },
+        "titan_crusher:arctic_siege": {
+          "bsonType": "bool"
+        },
+        "titan_crusher:lava_crusher": {
+          "bsonType": "bool"
+        },
+        "titan_crusher:royal_fortress": {
+          "bsonType": "bool"
+        },
+        "titan_crusher:toxic_fortress": {
+          "bsonType": "bool"
+        },
+        "skybreaker:default": {
+          "bsonType": "bool"
+        },
+        "skybreaker:night_rocket": {
+          "bsonType": "bool"
+        },
+        "skybreaker:glacier_thruster": {
+          "bsonType": "bool"
+        },
+        "skybreaker:inferno_launch": {
+          "bsonType": "bool"
+        },
+        "skybreaker:golden_launch": {
+          "bsonType": "bool"
+        },
+        "skybreaker:nebula_rocket": {
+          "bsonType": "bool"
+        },
+        "morris:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "morris:original_paint_03": {
+          "bsonType": "bool"
+        },
+        "morris:original_paint_04": {
+          "bsonType": "bool"
+        },
+        "littlefoot:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "littlefoot:original_paint_03": {
+          "bsonType": "bool"
+        },
+        "the_bug:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "the_bug:original_paint_03": {
+          "bsonType": "bool"
+        },
+        "mr_whiffy:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "the_duke:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "the_duke:original_paint_03": {
+          "bsonType": "bool"
+        },
+        "routemaster:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "big_blue:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "bandit:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "bandit:original_paint_03": {
+          "bsonType": "bool"
+        },
+        "micro_machine:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "micro_machine:original_paint_03": {
+          "bsonType": "bool"
+        },
+        "death_ink:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "the_delorean:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "legendary:original_paint_02": {
+          "bsonType": "bool"
+        },
+        "legendary:original_paint_03": {
+          "bsonType": "bool"
+        }
+      }
+    },
+    "createdAt": {
+      "bsonType": "date"
+    },
+    "updatedAt": {
+      "bsonType": "date"
+    }
+  }
+}

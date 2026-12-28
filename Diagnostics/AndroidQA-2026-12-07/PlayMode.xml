@@ -1,0 +1,1251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="75" result="Failed(Child)" total="75" passed="35" failed="40" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 14:35:42Z" end-time="2026-12-07 14:39:54Z" duration="252.1289211">
+  <test-suite type="TestSuite" id="1223" name="Renegade Racing" fullname="Renegade Racing" runstate="Runnable" testcasecount="175" result="Failed" site="Child" start-time="2026-12-07 14:35:42Z" end-time="2026-12-07 14:39:54Z" duration="252.128921" total="75" passed="35" failed="40" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1317" name="RenegadeRacing.PlayModeTests.dll" fullname="C:/Users/Majri/Documents/RenegadeRacing-Cleaned/Library/ScriptAssemblies/RenegadeRacing.PlayModeTests.dll" runstate="Runnable" testcasecount="80" result="Failed" site="Child" start-time="2026-12-07 14:35:42Z" end-time="2026-12-07 14:39:23Z" duration="221.413403" total="63" passed="27" failed="36" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="35544" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1224" name="CampaignAcceptanceTests" fullname="CampaignAcceptanceTests" classname="CampaignAcceptanceTests" runstate="Runnable" testcasecount="38" result="Failed" site="Child" start-time="2026-12-07 14:35:42Z" end-time="2026-12-07 14:35:58Z" duration="16.596649" total="38" passed="4" failed="34" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="ParameterizedMethod" id="1265" name="BreakablesDoNotBrakeTheVehicle" fullname="CampaignAcceptanceTests.BreakablesDoNotBrakeTheVehicle" classname="CampaignAcceptanceTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-07 14:35:42Z" end-time="2026-12-07 14:35:43Z" duration="1.414282" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+          <test-case id="1262" name="BreakablesDoNotBrakeTheVehicle(3)" fullname="CampaignAcceptanceTests.BreakablesDoNotBrakeTheVehicle(3)" methodname="BreakablesDoNotBrakeTheVehicle" classname="CampaignAcceptanceTests" runstate="Runnable" seed="90427602" result="Passed" start-time="2026-12-07 14:35:42Z" end-time="2026-12-07 14:35:43Z" duration="0.676107" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Android/googlemobileads-unity.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Android/googlemobileads-unity.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+]]></output>
+          </test-case>
+          <test-case id="1263" name="BreakablesDoNotBrakeTheVehicle(6)" fullname="CampaignAcceptanceTests.BreakablesDoNotBrakeTheVehicle(6)" methodname="BreakablesDoNotBrakeTheVehicle" classname="CampaignAcceptanceTests" runstate="Runnable" seed="898553937" result="Passed" start-time="2026-12-07 14:35:43Z" end-time="2026-12-07 14:35:43Z" duration="0.349059" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1264" name="BreakablesDoNotBrakeTheVehicle(8)" fullname="CampaignAcceptanceTests.BreakablesDoNotBrakeTheVehicle(8)" methodname="BreakablesDoNotBrakeTheVehicle" classname="CampaignAcceptanceTests" runstate="Runnable" seed="493773522" result="Passed" start-time="2026-12-07 14:35:43Z" end-time="2026-12-07 14:35:43Z" duration="0.379876" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="ParameterizedMethod" id="1261" name="CoinRestartAndImpactContact" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" testcasecount="17" result="Failed" site="Child" start-time="2026-12-07 14:35:43Z" end-time="2026-12-07 14:35:48Z" duration="5.151203" total="17" passed="0" failed="17" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-case id="1244" name="CoinRestartAndImpactContact(2)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(2)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="474646982" result="Failed" start-time="2026-12-07 14:35:43Z" end-time="2026-12-07 14:35:44Z" duration="0.298276" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 2 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1245" name="CoinRestartAndImpactContact(3)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(3)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1985158148" result="Failed" start-time="2026-12-07 14:35:44Z" end-time="2026-12-07 14:35:44Z" duration="0.318015" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 3 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1246" name="CoinRestartAndImpactContact(4)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(4)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1883165999" result="Failed" start-time="2026-12-07 14:35:44Z" end-time="2026-12-07 14:35:44Z" duration="0.328798" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 4 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1247" name="CoinRestartAndImpactContact(5)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(5)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="736876838" result="Failed" start-time="2026-12-07 14:35:44Z" end-time="2026-12-07 14:35:45Z" duration="0.285787" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 5 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1248" name="CoinRestartAndImpactContact(6)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(6)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1993297677" result="Failed" start-time="2026-12-07 14:35:45Z" end-time="2026-12-07 14:35:45Z" duration="0.286774" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 6 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1249" name="CoinRestartAndImpactContact(7)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(7)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1212530770" result="Failed" start-time="2026-12-07 14:35:45Z" end-time="2026-12-07 14:35:45Z" duration="0.279440" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 7 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1250" name="CoinRestartAndImpactContact(8)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(8)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="850807577" result="Failed" start-time="2026-12-07 14:35:45Z" end-time="2026-12-07 14:35:45Z" duration="0.356817" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 8 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1251" name="CoinRestartAndImpactContact(9)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(9)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="509759842" result="Failed" start-time="2026-12-07 14:35:45Z" end-time="2026-12-07 14:35:46Z" duration="0.295871" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 9 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1252" name="CoinRestartAndImpactContact(10)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(10)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1777298428" result="Failed" start-time="2026-12-07 14:35:46Z" end-time="2026-12-07 14:35:46Z" duration="0.352761" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 10 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1253" name="CoinRestartAndImpactContact(11)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(11)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1306458114" result="Failed" start-time="2026-12-07 14:35:46Z" end-time="2026-12-07 14:35:46Z" duration="0.280465" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 11 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1254" name="CoinRestartAndImpactContact(12)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(12)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="283977056" result="Failed" start-time="2026-12-07 14:35:46Z" end-time="2026-12-07 14:35:47Z" duration="0.273858" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 12 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1255" name="CoinRestartAndImpactContact(13)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(13)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1078191451" result="Failed" start-time="2026-12-07 14:35:47Z" end-time="2026-12-07 14:35:47Z" duration="0.281383" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 13 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1256" name="CoinRestartAndImpactContact(14)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(14)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="199774644" result="Failed" start-time="2026-12-07 14:35:47Z" end-time="2026-12-07 14:35:47Z" duration="0.290022" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 14 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1257" name="CoinRestartAndImpactContact(15)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(15)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="2021445285" result="Failed" start-time="2026-12-07 14:35:47Z" end-time="2026-12-07 14:35:47Z" duration="0.238473" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 15 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1258" name="CoinRestartAndImpactContact(16)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(16)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="788419637" result="Failed" start-time="2026-12-07 14:35:47Z" end-time="2026-12-07 14:35:48Z" duration="0.276896" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 16 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1259" name="CoinRestartAndImpactContact(17)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(17)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="462199490" result="Failed" start-time="2026-12-07 14:35:48Z" end-time="2026-12-07 14:35:48Z" duration="0.319577" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 17 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1260" name="CoinRestartAndImpactContact(18)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(18)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1356201265" result="Failed" start-time="2026-12-07 14:35:48Z" end-time="2026-12-07 14:35:48Z" duration="0.383051" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Level 18 spinning coin
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at CampaignAcceptanceTests+<CoinRestartAndImpactContact>d__6.MoveNext () [0x00143] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-case id="1225" name="PerfectLandingUsesOriginalSoundAfterActualContact" fullname="CampaignAcceptanceTests.PerfectLandingUsesOriginalSoundAfterActualContact" methodname="PerfectLandingUsesOriginalSoundAfterActualContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="617701476" result="Passed" start-time="2026-12-07 14:35:48Z" end-time="2026-12-07 14:35:55Z" duration="6.467995" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1243" name="SourceDataLaunchAndCoinContact" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" testcasecount="17" result="Failed" site="Child" start-time="2026-12-07 14:35:55Z" end-time="2026-12-07 14:35:58Z" duration="3.554754" total="17" passed="0" failed="17" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-case id="1226" name="SourceDataLaunchAndCoinContact(2)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(2)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="246413137" result="Failed" label="Error" start-time="2026-12-07 14:35:55Z" end-time="2026-12-07 14:35:55Z" duration="0.175334" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1227" name="SourceDataLaunchAndCoinContact(3)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(3)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="622476982" result="Failed" label="Error" start-time="2026-12-07 14:35:55Z" end-time="2026-12-07 14:35:55Z" duration="0.237043" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1228" name="SourceDataLaunchAndCoinContact(4)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(4)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="365234377" result="Failed" label="Error" start-time="2026-12-07 14:35:55Z" end-time="2026-12-07 14:35:56Z" duration="0.217796" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1229" name="SourceDataLaunchAndCoinContact(5)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(5)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1156636632" result="Failed" label="Error" start-time="2026-12-07 14:35:56Z" end-time="2026-12-07 14:35:56Z" duration="0.203906" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1230" name="SourceDataLaunchAndCoinContact(6)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(6)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1224943722" result="Failed" label="Error" start-time="2026-12-07 14:35:56Z" end-time="2026-12-07 14:35:56Z" duration="0.211453" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1231" name="SourceDataLaunchAndCoinContact(7)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(7)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1479448321" result="Failed" label="Error" start-time="2026-12-07 14:35:56Z" end-time="2026-12-07 14:35:56Z" duration="0.196169" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1232" name="SourceDataLaunchAndCoinContact(8)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(8)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="563189539" result="Failed" label="Error" start-time="2026-12-07 14:35:56Z" end-time="2026-12-07 14:35:56Z" duration="0.231159" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1233" name="SourceDataLaunchAndCoinContact(9)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(9)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="675169755" result="Failed" label="Error" start-time="2026-12-07 14:35:56Z" end-time="2026-12-07 14:35:57Z" duration="0.188996" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1234" name="SourceDataLaunchAndCoinContact(10)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(10)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1534344163" result="Failed" label="Error" start-time="2026-12-07 14:35:57Z" end-time="2026-12-07 14:35:57Z" duration="0.239347" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1235" name="SourceDataLaunchAndCoinContact(11)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(11)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1640258302" result="Failed" label="Error" start-time="2026-12-07 14:35:57Z" end-time="2026-12-07 14:35:57Z" duration="0.191750" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1236" name="SourceDataLaunchAndCoinContact(12)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(12)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1454263352" result="Failed" label="Error" start-time="2026-12-07 14:35:57Z" end-time="2026-12-07 14:35:57Z" duration="0.186935" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1237" name="SourceDataLaunchAndCoinContact(13)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(13)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1222727813" result="Failed" label="Error" start-time="2026-12-07 14:35:57Z" end-time="2026-12-07 14:35:57Z" duration="0.194862" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1238" name="SourceDataLaunchAndCoinContact(14)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(14)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="779840365" result="Failed" label="Error" start-time="2026-12-07 14:35:57Z" end-time="2026-12-07 14:35:58Z" duration="0.205096" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1239" name="SourceDataLaunchAndCoinContact(15)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(15)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1472947820" result="Failed" label="Error" start-time="2026-12-07 14:35:58Z" end-time="2026-12-07 14:35:58Z" duration="0.152675" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1240" name="SourceDataLaunchAndCoinContact(16)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(16)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1418791661" result="Failed" label="Error" start-time="2026-12-07 14:35:58Z" end-time="2026-12-07 14:35:58Z" duration="0.190439" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1241" name="SourceDataLaunchAndCoinContact(17)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(17)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1157574499" result="Failed" label="Error" start-time="2026-12-07 14:35:58Z" end-time="2026-12-07 14:35:58Z" duration="0.211941" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1242" name="SourceDataLaunchAndCoinContact(18)" fullname="CampaignAcceptanceTests.SourceDataLaunchAndCoinContact(18)" methodname="SourceDataLaunchAndCoinContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1154388617" result="Failed" label="Error" start-time="2026-12-07 14:35:58Z" end-time="2026-12-07 14:35:58Z" duration="0.315033" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.InvalidOperationException : Sequence contains no matching element]]></message>
+              <stack-trace><![CDATA[  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at CampaignAcceptanceTests+<SourceDataLaunchAndCoinContact>d__5.MoveNext () [0x00ac0] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\CampaignAcceptanceTests.cs:142 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+      <test-suite type="TestFixture" id="1285" name="CampaignVisualSourceTests" fullname="CampaignVisualSourceTests" classname="CampaignVisualSourceTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 14:35:58Z" end-time="2026-12-07 14:36:04Z" duration="5.173588" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1286" name="EveryLevelUsesOriginalSceneryFramesAndVectorFills" fullname="CampaignVisualSourceTests.EveryLevelUsesOriginalSceneryFramesAndVectorFills" methodname="EveryLevelUsesOriginalSceneryFramesAndVectorFills" classname="CampaignVisualSourceTests" runstate="Runnable" seed="1440012202" result="Passed" start-time="2026-12-07 14:35:59Z" end-time="2026-12-07 14:36:04Z" duration="5.144622" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1287" name="LevelFourGenerationTests" fullname="LevelFourGenerationTests" classname="LevelFourGenerationTests" runstate="Runnable" testcasecount="5" result="Failed" site="Child" start-time="2026-12-07 14:36:04Z" end-time="2026-12-07 14:36:44Z" duration="40.464944" total="5" passed="4" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1290" name="ChassisHitEmitsAsphaltParticlesAtTheRoad" fullname="LevelFourGenerationTests.ChassisHitEmitsAsphaltParticlesAtTheRoad" methodname="ChassisHitEmitsAsphaltParticlesAtTheRoad" classname="LevelFourGenerationTests" runstate="Runnable" seed="730933430" result="Passed" start-time="2026-12-07 14:36:04Z" end-time="2026-12-07 14:36:05Z" duration="0.972542" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1292" name="DriveMoonlightingFromGridToFinish" fullname="LevelFourGenerationTests.DriveMoonlightingFromGridToFinish" methodname="DriveMoonlightingFromGridToFinish" classname="LevelFourGenerationTests" runstate="Explicit" seed="526756375" result="Passed" start-time="2026-12-07 14:36:05Z" end-time="2026-12-07 14:36:28Z" duration="23.467488" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="_SKIPREASON" value="Runs a controls-only race through Moonlighting." />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Renegade Racing Level 1: Finish reached!
+Renegade Racing Level 1: Finish reached!
+]]></output>
+        </test-case>
+        <test-case id="1289" name="MoonlightingCoinSpinsAndPaysOnceAfterReload" fullname="LevelFourGenerationTests.MoonlightingCoinSpinsAndPaysOnceAfterReload" methodname="MoonlightingCoinSpinsAndPaysOnceAfterReload" classname="LevelFourGenerationTests" runstate="Runnable" seed="202107294" result="Failed" start-time="2026-12-07 14:36:28Z" end-time="2026-12-07 14:36:28Z" duration="0.299079" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+            <stack-trace><![CDATA[at LevelFourGenerationTests+<MoonlightingCoinSpinsAndPaysOnceAfterReload>d__1.MoveNext () [0x00180] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\Tests\PlayMode\LevelFourGenerationTests.cs:83
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1288" name="MoonlightingLoadsAndDrivesFromItsOriginalGrid" fullname="LevelFourGenerationTests.MoonlightingLoadsAndDrivesFromItsOriginalGrid" methodname="MoonlightingLoadsAndDrivesFromItsOriginalGrid" classname="LevelFourGenerationTests" runstate="Runnable" seed="912763709" result="Passed" start-time="2026-12-07 14:36:28Z" end-time="2026-12-07 14:36:36Z" duration="7.616275" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1291" name="RearWheelStuntCountsAfterTheFrontWheelLands" fullname="LevelFourGenerationTests.RearWheelStuntCountsAfterTheFrontWheelLands" methodname="RearWheelStuntCountsAfterTheFrontWheelLands" classname="LevelFourGenerationTests" runstate="Runnable" seed="422105234" result="Passed" start-time="2026-12-07 14:36:36Z" end-time="2026-12-07 14:36:44Z" duration="8.100877" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1293" name="LevelOnePhysicsTests" fullname="LevelOnePhysicsTests" classname="LevelOnePhysicsTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-07 14:36:44Z" end-time="2026-12-07 14:38:15Z" duration="91.305749" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1295" name="AcceleratorClimbsFirstHill" fullname="LevelOnePhysicsTests.AcceleratorClimbsFirstHill" methodname="AcceleratorClimbsFirstHill" classname="LevelOnePhysicsTests" runstate="Runnable" seed="1942802712" result="Passed" start-time="2026-12-07 14:36:44Z" end-time="2026-12-07 14:36:52Z" duration="7.620987" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+First hill: reached x=25.655, maximum y=3.883
+First hill: reached x=25.655, maximum y=3.883
+]]></output>
+        </test-case>
+        <test-case id="1302" name="ConeFliesWithoutBrakingTheCar" fullname="LevelOnePhysicsTests.ConeFliesWithoutBrakingTheCar" methodname="ConeFliesWithoutBrakingTheCar" classname="LevelOnePhysicsTests" runstate="Runnable" seed="522643739" result="Passed" start-time="2026-12-07 14:36:52Z" end-time="2026-12-07 14:36:57Z" duration="5.116391" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+        </test-case>
+        <test-case id="1305" name="CountdownAndRecordedTurboPlayTheirCues" fullname="LevelOnePhysicsTests.CountdownAndRecordedTurboPlayTheirCues" methodname="CountdownAndRecordedTurboPlayTheirCues" classname="LevelOnePhysicsTests" runstate="Runnable" seed="715176819" result="Passed" start-time="2026-12-07 14:36:57Z" end-time="2026-12-07 14:37:02Z" duration="4.789912" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+        </test-case>
+        <test-case id="1299" name="DriverClearsFirstPoolAndReachesCheckpoint" fullname="LevelOnePhysicsTests.DriverClearsFirstPoolAndReachesCheckpoint" methodname="DriverClearsFirstPoolAndReachesCheckpoint" classname="LevelOnePhysicsTests" runstate="Runnable" seed="1402375538" result="Passed" start-time="2026-12-07 14:37:02Z" end-time="2026-12-07 14:37:18Z" duration="15.944526" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+First pool traversal: jump requested=True, furthest x=36.276
+First pool traversal: jump requested=True, furthest x=36.276
+]]></output>
+        </test-case>
+        <test-case id="1298" name="FirstPoolRecoversAnImmersedCar" fullname="LevelOnePhysicsTests.FirstPoolRecoversAnImmersedCar" methodname="FirstPoolRecoversAnImmersedCar" classname="LevelOnePhysicsTests" runstate="Runnable" seed="986452952" result="Passed" start-time="2026-12-07 14:37:18Z" end-time="2026-12-07 14:37:23Z" duration="5.730916" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+        </test-case>
+        <test-case id="1301" name="FirstRampAllowsAFullBackflip" fullname="LevelOnePhysicsTests.FirstRampAllowsAFullBackflip" methodname="FirstRampAllowsAFullBackflip" classname="LevelOnePhysicsTests" runstate="Runnable" seed="448204577" result="Passed" start-time="2026-12-07 14:37:23Z" end-time="2026-12-07 14:37:32Z" duration="8.561883" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Rotation inertias: chassis=0.02268, axle=0.0001, wheel=8.7266E-05
+Rotation inertias: chassis=0.02268, axle=0.0001, wheel=8.7266E-05
+Ramp flip forward=False: 366.2 degrees in 78 ticks, peak 378.7 degrees/s
+Ramp flip forward=False: 366.2 degrees in 78 ticks, peak 378.7 degrees/s
+]]></output>
+        </test-case>
+        <test-case id="1300" name="FirstRampAllowsAFullFrontflip" fullname="LevelOnePhysicsTests.FirstRampAllowsAFullFrontflip" methodname="FirstRampAllowsAFullFrontflip" classname="LevelOnePhysicsTests" runstate="Runnable" seed="624554239" result="Passed" start-time="2026-12-07 14:37:32Z" end-time="2026-12-07 14:37:41Z" duration="8.611748" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Rotation inertias: chassis=0.02268, axle=0.0001, wheel=8.7266E-05
+Rotation inertias: chassis=0.02268, axle=0.0001, wheel=8.7266E-05
+Ramp flip forward=True: 365.8 degrees in 81 ticks, peak 378.6 degrees/s
+Ramp flip forward=True: 365.8 degrees in 81 ticks, peak 378.6 degrees/s
+]]></output>
+        </test-case>
+        <test-case id="1296" name="JumpBrakeAndRecovery" fullname="LevelOnePhysicsTests.JumpBrakeAndRecovery" methodname="JumpBrakeAndRecovery" classname="LevelOnePhysicsTests" runstate="Runnable" seed="687041042" result="Passed" start-time="2026-12-07 14:37:41Z" end-time="2026-12-07 14:37:48Z" duration="7.661714" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Vehicle mass: chassis=0.29933, axle=0.00279, wheel=0.01745
+Vehicle mass: chassis=0.29933, axle=0.00279, wheel=0.01745
+Jump: start y=0.300, apex=0.951, end y=0.951
+Jump: start y=0.300, apex=0.951, end y=0.951
+]]></output>
+        </test-case>
+        <test-case id="1297" name="OriginalRacePlacementsAndTriggers" fullname="LevelOnePhysicsTests.OriginalRacePlacementsAndTriggers" methodname="OriginalRacePlacementsAndTriggers" classname="LevelOnePhysicsTests" runstate="Runnable" seed="327360871" result="Passed" start-time="2026-12-07 14:37:48Z" end-time="2026-12-07 14:37:56Z" duration="7.812181" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Renegade Racing Level 1: Finish reached!
+Renegade Racing Level 1: Finish reached!
+]]></output>
+        </test-case>
+        <test-case id="1294" name="OriginalRoadAndStartSupportFiveSecondsOfIdle" fullname="LevelOnePhysicsTests.OriginalRoadAndStartSupportFiveSecondsOfIdle" methodname="OriginalRoadAndStartSupportFiveSecondsOfIdle" classname="LevelOnePhysicsTests" runstate="Runnable" seed="1942410252" result="Passed" start-time="2026-12-07 14:37:56Z" end-time="2026-12-07 14:38:06Z" duration="9.575925" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+        </test-case>
+        <test-case id="1303" name="RaceEffectsAreWired" fullname="LevelOnePhysicsTests.RaceEffectsAreWired" methodname="RaceEffectsAreWired" classname="LevelOnePhysicsTests" runstate="Runnable" seed="499904416" result="Passed" start-time="2026-12-07 14:38:06Z" end-time="2026-12-07 14:38:10Z" duration="4.884212" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+        </test-case>
+        <test-case id="1304" name="RivalEnginesUseOriginalClipsAndPlayerProximity" fullname="LevelOnePhysicsTests.RivalEnginesUseOriginalClipsAndPlayerProximity" methodname="RivalEnginesUseOriginalClipsAndPlayerProximity" classname="LevelOnePhysicsTests" runstate="Runnable" seed="1324706923" result="Passed" start-time="2026-12-07 14:38:10Z" end-time="2026-12-07 14:38:15Z" duration="4.990350" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1306" name="LevelThreeGenerationTests" fullname="LevelThreeGenerationTests" classname="LevelThreeGenerationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-07 14:38:15Z" end-time="2026-12-07 14:38:50Z" duration="34.688680" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1309" name="BoxContactCountsOnceAndShatters" fullname="LevelThreeGenerationTests.BoxContactCountsOnceAndShatters" methodname="BoxContactCountsOnceAndShatters" classname="LevelThreeGenerationTests" runstate="Runnable" seed="695553786" result="Passed" start-time="2026-12-07 14:38:15Z" end-time="2026-12-07 14:38:16Z" duration="0.176909" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+        </test-case>
+        <test-case id="1308" name="CoinContactPaysOnceAndPlaysOriginalBurst" fullname="LevelThreeGenerationTests.CoinContactPaysOnceAndPlaysOriginalBurst" methodname="CoinContactPaysOnceAndPlaysOriginalBurst" classname="LevelThreeGenerationTests" runstate="Runnable" seed="1622914653" result="Passed" start-time="2026-12-07 14:38:16Z" end-time="2026-12-07 14:38:17Z" duration="1.749100" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+        </test-case>
+        <test-case id="1310" name="DriveParkLifeFromGridToFinish" fullname="LevelThreeGenerationTests.DriveParkLifeFromGridToFinish" methodname="DriveParkLifeFromGridToFinish" classname="LevelThreeGenerationTests" runstate="Explicit" seed="1653340411" result="Passed" start-time="2026-12-07 14:38:17Z" end-time="2026-12-07 14:38:42Z" duration="25.130156" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="_SKIPREASON" value="Runs a controls-only race through Park Life." />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Renegade Racing Level 1: Finish reached!
+Renegade Racing Level 1: Finish reached!
+]]></output>
+        </test-case>
+        <test-case id="1307" name="ParkLifeLoadsAndDrivesFromItsOriginalGrid" fullname="LevelThreeGenerationTests.ParkLifeLoadsAndDrivesFromItsOriginalGrid" methodname="ParkLifeLoadsAndDrivesFromItsOriginalGrid" classname="LevelThreeGenerationTests" runstate="Runnable" seed="252000116" result="Passed" start-time="2026-12-07 14:38:42Z" end-time="2026-12-07 14:38:50Z" duration="7.630278" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1311" name="LevelTwoGenerationTests" fullname="LevelTwoGenerationTests" classname="LevelTwoGenerationTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-07 14:38:50Z" end-time="2026-12-07 14:39:23Z" duration="33.178902" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1312" name="CameraKeepsSpinningCarInFrameDuringFastFall" fullname="LevelTwoGenerationTests.CameraKeepsSpinningCarInFrameDuringFastFall" methodname="CameraKeepsSpinningCarInFrameDuringFastFall" classname="LevelTwoGenerationTests" runstate="Runnable" seed="2095340312" result="Failed" start-time="2026-12-07 14:38:50Z" end-time="2026-12-07 14:38:55Z" duration="4.661551" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Exception] Exception: UnityTest yielded WaitForEndOfFrame, which is not evoked in batchmode.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UnityEngine.TestTools.Utils.CoroutineRunner+<WrapEnumeratorForChecks>d__8.MoveNext () (at ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEngine.TestRunner/Utils/CoroutineRunner.cs:68)
+UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <93e6391e4688454a985ab5dc6ed6bd98>:0)
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Exception: UnityTest yielded WaitForEndOfFrame, which is not evoked in batchmode.
+UnityEngine.TestTools.Utils.CoroutineRunner+<WrapEnumeratorForChecks>d__8.MoveNext () (at ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEngine.TestRunner/Utils/CoroutineRunner.cs:68)
+UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <93e6391e4688454a985ab5dc6ed6bd98>:0)
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Exception: UnityTest yielded WaitForEndOfFrame, which is not evoked in batchmode.
+UnityEngine.TestTools.Utils.CoroutineRunner+<WrapEnumeratorForChecks>d__8.MoveNext () (at ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEngine.TestRunner/Utils/CoroutineRunner.cs:68)
+UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <93e6391e4688454a985ab5dc6ed6bd98>:0)
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+]]></output>
+        </test-case>
+        <test-case id="1314" name="DriveStormChasingFromGridToFinish" fullname="LevelTwoGenerationTests.DriveStormChasingFromGridToFinish" methodname="DriveStormChasingFromGridToFinish" classname="LevelTwoGenerationTests" runstate="Explicit" seed="355437761" result="Passed" start-time="2026-12-07 14:38:55Z" end-time="2026-12-07 14:39:16Z" duration="20.935329" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="_SKIPREASON" value="Campaign gate. Requires a verified driving route through Storm Chasing." />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Renegade Racing Level 1: Finish reached!
+Renegade Racing Level 1: Finish reached!
+]]></output>
+        </test-case>
+        <test-case id="1313" name="GeneratedStormChasingLoadsWithOriginalRaceData" fullname="LevelTwoGenerationTests.GeneratedStormChasingLoadsWithOriginalRaceData" methodname="GeneratedStormChasingLoadsWithOriginalRaceData" classname="LevelTwoGenerationTests" runstate="Runnable" seed="1160260027" result="Passed" start-time="2026-12-07 14:39:16Z" end-time="2026-12-07 14:39:23Z" duration="7.578988" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1415" name="RR.RedCanyon.PlayModeTests.dll" fullname="C:/Users/Majri/Documents/RenegadeRacing-Cleaned/Library/ScriptAssemblies/RR.RedCanyon.PlayModeTests.dll" runstate="Runnable" testcasecount="30" result="Failed" site="Child" start-time="2026-12-07 14:39:23Z" end-time="2026-12-07 14:39:36Z" duration="12.900861" total="6" passed="2" failed="4" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="35544" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1374" name="RedCanyonTests" fullname="RedCanyonTests" classname="RedCanyonTests" runstate="Runnable" testcasecount="30" result="Failed" site="Child" start-time="2026-12-07 14:39:23Z" end-time="2026-12-07 14:39:36Z" duration="12.894051" total="6" passed="2" failed="4" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="ParameterizedMethod" id="1410" name="ActualLandingChassisAndOriginalConeContacts" fullname="RedCanyonTests.ActualLandingChassisAndOriginalConeContacts" classname="RedCanyonTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-07 14:39:23Z" end-time="2026-12-07 14:39:34Z" duration="11.012527" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="90000" />
+          </properties>
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-case id="1407" name="ActualLandingChassisAndOriginalConeContacts(19)" fullname="RedCanyonTests.ActualLandingChassisAndOriginalConeContacts(19)" methodname="ActualLandingChassisAndOriginalConeContacts" classname="RedCanyonTests" runstate="Runnable" seed="349800764" result="Failed" label="Error" start-time="2026-12-07 14:39:23Z" end-time="2026-12-07 14:39:24Z" duration="0.249666" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+              <stack-trace><![CDATA[  at RedCanyonTests+<ActualLandingChassisAndOriginalConeContacts>d__11.MoveNext () [0x0006f] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\EnvironmentPacks\RedCanyon\Tests\PlayMode\RedCanyonTests.cs:227 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1408" name="ActualLandingChassisAndOriginalConeContacts(20)" fullname="RedCanyonTests.ActualLandingChassisAndOriginalConeContacts(20)" methodname="ActualLandingChassisAndOriginalConeContacts" classname="RedCanyonTests" runstate="Runnable" seed="1756348413" result="Passed" start-time="2026-12-07 14:39:24Z" end-time="2026-12-07 14:39:29Z" duration="5.404706" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1409" name="ActualLandingChassisAndOriginalConeContacts(21)" fullname="RedCanyonTests.ActualLandingChassisAndOriginalConeContacts(21)" methodname="ActualLandingChassisAndOriginalConeContacts" classname="RedCanyonTests" runstate="Runnable" seed="817230274" result="Passed" start-time="2026-12-07 14:39:29Z" end-time="2026-12-07 14:39:34Z" duration="5.355325" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="ParameterizedMethod" id="1414" name="OriginalCoinRealContactPaysOnceAfterRestart" fullname="RedCanyonTests.OriginalCoinRealContactPaysOnceAfterRestart" classname="RedCanyonTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-07 14:39:34Z" end-time="2026-12-07 14:39:36Z" duration="1.876140" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-case id="1411" name="OriginalCoinRealContactPaysOnceAfterRestart(19)" fullname="RedCanyonTests.OriginalCoinRealContactPaysOnceAfterRestart(19)" methodname="OriginalCoinRealContactPaysOnceAfterRestart" classname="RedCanyonTests" runstate="Runnable" seed="1492153294" result="Failed" label="Error" start-time="2026-12-07 14:39:34Z" end-time="2026-12-07 14:39:35Z" duration="0.181162" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+              <stack-trace><![CDATA[  at RedCanyonTests+<OriginalCoinRealContactPaysOnceAfterRestart>d__12.MoveNext () [0x000bc] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\EnvironmentPacks\RedCanyon\Tests\PlayMode\RedCanyonTests.cs:274 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1412" name="OriginalCoinRealContactPaysOnceAfterRestart(20)" fullname="RedCanyonTests.OriginalCoinRealContactPaysOnceAfterRestart(20)" methodname="OriginalCoinRealContactPaysOnceAfterRestart" classname="RedCanyonTests" runstate="Runnable" seed="428809762" result="Failed" start-time="2026-12-07 14:39:35Z" end-time="2026-12-07 14:39:35Z" duration="0.862904" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Visible authored coin animates through its spin frames.
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at RedCanyonTests+<OriginalCoinRealContactPaysOnceAfterRestart>d__12.MoveNext () [0x001cd] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\EnvironmentPacks\RedCanyon\Tests\PlayMode\RedCanyonTests.cs:282
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1413" name="OriginalCoinRealContactPaysOnceAfterRestart(21)" fullname="RedCanyonTests.OriginalCoinRealContactPaysOnceAfterRestart(21)" methodname="OriginalCoinRealContactPaysOnceAfterRestart" classname="RedCanyonTests" runstate="Runnable" seed="75076764" result="Failed" start-time="2026-12-07 14:39:35Z" end-time="2026-12-07 14:39:36Z" duration="0.828023" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Visible authored coin animates through its spin frames.
+  Expected: not same as < (UnityEngine.Sprite)>
+  But was:  < (UnityEngine.Sprite)>
+]]></message>
+              <stack-trace><![CDATA[at RedCanyonTests+<OriginalCoinRealContactPaysOnceAfterRestart>d__12.MoveNext () [0x001cd] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\EnvironmentPacks\RedCanyon\Tests\PlayMode\RedCanyonTests.cs:282
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+            </failure>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1442" name="RR.ThunderRidge.PlayModeTests.dll" fullname="C:/Users/Majri/Documents/RenegadeRacing-Cleaned/Library/ScriptAssemblies/RR.ThunderRidge.PlayModeTests.dll" runstate="Runnable" testcasecount="19" result="Passed" start-time="2026-12-07 14:39:36Z" end-time="2026-12-07 14:39:54Z" duration="17.791329" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="35544" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1416" name="ThunderRidgeTests" fullname="ThunderRidgeTests" classname="ThunderRidgeTests" runstate="Runnable" testcasecount="19" result="Passed" start-time="2026-12-07 14:39:36Z" end-time="2026-12-07 14:39:54Z" duration="17.788727" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1437" name="ActualLandingChassisAndOriginalConeContacts" fullname="ThunderRidgeTests.ActualLandingChassisAndOriginalConeContacts" classname="ThunderRidgeTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-07 14:39:36Z" end-time="2026-12-07 14:39:52Z" duration="15.996212" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="90000" />
+          </properties>
+          <test-case id="1434" name="ActualLandingChassisAndOriginalConeContacts(22)" fullname="ThunderRidgeTests.ActualLandingChassisAndOriginalConeContacts(22)" methodname="ActualLandingChassisAndOriginalConeContacts" classname="ThunderRidgeTests" runstate="Runnable" seed="1116697471" result="Passed" start-time="2026-12-07 14:39:36Z" end-time="2026-12-07 14:39:42Z" duration="5.421348" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1435" name="ActualLandingChassisAndOriginalConeContacts(23)" fullname="ThunderRidgeTests.ActualLandingChassisAndOriginalConeContacts(23)" methodname="ActualLandingChassisAndOriginalConeContacts" classname="ThunderRidgeTests" runstate="Runnable" seed="1609410833" result="Passed" start-time="2026-12-07 14:39:42Z" end-time="2026-12-07 14:39:47Z" duration="5.283108" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1436" name="ActualLandingChassisAndOriginalConeContacts(24)" fullname="ThunderRidgeTests.ActualLandingChassisAndOriginalConeContacts(24)" methodname="ActualLandingChassisAndOriginalConeContacts" classname="ThunderRidgeTests" runstate="Runnable" seed="1581658544" result="Passed" start-time="2026-12-07 14:39:47Z" end-time="2026-12-07 14:39:52Z" duration="5.289233" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="ParameterizedMethod" id="1441" name="OriginalCoinRealContactPaysOnceAfterRestart" fullname="ThunderRidgeTests.OriginalCoinRealContactPaysOnceAfterRestart" classname="ThunderRidgeTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-07 14:39:52Z" end-time="2026-12-07 14:39:54Z" duration="1.787915" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+          <test-case id="1438" name="OriginalCoinRealContactPaysOnceAfterRestart(22)" fullname="ThunderRidgeTests.OriginalCoinRealContactPaysOnceAfterRestart(22)" methodname="OriginalCoinRealContactPaysOnceAfterRestart" classname="ThunderRidgeTests" runstate="Runnable" seed="500614371" result="Passed" start-time="2026-12-07 14:39:52Z" end-time="2026-12-07 14:39:53Z" duration="0.584953" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1439" name="OriginalCoinRealContactPaysOnceAfterRestart(23)" fullname="ThunderRidgeTests.OriginalCoinRealContactPaysOnceAfterRestart(23)" methodname="OriginalCoinRealContactPaysOnceAfterRestart" classname="ThunderRidgeTests" runstate="Runnable" seed="211722856" result="Passed" start-time="2026-12-07 14:39:53Z" end-time="2026-12-07 14:39:53Z" duration="0.597998" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1440" name="OriginalCoinRealContactPaysOnceAfterRestart(24)" fullname="ThunderRidgeTests.OriginalCoinRealContactPaysOnceAfterRestart(24)" methodname="OriginalCoinRealContactPaysOnceAfterRestart" classname="ThunderRidgeTests" runstate="Runnable" seed="1994112340" result="Passed" start-time="2026-12-07 14:39:53Z" end-time="2026-12-07 14:39:54Z" duration="0.600182" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Saving results to: C:/Users/Majri/AppData/LocalLow/DefaultCompany/Renegade Racing\TestResults.xml
+Saving results to: C:/Users/Majri/AppData/LocalLow/DefaultCompany/Renegade Racing\TestResults.xml
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

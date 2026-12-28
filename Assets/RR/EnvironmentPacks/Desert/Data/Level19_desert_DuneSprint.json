@@ -1,0 +1,358 @@
+{
+  "schema_version": "rr_custom_environment_level_v2_concept",
+  "level_number": 19,
+  "level_id": "Level19_DuneSprint",
+  "display_name": "Dune Sprint",
+  "biome": "desert",
+  "difficulty": "medium",
+  "pattern_name": "three rolling dune clusters with a long safe acceleration section",
+  "design_intent": "Intro desert rhythm: ride three smooth dunes, shallow troughs, a modest table-top, and a safe final descent.",
+  "status": "DESIGN_ONLY_not_tested_in_Unity",
+  "is_additive_new_scene": true,
+  "target_scene": "Assets/RR/Scenes/Custom/Level19_DuneSprint.unity",
+  "shared_art_root": "Art/desert/",
+  "concept_reference": "References/desert/Desert01_level_concept.png",
+  "terrain": {
+    "ground_type": "dry_sandstone_sand",
+    "track_length_meters_approx": 330,
+    "sample_step_meters_proposed": 0.33,
+    "interpolation_proposed": "monotonic_piecewise_cubic_or_existing_project_spline_with_no_overshoot",
+    "continuous_ground_profile": true,
+    "knots": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 14,
+        "y": 0
+      },
+      {
+        "x": 26,
+        "y": 0.9
+      },
+      {
+        "x": 38,
+        "y": 2.6
+      },
+      {
+        "x": 50,
+        "y": 2.1
+      },
+      {
+        "x": 63,
+        "y": -0.6
+      },
+      {
+        "x": 76,
+        "y": -1.4
+      },
+      {
+        "x": 89,
+        "y": 0.2
+      },
+      {
+        "x": 102,
+        "y": 2.7
+      },
+      {
+        "x": 114,
+        "y": 3.1
+      },
+      {
+        "x": 127,
+        "y": 1.5
+      },
+      {
+        "x": 140,
+        "y": -0.3
+      },
+      {
+        "x": 153,
+        "y": 0.4
+      },
+      {
+        "x": 166,
+        "y": 2.2
+      },
+      {
+        "x": 179,
+        "y": 3.7
+      },
+      {
+        "x": 192,
+        "y": 2.8
+      },
+      {
+        "x": 205,
+        "y": 0.0
+      },
+      {
+        "x": 218,
+        "y": -1.3
+      },
+      {
+        "x": 231,
+        "y": -0.8
+      },
+      {
+        "x": 244,
+        "y": 1.2
+      },
+      {
+        "x": 257,
+        "y": 2.0
+      },
+      {
+        "x": 270,
+        "y": 0.7
+      },
+      {
+        "x": 283,
+        "y": -0.7
+      },
+      {
+        "x": 296,
+        "y": 0.2
+      },
+      {
+        "x": 308,
+        "y": 1.1
+      },
+      {
+        "x": 319,
+        "y": 0
+      },
+      {
+        "x": 330,
+        "y": 0
+      }
+    ],
+    "note": "World unit is assumed to approximate 1 meter only for initial design; Codex must reconcile with current scene/collider scale."
+  },
+  "start": {
+    "x": 8,
+    "spawn_on_terrain_with_vehicle_clearance": true
+  },
+  "finish": {
+    "x": 321,
+    "trigger_only": true
+  },
+  "checkpoints": [
+    {
+      "id": "cp1",
+      "x": 108,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp2",
+      "x": 219,
+      "activation": "crossing_trigger"
+    }
+  ],
+  "coins": [
+    {
+      "x": 19,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 31,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 42,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 53,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 65,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 79,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 88,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 99,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 112,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 123,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 135,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 147,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 158,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 171,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 183,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 195,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 206,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 217,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 229,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 242,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 254,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 267,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 279,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 289,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 300,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 314,
+      "height_above_ground_m_proposed": 1.45
+    }
+  ],
+  "course_landmarks": [
+    {
+      "id": "intro_dune",
+      "from_x": 26,
+      "to_x": 63
+    },
+    {
+      "id": "middle_ridge",
+      "from_x": 89,
+      "to_x": 140
+    },
+    {
+      "id": "tabletop",
+      "from_x": 153,
+      "to_x": 205
+    },
+    {
+      "id": "finish_rollers",
+      "from_x": 244,
+      "to_x": 308
+    }
+  ],
+  "decorations": [
+    {
+      "asset_id": "rocks",
+      "x": 34,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "shrub",
+      "x": 58,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_fence",
+      "x": 93,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "grass",
+      "x": 119,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "barrel",
+      "x": 148,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "rocks",
+      "x": 188,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_fence",
+      "x": 239,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "shrub",
+      "x": 279,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "finish_banner",
+      "x": 323,
+      "collision": "none_until_individually_tested"
+    }
+  ],
+  "weather": {
+    "sky": "bright_blue",
+    "sun": "high",
+    "sand_haze": 0.1,
+    "wind_speed": "light",
+    "parallax_tint": "warm_gold"
+  },
+  "puddles": [],
+  "physics_guards": {
+    "no_changes_to_shared_vehicle_code": true,
+    "wet_surface_friction": "not_applicable",
+    "no_invisible_blocking_props": true,
+    "no_collision_gaps_without_tested_vehicle_speeds": true,
+    "rough_track_surface": "art_and_particles_not_wheel_snagging_small_collision_teeth",
+    "no_global_physics_material_changes": true
+  },
+  "rivals": {
+    "reuse_level_1_replays": false,
+    "requires_new_per_level_recordings_or_safe_adaptive_AI": true,
+    "rival_count": "match_existing_game_scaling_only_after_test"
+  },
+  "testing_requirements": [
+    "Starter Morris should be able to finish without turbo",
+    "Dune troughs must not bottom out wheel suspension",
+    "Vehicle can reach finish with starter car and all available original vehicles",
+    "Real ground collision profile matches visible track edge",
+    "Start, checkpoints, coins and finish trigger once",
+    "No edits to scenes or recorded AI of levels 01–18",
+    "Android device/profile visual and frame-rate test"
+  ]
+}

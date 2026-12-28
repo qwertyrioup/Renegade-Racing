@@ -1,0 +1,511 @@
+{
+  "level_number": 22,
+  "level_id": "Level22_ThunderRidgeIntro",
+  "display_name": "Thunder Ridge Intro",
+  "biome": "thunder_ridge",
+  "difficulty": "hard",
+  "target_scene": "Assets/RR/Scenes/Custom/Level22_ThunderRidgeIntro.unity",
+  "terrain": {
+    "track_length_meters_approx": 420,
+    "knots": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 24,
+        "y": 0
+      },
+      {
+        "x": 35,
+        "y": 0
+      },
+      {
+        "x": 37.28,
+        "y": 0.22
+      },
+      {
+        "x": 38.6,
+        "y": 0.31
+      },
+      {
+        "x": 39.64,
+        "y": 0.53
+      },
+      {
+        "x": 40.5,
+        "y": 0.89
+      },
+      {
+        "x": 41.2,
+        "y": 1.41
+      },
+      {
+        "x": 41.980000000000004,
+        "y": 2.07
+      },
+      {
+        "x": 42.84,
+        "y": 2.85
+      },
+      {
+        "x": 43.620000000000005,
+        "y": 3.65
+      },
+      {
+        "x": 44.08,
+        "y": 3.37
+      },
+      {
+        "x": 44.35,
+        "y": 1.85
+      },
+      {
+        "x": 44.65,
+        "y": 0.55
+      },
+      {
+        "x": 45,
+        "y": 0.03
+      },
+      {
+        "x": 46,
+        "y": -0.39
+      },
+      {
+        "x": 53,
+        "y": -1
+      },
+      {
+        "x": 64,
+        "y": 0
+      },
+      {
+        "x": 75,
+        "y": -2
+      },
+      {
+        "x": 85,
+        "y": -2.5
+      },
+      {
+        "x": 96,
+        "y": -1
+      },
+      {
+        "x": 108,
+        "y": 1
+      },
+      {
+        "x": 118,
+        "y": 0
+      },
+      {
+        "x": 127,
+        "y": 0
+      },
+      {
+        "x": 135,
+        "y": -2
+      },
+      {
+        "x": 144,
+        "y": -3
+      },
+      {
+        "x": 152,
+        "y": -3
+      },
+      {
+        "x": 159,
+        "y": -2
+      },
+      {
+        "x": 165,
+        "y": 0
+      },
+      {
+        "x": 169,
+        "y": 3
+      },
+      {
+        "x": 171,
+        "y": 4.7
+      },
+      {
+        "x": 172,
+        "y": 5.4
+      },
+      {
+        "x": 173,
+        "y": 4.8
+      },
+      {
+        "x": 175,
+        "y": 1
+      },
+      {
+        "x": 183,
+        "y": -1
+      },
+      {
+        "x": 198,
+        "y": 0
+      },
+      {
+        "x": 207,
+        "y": 0
+      },
+      {
+        "x": 213,
+        "y": 3
+      },
+      {
+        "x": 218,
+        "y": 6
+      },
+      {
+        "x": 236,
+        "y": 6
+      },
+      {
+        "x": 248,
+        "y": 3
+      },
+      {
+        "x": 262,
+        "y": -1
+      },
+      {
+        "x": 275,
+        "y": -2
+      },
+      {
+        "x": 283,
+        "y": 1
+      },
+      {
+        "x": 291,
+        "y": 5
+      },
+      {
+        "x": 296,
+        "y": 8
+      },
+      {
+        "x": 300,
+        "y": 10
+      },
+      {
+        "x": 302,
+        "y": 11
+      },
+      {
+        "x": 306,
+        "y": 3
+      },
+      {
+        "x": 318,
+        "y": 3
+      },
+      {
+        "x": 330,
+        "y": 0
+      },
+      {
+        "x": 340,
+        "y": -1
+      },
+      {
+        "x": 350,
+        "y": 1
+      },
+      {
+        "x": 355,
+        "y": 4
+      },
+      {
+        "x": 357,
+        "y": 5.5
+      },
+      {
+        "x": 358,
+        "y": 4
+      },
+      {
+        "x": 363,
+        "y": 0
+      },
+      {
+        "x": 375,
+        "y": -2
+      },
+      {
+        "x": 386,
+        "y": 0
+      },
+      {
+        "x": 395,
+        "y": 3
+      },
+      {
+        "x": 398,
+        "y": 4
+      },
+      {
+        "x": 399,
+        "y": 2
+      },
+      {
+        "x": 405,
+        "y": 0
+      },
+      {
+        "x": 420,
+        "y": 0
+      }
+    ]
+  },
+  "start": {
+    "x": 8
+  },
+  "finish": {
+    "x": 411
+  },
+  "checkpoints": [
+    {
+      "id": "cp1",
+      "x": 116
+    },
+    {
+      "id": "cp2",
+      "x": 207
+    },
+    {
+      "id": "cp3",
+      "x": 325
+    }
+  ],
+  "coins": [
+    {
+      "x": 24,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 34,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 44,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 54,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 64,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 74,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 84,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 94,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 104,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 114,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 124,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 134,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 144,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 154,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 164,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 174,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 184,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 194,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 204,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 214,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 224,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 234,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 244,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 254,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 264,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 274,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 284,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 294,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 314,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 324,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 334,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 344,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 354,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 364,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 374,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 384,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 394,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 404,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    }
+  ],
+  "decorations": [],
+  "puddles": [
+    {
+      "from_x": 67,
+      "to_x": 89
+    },
+    {
+      "from_x": 137,
+      "to_x": 157
+    },
+    {
+      "from_x": 264,
+      "to_x": 279
+    },
+    {
+      "from_x": 370,
+      "to_x": 389
+    }
+  ],
+  "weather": {
+    "storm_intensity": 0.7,
+    "fog_intensity": 0.14
+  },
+  "bridge_from": 218,
+  "bridge_to": 236,
+  "gap_from": 300,
+  "gap_to": 306,
+  "gaps": [
+    {
+      "start": 300,
+      "end": 306
+    }
+  ],
+  "cones": [
+    28,
+    62,
+    119,
+    203,
+    244,
+    333,
+    391
+  ],
+  "stunts": [
+    {
+      "id": "intro-kicker",
+      "kind": "kicker",
+      "launch_x": 41.8,
+      "landing_start": 48,
+      "landing_end": 65,
+      "jump_input": true
+    },
+    {
+      "id": "mud-bowl",
+      "kind": "bowl launch",
+      "launch_x": 168,
+      "landing_start": 178,
+      "landing_end": 207,
+      "jump_input": false
+    },
+    {
+      "id": "ridge-drop",
+      "kind": "step-down",
+      "launch_x": 298,
+      "landing_start": 308,
+      "landing_end": 330,
+      "jump_input": false
+    }
+  ]
+}

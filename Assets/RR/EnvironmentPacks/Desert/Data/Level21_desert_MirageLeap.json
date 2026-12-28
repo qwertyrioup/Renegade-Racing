@@ -1,0 +1,423 @@
+{
+  "schema_version": "rr_custom_environment_level_v2_concept",
+  "level_number": 21,
+  "level_id": "Level21_MirageLeap",
+  "display_name": "Mirage Leap",
+  "biome": "desert",
+  "difficulty": "very_hard",
+  "pattern_name": "wide speed-building basin followed by two high dune crests and extended high-speed final sequence",
+  "design_intent": "Desert finale: long fast dunes and two high ridges, with deliberate crest-to-landing jumps only after vehicle tests.",
+  "status": "DESIGN_ONLY_not_tested_in_Unity",
+  "is_additive_new_scene": true,
+  "target_scene": "Assets/RR/Scenes/Custom/Level21_MirageLeap.unity",
+  "shared_art_root": "Art/desert/",
+  "concept_reference": "References/desert/Desert01_level_concept.png",
+  "terrain": {
+    "ground_type": "dry_sandstone_sand",
+    "track_length_meters_approx": 430,
+    "sample_step_meters_proposed": 0.33,
+    "interpolation_proposed": "monotonic_piecewise_cubic_or_existing_project_spline_with_no_overshoot",
+    "continuous_ground_profile": true,
+    "knots": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 16,
+        "y": 0
+      },
+      {
+        "x": 31,
+        "y": 0.7
+      },
+      {
+        "x": 46,
+        "y": 2.5
+      },
+      {
+        "x": 61,
+        "y": 4.8
+      },
+      {
+        "x": 76,
+        "y": 3.6
+      },
+      {
+        "x": 91,
+        "y": -0.7
+      },
+      {
+        "x": 106,
+        "y": -2.8
+      },
+      {
+        "x": 121,
+        "y": -1.8
+      },
+      {
+        "x": 136,
+        "y": 2.2
+      },
+      {
+        "x": 151,
+        "y": 6.4
+      },
+      {
+        "x": 166,
+        "y": 9.0
+      },
+      {
+        "x": 181,
+        "y": 7.3
+      },
+      {
+        "x": 196,
+        "y": 1.8
+      },
+      {
+        "x": 211,
+        "y": -2.3
+      },
+      {
+        "x": 226,
+        "y": -3.2
+      },
+      {
+        "x": 241,
+        "y": 0.1
+      },
+      {
+        "x": 256,
+        "y": 4.8
+      },
+      {
+        "x": 271,
+        "y": 8.5
+      },
+      {
+        "x": 286,
+        "y": 11.5
+      },
+      {
+        "x": 300,
+        "y": 10.5
+      },
+      {
+        "x": 315,
+        "y": 5.2
+      },
+      {
+        "x": 330,
+        "y": -0.8
+      },
+      {
+        "x": 345,
+        "y": -2.4
+      },
+      {
+        "x": 360,
+        "y": 0.6
+      },
+      {
+        "x": 375,
+        "y": 4.2
+      },
+      {
+        "x": 390,
+        "y": 6.1
+      },
+      {
+        "x": 405,
+        "y": 3.1
+      },
+      {
+        "x": 418,
+        "y": 0.5
+      },
+      {
+        "x": 430,
+        "y": 0.5
+      }
+    ],
+    "note": "World unit is assumed to approximate 1 meter only for initial design; Codex must reconcile with current scene/collider scale."
+  },
+  "start": {
+    "x": 8,
+    "spawn_on_terrain_with_vehicle_clearance": true
+  },
+  "finish": {
+    "x": 421,
+    "trigger_only": true
+  },
+  "checkpoints": [
+    {
+      "id": "cp1",
+      "x": 115,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp2",
+      "x": 231,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp3",
+      "x": 353,
+      "activation": "crossing_trigger"
+    }
+  ],
+  "coins": [
+    {
+      "x": 17,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 31,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 42,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 54,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 65,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 79,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 91,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 102,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 114,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 125,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 136,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 149,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 162,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 172,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 187,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 197,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 209,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 220,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 235,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 246,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 259,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 270,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 280,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 293,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 305,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 316,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 331,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 341,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 352,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 366,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 376,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 390,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 401,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 413,
+      "height_above_ground_m_proposed": 1.65
+    }
+  ],
+  "course_landmarks": [
+    {
+      "id": "speed_basin",
+      "from_x": 76,
+      "to_x": 136
+    },
+    {
+      "id": "first_crest_launch",
+      "from_x": 151,
+      "to_x": 196
+    },
+    {
+      "id": "recovery_valley",
+      "from_x": 211,
+      "to_x": 241
+    },
+    {
+      "id": "second_high_crest",
+      "from_x": 256,
+      "to_x": 330
+    },
+    {
+      "id": "final_ridge",
+      "from_x": 360,
+      "to_x": 405
+    }
+  ],
+  "decorations": [
+    {
+      "asset_id": "rocks",
+      "x": 48,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_fence",
+      "x": 77,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "shrub",
+      "x": 111,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "rocks",
+      "x": 150,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_fence",
+      "x": 181,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "flag_pole",
+      "x": 237,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "rocks",
+      "x": 269,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_fence",
+      "x": 303,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "barrel",
+      "x": 331,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "rocks",
+      "x": 375,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "finish_banner",
+      "x": 423,
+      "collision": "none_until_individually_tested"
+    }
+  ],
+  "weather": {
+    "sky": "sunset_glow",
+    "sun": "low",
+    "sand_haze": 0.3,
+    "wind_speed": "strong",
+    "parallax_tint": "amber"
+  },
+  "puddles": [],
+  "physics_guards": {
+    "no_changes_to_shared_vehicle_code": true,
+    "wet_surface_friction": "not_applicable",
+    "no_invisible_blocking_props": true,
+    "no_collision_gaps_without_tested_vehicle_speeds": true,
+    "rough_track_surface": "art_and_particles_not_wheel_snagging_small_collision_teeth",
+    "no_global_physics_material_changes": true
+  },
+  "rivals": {
+    "reuse_level_1_replays": false,
+    "requires_new_per_level_recordings_or_safe_adaptive_AI": true,
+    "rival_count": "match_existing_game_scaling_only_after_test"
+  },
+  "testing_requirements": [
+    "Do not introduce real gaps until all cars demonstrate controlled jumps",
+    "Check camera at high crest x 286",
+    "Verify no track pieces clip underside of vehicles",
+    "Vehicle can reach finish with starter car and all available original vehicles",
+    "Real ground collision profile matches visible track edge",
+    "Start, checkpoints, coins and finish trigger once",
+    "No edits to scenes or recorded AI of levels 01–18",
+    "Android device/profile visual and frame-rate test"
+  ]
+}

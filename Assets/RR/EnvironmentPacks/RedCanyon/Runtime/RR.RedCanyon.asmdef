@@ -1,0 +1,4 @@
+{
+  "name": "RR.RedCanyon",
+  "references": ["RenegadeRacing", "RR.CustomEnvironments"]
+}

@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: 1e1ffe1e4af47f34887835d15e96de7d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5894421121983559913
+    second: DarkIndigoRim_0
+  - first:
+      213: 7210041436782212703
+    second: DarkIndigoRim_1
+  - first:
+      213: -8326681422025303782
+    second: DarkIndigoRim_2
+  - first:
+      213: -386009414119310805
+    second: DarkIndigoRim_3
+  - first:
+      213: 6857408964757534263
+    second: DarkIndigoRim_4
+  - first:
+      213: 6644515504463864673
+    second: DarkIndigoRim_5
+  - first:
+      213: 8880491483757401546
+    second: DarkIndigoRim_6
+  - first:
+      213: -2215423192891455875
+    second: DarkIndigoRim_7
+  - first:
+      213: 8797906945888021519
+    second: DarkIndigoRim_8
+  - first:
+      213: 1847838523640988611
+    second: DarkIndigoRim_9
+  - first:
+      213: 3388954047921446050
+    second: DarkIndigoRim_10
+  - first:
+      213: -6658515819684542280
+    second: DarkIndigoRim_11
+  - first:
+      213: 8089746932897664928
+    second: DarkIndigoRim_12
+  - first:
+      213: -4244566103050990629
+    second: DarkIndigoRim_13
+  - first:
+      213: 4688436172551625741
+    second: DarkIndigoRim_14
+  - first:
+      213: 6501834465909701644
+    second: DarkIndigoRim_15
+  - first:
+      213: -6833197621306518207
+    second: DarkIndigoRim_16
+  - first:
+      213: -5716093910798634365
+    second: DarkIndigoRim_17
+  - first:
+      213: -6327591961081166215
+    second: DarkIndigoRim_18
+  - first:
+      213: -6035073419427640548
+    second: DarkIndigoRim_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DarkIndigoRim_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 145
+        width: 2172
+        height: 497
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7174c93383fc23ea0800000000000000
+      internalID: -5894421121983559913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_1
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 208
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56304f7c763f0460800000000000000
+      internalID: 7210041436782212703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_2
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 195
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1956520d5fa17c80800000000000000
+      internalID: -8326681422025303782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_3
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 196
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a3677ab7e94aaf0800000000000000
+      internalID: -386009414119310805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_4
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 178
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736b3ff0f196a2f50800000000000000
+      internalID: 6857408964757534263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_5
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 182
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163e42ca5af063c50800000000000000
+      internalID: 6644515504463864673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_6
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 192
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5dd3024f7dd3b70800000000000000
+      internalID: 8880491483757401546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_7
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 223
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d760b88085c3141e0800000000000000
+      internalID: -2215423192891455875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_8
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 192
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ce89401c1781a70800000000000000
+      internalID: 8797906945888021519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_9
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 192
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c347e3d857d4a910800000000000000
+      internalID: 1847838523640988611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_10
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 208
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acda7a40cbf70f20800000000000000
+      internalID: 3388954047921446050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_11
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 210
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8426ce3233893a0800000000000000
+      internalID: -6658515819684542280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_12
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 212
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afcb2269fd844070800000000000000
+      internalID: 8089746932897664928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_13
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 218
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb4bf13e954815c0800000000000000
+      internalID: -4244566103050990629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_14
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 192
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c1809cbdba01140800000000000000
+      internalID: 4688436172551625741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_15
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 182
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c70f0aff72b3a50800000000000000
+      internalID: 6501834465909701644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_16
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 165
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1451bfd97fa9b21a0800000000000000
+      internalID: -6833197621306518207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_17
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 206
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382f2109fda5ca0b0800000000000000
+      internalID: -5716093910798634365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_18
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 232
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976c32ce2a0ef28a0800000000000000
+      internalID: -6327591961081166215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkIndigoRim_19
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 223
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b0d9143bc1f3ca0800000000000000
+      internalID: -6035073419427640548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DarkIndigoRim_0: -5894421121983559913
+      DarkIndigoRim_1: 7210041436782212703
+      DarkIndigoRim_10: 3388954047921446050
+      DarkIndigoRim_11: -6658515819684542280
+      DarkIndigoRim_12: 8089746932897664928
+      DarkIndigoRim_13: -4244566103050990629
+      DarkIndigoRim_14: 4688436172551625741
+      DarkIndigoRim_15: 6501834465909701644
+      DarkIndigoRim_16: -6833197621306518207
+      DarkIndigoRim_17: -5716093910798634365
+      DarkIndigoRim_18: -6327591961081166215
+      DarkIndigoRim_19: -6035073419427640548
+      DarkIndigoRim_2: -8326681422025303782
+      DarkIndigoRim_3: -386009414119310805
+      DarkIndigoRim_4: 6857408964757534263
+      DarkIndigoRim_5: 6644515504463864673
+      DarkIndigoRim_6: 8880491483757401546
+      DarkIndigoRim_7: -2215423192891455875
+      DarkIndigoRim_8: 8797906945888021519
+      DarkIndigoRim_9: 1847838523640988611
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

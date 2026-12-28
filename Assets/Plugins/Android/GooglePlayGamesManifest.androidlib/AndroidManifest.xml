@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play Games setup replaces this guest manifest with the configured manifest. -->
+<manifest package="com.google.example.games.mainlibproj" />

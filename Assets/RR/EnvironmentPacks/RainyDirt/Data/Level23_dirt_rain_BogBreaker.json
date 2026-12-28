@@ -1,0 +1,433 @@
+{
+  "schema_version": "rr_custom_environment_level_v2_concept",
+  "level_number": 23,
+  "level_id": "Level23_BogBreaker",
+  "display_name": "Bog Breaker",
+  "biome": "dirt_rain",
+  "difficulty": "hard",
+  "pattern_name": "triple puddle basins separated by steep rutted hill climbs",
+  "design_intent": "Mud race with long wet climbs, triple splash valleys, exposed slick rocks and a rough timber-ramp visual.",
+  "status": "DESIGN_ONLY_not_tested_in_Unity",
+  "is_additive_new_scene": true,
+  "target_scene": "Assets/RR/Scenes/Custom/Level23_BogBreaker.unity",
+  "shared_art_root": "Art/dirt_rain/",
+  "concept_reference": "References/dirt_rain/RainyDirt01_level_concept.png",
+  "terrain": {
+    "ground_type": "deep_wet_mud",
+    "track_length_meters_approx": 390,
+    "sample_step_meters_proposed": 0.33,
+    "interpolation_proposed": "monotonic_piecewise_cubic_or_existing_project_spline_with_no_overshoot",
+    "continuous_ground_profile": true,
+    "knots": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 14,
+        "y": 0
+      },
+      {
+        "x": 28,
+        "y": -1.6
+      },
+      {
+        "x": 42,
+        "y": -3.5
+      },
+      {
+        "x": 55,
+        "y": -2.4
+      },
+      {
+        "x": 69,
+        "y": 1.2
+      },
+      {
+        "x": 83,
+        "y": 4.3
+      },
+      {
+        "x": 97,
+        "y": 3.6
+      },
+      {
+        "x": 111,
+        "y": -0.8
+      },
+      {
+        "x": 125,
+        "y": -3.0
+      },
+      {
+        "x": 139,
+        "y": -2.5
+      },
+      {
+        "x": 153,
+        "y": 0.9
+      },
+      {
+        "x": 166,
+        "y": 4.7
+      },
+      {
+        "x": 180,
+        "y": 7.2
+      },
+      {
+        "x": 194,
+        "y": 4.6
+      },
+      {
+        "x": 208,
+        "y": -0.7
+      },
+      {
+        "x": 222,
+        "y": -3.4
+      },
+      {
+        "x": 236,
+        "y": -2.8
+      },
+      {
+        "x": 250,
+        "y": 0.7
+      },
+      {
+        "x": 264,
+        "y": 5.2
+      },
+      {
+        "x": 278,
+        "y": 7.7
+      },
+      {
+        "x": 292,
+        "y": 5.0
+      },
+      {
+        "x": 306,
+        "y": 0.3
+      },
+      {
+        "x": 320,
+        "y": -2.9
+      },
+      {
+        "x": 334,
+        "y": -1.6
+      },
+      {
+        "x": 348,
+        "y": 2.0
+      },
+      {
+        "x": 362,
+        "y": 3.6
+      },
+      {
+        "x": 376,
+        "y": 0.7
+      },
+      {
+        "x": 390,
+        "y": 0.7
+      }
+    ],
+    "note": "World unit is assumed to approximate 1 meter only for initial design; Codex must reconcile with current scene/collider scale."
+  },
+  "start": {
+    "x": 8,
+    "spawn_on_terrain_with_vehicle_clearance": true
+  },
+  "finish": {
+    "x": 381,
+    "trigger_only": true
+  },
+  "checkpoints": [
+    {
+      "id": "cp1",
+      "x": 106,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp2",
+      "x": 210,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp3",
+      "x": 314,
+      "activation": "crossing_trigger"
+    }
+  ],
+  "coins": [
+    {
+      "x": 19,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 31,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 43,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 52,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 66,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 77,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 89,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 100,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 112,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 124,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 135,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 148,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 158,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 171,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 184,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 195,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 207,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 220,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 231,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 241,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 256,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 267,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 279,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 291,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 304,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 313,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 326,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 337,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 350,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 362,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 372,
+      "height_above_ground_m_proposed": 1.45
+    }
+  ],
+  "course_landmarks": [
+    {
+      "id": "bog_one",
+      "from_x": 28,
+      "to_x": 55
+    },
+    {
+      "id": "first_wet_wall",
+      "from_x": 69,
+      "to_x": 111
+    },
+    {
+      "id": "bog_two",
+      "from_x": 111,
+      "to_x": 139
+    },
+    {
+      "id": "rutted_middle_summit",
+      "from_x": 153,
+      "to_x": 208
+    },
+    {
+      "id": "bog_three",
+      "from_x": 306,
+      "to_x": 334
+    }
+  ],
+  "decorations": [
+    {
+      "asset_id": "slippery_warning",
+      "x": 23,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 42,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "broken_fence",
+      "x": 78,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wet_rocks",
+      "x": 99,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 125,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_tires",
+      "x": 152,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "checkpoint",
+      "x": 210,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wet_rocks",
+      "x": 244,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 320,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wood_pole",
+      "x": 349,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "finish_banner",
+      "x": 383,
+      "collision": "none_until_individually_tested"
+    }
+  ],
+  "weather": {
+    "rain": "heavy",
+    "storm_intensity": 0.82,
+    "fog_intensity": 0.3,
+    "lightning": "ambient_only",
+    "sky": "low_thunderclouds",
+    "surface_grip_multiplier_proposed": 0.86
+  },
+  "puddles": [
+    {
+      "from_x": 32,
+      "to_x": 53,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    },
+    {
+      "from_x": 115,
+      "to_x": 139,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    },
+    {
+      "from_x": 210,
+      "to_x": 233,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    },
+    {
+      "from_x": 310,
+      "to_x": 334,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    }
+  ],
+  "physics_guards": {
+    "no_changes_to_shared_vehicle_code": true,
+    "wet_surface_friction": "OFF_by_default_until_scene_isolated_tests",
+    "no_invisible_blocking_props": true,
+    "no_collision_gaps_without_tested_vehicle_speeds": true,
+    "rough_track_surface": "art_and_particles_not_wheel_snagging_small_collision_teeth",
+    "no_global_physics_material_changes": true
+  },
+  "rivals": {
+    "reuse_level_1_replays": false,
+    "requires_new_per_level_recordings_or_safe_adaptive_AI": true,
+    "rival_count": "match_existing_game_scaling_only_after_test"
+  },
+  "testing_requirements": [
+    "Only decorative wooden structures until ramp collision tested",
+    "Allow car to recover from second basin",
+    "Do not use random lightning flashes on HUD",
+    "Vehicle can reach finish with starter car and all available original vehicles",
+    "Real ground collision profile matches visible track edge",
+    "Start, checkpoints, coins and finish trigger once",
+    "No edits to scenes or recorded AI of levels 01–18",
+    "Android device/profile visual and frame-rate test"
+  ]
+}

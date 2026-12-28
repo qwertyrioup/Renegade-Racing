@@ -1,0 +1,766 @@
+{
+  "level_number": 24,
+  "level_id": "Level24_StormSummit",
+  "display_name": "Storm Summit",
+  "biome": "thunder_ridge",
+  "difficulty": "immortal",
+  "target_scene": "Assets/RR/Scenes/Custom/Level24_StormSummit.unity",
+  "terrain": {
+    "track_length_meters_approx": 590,
+    "knots": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 18,
+        "y": 0
+      },
+      {
+        "x": 27,
+        "y": 0
+      },
+      {
+        "x": 29.28,
+        "y": 0.22
+      },
+      {
+        "x": 30.6,
+        "y": 0.31
+      },
+      {
+        "x": 31.64,
+        "y": 0.53
+      },
+      {
+        "x": 32.5,
+        "y": 0.89
+      },
+      {
+        "x": 33.2,
+        "y": 1.41
+      },
+      {
+        "x": 33.980000000000004,
+        "y": 2.07
+      },
+      {
+        "x": 34.84,
+        "y": 2.85
+      },
+      {
+        "x": 35.620000000000005,
+        "y": 3.65
+      },
+      {
+        "x": 36.08,
+        "y": 3.37
+      },
+      {
+        "x": 36.35,
+        "y": 1.85
+      },
+      {
+        "x": 36.65,
+        "y": 0.55
+      },
+      {
+        "x": 37,
+        "y": 0.03
+      },
+      {
+        "x": 38,
+        "y": -0.39
+      },
+      {
+        "x": 42,
+        "y": -2
+      },
+      {
+        "x": 54,
+        "y": -1
+      },
+      {
+        "x": 64,
+        "y": 2
+      },
+      {
+        "x": 70,
+        "y": 4
+      },
+      {
+        "x": 72,
+        "y": 5
+      },
+      {
+        "x": 73,
+        "y": 3
+      },
+      {
+        "x": 79,
+        "y": 0
+      },
+      {
+        "x": 90,
+        "y": -3
+      },
+      {
+        "x": 101,
+        "y": -5
+      },
+      {
+        "x": 111,
+        "y": -4
+      },
+      {
+        "x": 119.7,
+        "y": 3
+      },
+      {
+        "x": 130.7,
+        "y": -1
+      },
+      {
+        "x": 140.7,
+        "y": -4
+      },
+      {
+        "x": 151.7,
+        "y": -4
+      },
+      {
+        "x": 158.7,
+        "y": -3
+      },
+      {
+        "x": 164.7,
+        "y": -1
+      },
+      {
+        "x": 168.7,
+        "y": 2
+      },
+      {
+        "x": 170.7,
+        "y": 4
+      },
+      {
+        "x": 172.7,
+        "y": 7
+      },
+      {
+        "x": 174.2,
+        "y": 10
+      },
+      {
+        "x": 175.7,
+        "y": 12
+      },
+      {
+        "x": 177.0,
+        "y": 4
+      },
+      {
+        "x": 178.3,
+        "y": 4
+      },
+      {
+        "x": 180.7,
+        "y": 4
+      },
+      {
+        "x": 187.7,
+        "y": 2
+      },
+      {
+        "x": 197.7,
+        "y": 3
+      },
+      {
+        "x": 210,
+        "y": 7
+      },
+      {
+        "x": 224,
+        "y": 14
+      },
+      {
+        "x": 238,
+        "y": 18
+      },
+      {
+        "x": 250,
+        "y": 18
+      },
+      {
+        "x": 270,
+        "y": 18
+      },
+      {
+        "x": 282,
+        "y": 12
+      },
+      {
+        "x": 298,
+        "y": 4
+      },
+      {
+        "x": 314,
+        "y": -3
+      },
+      {
+        "x": 325,
+        "y": 0
+      },
+      {
+        "x": 331,
+        "y": 7
+      },
+      {
+        "x": 339,
+        "y": 6
+      },
+      {
+        "x": 345,
+        "y": 9
+      },
+      {
+        "x": 349,
+        "y": 12
+      },
+      {
+        "x": 352,
+        "y": 15
+      },
+      {
+        "x": 354,
+        "y": 16
+      },
+      {
+        "x": 358,
+        "y": 7
+      },
+      {
+        "x": 370,
+        "y": 7
+      },
+      {
+        "x": 382,
+        "y": 1
+      },
+      {
+        "x": 394,
+        "y": -4
+      },
+      {
+        "x": 406,
+        "y": -4
+      },
+      {
+        "x": 418,
+        "y": 0
+      },
+      {
+        "x": 430,
+        "y": 5
+      },
+      {
+        "x": 439,
+        "y": 8
+      },
+      {
+        "x": 442,
+        "y": 10
+      },
+      {
+        "x": 444,
+        "y": 11
+      },
+      {
+        "x": 446,
+        "y": 12
+      },
+      {
+        "x": 449.5,
+        "y": 4.5
+      },
+      {
+        "x": 456,
+        "y": 3
+      },
+      {
+        "x": 466,
+        "y": 0
+      },
+      {
+        "x": 476,
+        "y": 0
+      },
+      {
+        "x": 484,
+        "y": 2
+      },
+      {
+        "x": 488,
+        "y": 5
+      },
+      {
+        "x": 490,
+        "y": 6.5
+      },
+      {
+        "x": 491,
+        "y": 4
+      },
+      {
+        "x": 498,
+        "y": 0
+      },
+      {
+        "x": 507,
+        "y": -1
+      },
+      {
+        "x": 515,
+        "y": 3
+      },
+      {
+        "x": 518,
+        "y": 6
+      },
+      {
+        "x": 520,
+        "y": 7.8
+      },
+      {
+        "x": 521,
+        "y": 5
+      },
+      {
+        "x": 529,
+        "y": 1
+      },
+      {
+        "x": 542,
+        "y": 0
+      },
+      {
+        "x": 550,
+        "y": 3
+      },
+      {
+        "x": 554,
+        "y": 6
+      },
+      {
+        "x": 556,
+        "y": 8
+      },
+      {
+        "x": 557,
+        "y": 5
+      },
+      {
+        "x": 567,
+        "y": 1
+      },
+      {
+        "x": 581,
+        "y": 0
+      },
+      {
+        "x": 590,
+        "y": 0
+      }
+    ]
+  },
+  "start": {
+    "x": 8
+  },
+  "finish": {
+    "x": 581
+  },
+  "checkpoints": [
+    {
+      "id": "cp1",
+      "x": 110
+    },
+    {
+      "id": "cp2",
+      "x": 204
+    },
+    {
+      "id": "cp3",
+      "x": 310
+    },
+    {
+      "id": "cp4",
+      "x": 406
+    },
+    {
+      "id": "cp5",
+      "x": 476
+    }
+  ],
+  "coins": [
+    {
+      "x": 24,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 32,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 40,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 48,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 56,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 64,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 72,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 80,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 88,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 96,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 104,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 112,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 120,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 128,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 136,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 144,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 152,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 160,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 168,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 184,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 192,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 200,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 208,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 216,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 224,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 232,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 240,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 248,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 256,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 264,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 272,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 280,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 288,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 296,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 304,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 312,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 320,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 328,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 336,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 344,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 360,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 368,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 376,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 384,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 392,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 400,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 408,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 416,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 424,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 432,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 440,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 456,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 464,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 472,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 480,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 488,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 496,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 504,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 512,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 520,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 528,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 536,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 544,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    },
+    {
+      "x": 552,
+      "height_above_ground_m_proposed": 0.8300000000000001
+    },
+    {
+      "x": 560,
+      "height_above_ground_m_proposed": 0.9700000000000001
+    },
+    {
+      "x": 568,
+      "height_above_ground_m_proposed": 0.55
+    },
+    {
+      "x": 576,
+      "height_above_ground_m_proposed": 0.6900000000000001
+    }
+  ],
+  "decorations": [],
+  "puddles": [
+    {
+      "from_x": 91,
+      "to_x": 116
+    },
+    {
+      "from_x": 140,
+      "to_x": 157
+    },
+    {
+      "from_x": 302,
+      "to_x": 322
+    },
+    {
+      "from_x": 389,
+      "to_x": 415
+    },
+    {
+      "from_x": 499,
+      "to_x": 514
+    }
+  ],
+  "weather": {
+    "storm_intensity": 1,
+    "fog_intensity": 0.25
+  },
+  "bridge_from": 250,
+  "bridge_to": 270,
+  "gap_from": 174,
+  "gap_to": 177,
+  "gaps": [
+    {
+      "start": 174,
+      "end": 177
+    },
+    {
+      "start": 352,
+      "end": 358
+    },
+    {
+      "start": 444,
+      "end": 449.5
+    }
+  ],
+  "cones": [
+    24,
+    82,
+    118,
+    202,
+    288,
+    320,
+    385,
+    418,
+    474,
+    574
+  ],
+  "stunts": [
+    {
+      "id": "intro-kicker",
+      "kind": "kicker",
+      "launch_x": 33.8,
+      "landing_start": 42,
+      "landing_end": 61,
+      "jump_input": true
+    },
+    {
+      "id": "summit-bowl",
+      "kind": "curved launch",
+      "launch_x": 171.7,
+      "landing_start": 179,
+      "landing_end": 204,
+      "jump_input": false
+    },
+    {
+      "id": "ridge-gap",
+      "kind": "step-down",
+      "launch_x": 350,
+      "landing_start": 360,
+      "landing_end": 386,
+      "jump_input": false
+    },
+    {
+      "id": "final-gap",
+      "kind": "step-down",
+      "launch_x": 442,
+      "landing_start": 452,
+      "landing_end": 474,
+      "jump_input": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "RR.GooglePlayGames",
+  "references": ["RR.Frontend", "Google.Play.Games"],
+  "includePlatforms": ["Android", "Editor"]
+}

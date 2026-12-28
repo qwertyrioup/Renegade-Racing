@@ -1,0 +1,26 @@
+Android development build and level diagnostics — December 7, 2026
+
+Android development APK
+
+Unity 6000.6.5f1 built CrazyRace-Development-2026-12-07.apk from 26 enabled scenes (main menu and Levels 1–25). APK inspection confirmed com.majrirace.dev, a debuggable ARM64 build, minimum API 26, and target API 36. The APK is 291,882,211 bytes. Its SHA-256 is 936C3C60673B292EB9D1EF1BEF3C7F1D94FEDD183681D7B84270EC80BB746634.
+
+The Google Play Games Android library lacked a manifest, so Unity generated a Gradle module without a namespace. The guest manifest uses the namespace from the plugin template. Unity regenerated the stale module scripts and Gradle completed successfully. Play Games setup can replace the guest manifest with its configured manifest. The rebuilt project loaded the original OpenGL ES 3 setting. The Android emulator needed host GPU acceleration after software rendering failed to initialize Unity graphics.
+
+Android guest and layout checks
+
+- The December 3 APK finished Level 1 offline in fourth place, collected 17 of 31 track coins, awarded 71 coins, and unlocked Level 2. The balance and unlock survived a full app restart.
+- The new APK installed over that build and loaded the 71-coin guest profile. It completed Level 2 offline in second place with 27 of 45 track coins. The results screen awarded 121 coins and unlocked Level 3. Retry returned to the countdown with zero race earnings. The 192-coin balance and Level 3 unlock survived a full app restart.
+- Reviewed the garage at 16:9 and 20:9. The controls and labels in the default garage view were readable. The 20:9 garage uses black side margins. Reviewed the Level 1 race HUD at 20:9 on the baseline APK and the Level 2 HUD at 16:9 on the rebuilt APK.
+
+Unity Play Mode and level references
+
+- PlayMode.xml records 35 passes and 40 failures in batch mode. RenderedPlayMode.xml records 22 passes and one failure in the focused rendered rerun. Taking the latest result for each distinct check gives 57 passes and 19 remaining failures.
+- The rendered coin and impact check passed on Levels 2–18. It exercised collider pickups on two launches, verified one increment per pickup, checked spinning frames, the collectCoin clip and the eight-piece burst, and exercised chassis contact and supported props. Other passing fixtures exercised Level 1 cones and racing effects, Level 3 boxes and coin contact, Level 6 perfect-landing audio, and coin and contact checks on Levels 20–24. Clip checks confirm the assets used by the tests. Audible mix and spatial parity still need a listening pass.
+- Levels 2–18 still have 17 failures in the source-data launch fixture. It looks for a SpriteRenderer named Enhanced body artwork. The current Style A renderer uses a mesh. The combined launch fixture stops at that lookup, before its final driving and pickup checks. The separate rendered coin and contact fixture covers those pickups.
+- Two Red Canyon fixture failures remain on Level 19. The fixtures look for RRCustomTrack in the scene, which now uses the native Mud Quarry race setup. The existing Mud Quarry diagnostics document its previous run. A dedicated current contact and coin check is still open for Level 19.
+- Reviewed rendered Game View grids for Levels 1–24 and saved them in Viewport. Compared the Level 1 and Level 2 grid and route samples with the archived Flash recordings. Checked for stray red or magenta pixels, rectangular sprite backings and atlas crops in those samples. No stray red or magenta pixels stood out. The red buses, HUD markers and countdown lights were visible as authored. Some rivals overlap in the Level 2 countdown captures. Camera framing and storm brightness differ from the archived Flash samples. The rectangular sky edge in the offscreen Level 3 capture did not appear in the rendered Level 3 grid.
+- The original ActionScript and XML were used for the coin and authored source checks, including the collectCoin cue and burst. Full route-by-route visual parity, active turbo-vignette comparison, and a current Level 25 run remain open.
+
+First physical device checks
+
+Touch feel, steady frame rate, audio playback and mix, Google Play Games sign-in, ads, and purchase and restore remain to be checked. The emulator smoke run used the offline guest flow.

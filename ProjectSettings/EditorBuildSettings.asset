@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/RR/Frontend/Scenes/MainMenu.unity
+    guid: 8392238df09cfb342baa9e66cceae2f5
+  - enabled: 1
+    path: Assets/RR/Scenes/Level01.unity
+    guid: 77bf4df2b3811fc4bb79a100aeffe5bf
+  - enabled: 1
+    path: Assets/RR/Scenes/Level02.unity
+    guid: 40d72d60a7a24954092994fcda20bdec
+  - enabled: 1
+    path: Assets/RR/Scenes/Level03.unity
+    guid: c5855c24681bdd84d9c278f662b18786
+  - enabled: 1
+    path: Assets/RR/Scenes/Level04.unity
+    guid: f760a123ce5e775459c7a5911cafe9f9
+  - enabled: 1
+    path: Assets/RR/Scenes/Level06.unity
+    guid: c292f332c6eb0e342b212d04f94b2134
+  - enabled: 1
+    path: Assets/RR/Scenes/Level07.unity
+    guid: faf8d96828c67e5489c1a5838c844b6d
+  - enabled: 1
+    path: Assets/RR/Scenes/Level08.unity
+    guid: d7f8c2942f2e8ec489977576481579da
+  - enabled: 1
+    path: Assets/RR/Scenes/Level09.unity
+    guid: 4f0dd9d609c47ff4b93055d94e0cce60
+  - enabled: 1
+    path: Assets/RR/Scenes/Level11.unity
+    guid: 37c6a83f209c79a41941fdf68f5f6765
+  - enabled: 1
+    path: Assets/RR/Scenes/Level12.unity
+    guid: 9e014d3e6b7a01e4292e912efd2f3a93
+  - enabled: 1
+    path: Assets/RR/Scenes/Level14.unity
+    guid: ae26dd25c99077749aa891ed0e4842f7
+  - enabled: 1
+    path: Assets/RR/Scenes/Level15.unity
+    guid: be5a99765417a2a43b378e170516976d
+  - enabled: 1
+    path: Assets/RR/Scenes/Level16.unity
+    guid: a603081da6938094696ccd9884dc28e8
+  - enabled: 1
+    path: Assets/RR/Scenes/Level17.unity
+    guid: e95685a900c2ffe49b23c17a93d80180
+  - enabled: 1
+    path: Assets/RR/Scenes/Level05.unity
+    guid: 56e374f5be65008418226ec2ebbba59d
+  - enabled: 1
+    path: Assets/RR/Scenes/Level10.unity
+    guid: be222dc6b2b926c4594e2a2b92d58a85
+  - enabled: 1
+    path: Assets/RR/Scenes/Level13.unity
+    guid: ddd6170d538b3bf40ad4ccc7ef488839
+  - enabled: 1
+    path: Assets/RR/Scenes/Level18.unity
+    guid: 4ad57baa0ce6b144ab7727d651a9c5ec
+  - enabled: 1
+    path: Assets/RR/Scenes/Custom/Level19_CanyonGateway.unity
+    guid: 54605b67114e55a4dae053da520302ab
+  - enabled: 1
+    path: Assets/RR/Scenes/Custom/Level20_SplitMesa.unity
+    guid: 56055d3cbb949d842af0054896c80ac3
+  - enabled: 1
+    path: Assets/RR/Scenes/Custom/Level21_LastHorizon.unity
+    guid: d2a8d3ea28e0d3b449cd81a003dd5f2d
+  - enabled: 1
+    path: Assets/RR/Scenes/Custom/Level22_ThunderRidgeIntro.unity
+    guid: 7492252d9084c2c459c6a40670667799
+  - enabled: 1
+    path: Assets/RR/Scenes/Custom/Level23_RidgebreakerPass.unity
+    guid: f253670235fc7f34f845a525b1af1705
+  - enabled: 1
+    path: Assets/RR/Scenes/Custom/Level24_StormSummit.unity
+    guid: cb796157c9551584cb001f1c2776afe5
+  - enabled: 1
+    path: Assets/RR/Scenes/Custom/Level25_TheFirstShaft.unity
+    guid: c8c3cc4662e90e74993de330ce6dec03
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

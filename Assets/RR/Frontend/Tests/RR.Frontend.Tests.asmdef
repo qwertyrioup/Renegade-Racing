@@ -1,0 +1,1 @@
+{"name":"RR.Frontend.Tests","references":["RR.Frontend","RenegadeRacing","Unity.ugui","Unity.InputSystem","Unity.TextMeshPro"],"optionalUnityReferences":["TestAssemblies"]}

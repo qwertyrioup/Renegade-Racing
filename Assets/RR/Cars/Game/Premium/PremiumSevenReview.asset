@@ -1,0 +1,308 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de112ba396ee42d47abd3c760736b747, type: 3}
+  m_Name: PremiumSevenReview
+  m_EditorClassIdentifier: RR.Frontend::RR.Frontend.PremiumSevenArtCatalog
+  cars:
+  - id: desert_fang
+    width: 1448
+    height: 1086
+    skins:
+    - id: default
+      assembled: {fileID: 21300000, guid: d7b6f4f33e7f039498eabf88f36953b4, type: 2}
+      body: {fileID: 21300000, guid: db83791c12b79fa4eb8b5b5300e1c4ea, type: 3}
+      rear: {fileID: 21300000, guid: 8cdafbf065c603d4786f06a66c51b4a4, type: 3}
+      front: {fileID: 21300000, guid: a7ba295d012591143a23de85b5610214, type: 3}
+      fallback: {fileID: 21300000, guid: 8dc377d64b7d0f14fb901e84ecffdc86, type: 2}
+      rearCenter: {x: 315, y: 760}
+      frontCenter: {x: 1066, y: 762}
+      cropOrigin: {x: 126, y: 211}
+      rearRadius: 151
+      frontRadius: 151
+    - id: dune_shadow
+      assembled: {fileID: 21300000, guid: 9c2d445405d91d248a80c3a6f9c7fd71, type: 2}
+      body: {fileID: 21300000, guid: c4226c134fda0bd428ad8992a196e5e5, type: 3}
+      rear: {fileID: 21300000, guid: e828ae2f890a30c498d8da11573313b1, type: 3}
+      front: {fileID: 21300000, guid: da9c9ca3ffaa7d64c940ee219435ec28, type: 3}
+      fallback: {fileID: 21300000, guid: 0359d0ad4cbc8574399f9eea1a7d1d0e, type: 2}
+      rearCenter: {x: 315, y: 760}
+      frontCenter: {x: 1066, y: 762}
+      cropOrigin: {x: 126, y: 211}
+      rearRadius: 151
+      frontRadius: 151
+    - id: oasis_rush
+      assembled: {fileID: 21300000, guid: 11968c7d2b142f249b6e05eb28e724ad, type: 2}
+      body: {fileID: 21300000, guid: 4c2bbe039b9c5bc4f857cb70aceede3b, type: 3}
+      rear: {fileID: 21300000, guid: 0a630b57c2a055d42a8a26bcba270f8b, type: 3}
+      front: {fileID: 21300000, guid: 6d15a24261bdab640a8c6ad5fd6e379e, type: 3}
+      fallback: {fileID: 21300000, guid: ef1f8deaa5ed6b44bbbf5913a24c5bc2, type: 2}
+      rearCenter: {x: 315, y: 760}
+      frontCenter: {x: 1066, y: 762}
+      cropOrigin: {x: 126, y: 211}
+      rearRadius: 151
+      frontRadius: 151
+    - id: sandstorm_fury
+      assembled: {fileID: 21300000, guid: 4898fc974bdb5ce42b940c2bc7bd3d29, type: 2}
+      body: {fileID: 21300000, guid: 5d569a41a88021e45966fbeaa32e7f58, type: 3}
+      rear: {fileID: 21300000, guid: d73b353766a08db4497ace9378532e42, type: 3}
+      front: {fileID: 21300000, guid: 80d9fc52aa822f3478d106913cefbd78, type: 3}
+      fallback: {fileID: 21300000, guid: 673293a6ba5bc374eac601325084440b, type: 2}
+      rearCenter: {x: 315, y: 760}
+      frontCenter: {x: 1066, y: 762}
+      cropOrigin: {x: 126, y: 211}
+      rearRadius: 151
+      frontRadius: 151
+    - id: golden_predator
+      assembled: {fileID: 21300000, guid: 63fc48bc4c61ec64ba83110ca608ce1e, type: 2}
+      body: {fileID: 21300000, guid: cb73f99d90109654788be9e62c6b0124, type: 3}
+      rear: {fileID: 21300000, guid: 08530073ea7bc41498efc16c57a3a268, type: 3}
+      front: {fileID: 21300000, guid: 57fd60e85465abe42a29b2b665a0fef8, type: 3}
+      fallback: {fileID: 21300000, guid: 572995f531d339f4fa263489ca460758, type: 2}
+      rearCenter: {x: 315, y: 760}
+      frontCenter: {x: 1066, y: 762}
+      cropOrigin: {x: 126, y: 211}
+      rearRadius: 151
+      frontRadius: 151
+    - id: desert_mirage
+      assembled: {fileID: 21300000, guid: ead806cdbb64c8c4cbec159572c5fb0a, type: 2}
+      body: {fileID: 21300000, guid: f07b20044bd876a4fb48f4a10ee6a94e, type: 3}
+      rear: {fileID: 21300000, guid: 1decdf30725b4be418ddaa95a577a183, type: 3}
+      front: {fileID: 21300000, guid: 2713e541b366c6a4ab2b34b5b2e808aa, type: 3}
+      fallback: {fileID: 21300000, guid: bc020396597561846ba37694d7b96e40, type: 2}
+      rearCenter: {x: 315, y: 760}
+      frontCenter: {x: 1066, y: 762}
+      cropOrigin: {x: 126, y: 211}
+      rearRadius: 151
+      frontRadius: 151
+    fallbackBody: {fileID: 21300000, guid: c9725a42dbb82da44bac97758a9acc55, type: 2}
+    fallbackQuality: New v5 garage illustration; visual-only wheels, race rig not supplied
+    fallbackBaked: 1
+  - id: crimson_viper
+    width: 1448
+    height: 1086
+    skins:
+    - id: default
+      assembled: {fileID: 21300000, guid: 0aed3129441372545982140be83fe11b, type: 2}
+      body: {fileID: 21300000, guid: e617ef2d6998da84c86ef38203723dd0, type: 3}
+      rear: {fileID: 21300000, guid: 23eb30ad3853cb34eb9b71eafd37d6f8, type: 3}
+      front: {fileID: 21300000, guid: 709ba05cf6fde014bac0ba6e01096a07, type: 3}
+      fallback: {fileID: 21300000, guid: 4a51a0e4b8cdd8f4a8a8014b90a34de5, type: 2}
+      rearCenter: {x: 318, y: 655}
+      frontCenter: {x: 1090, y: 668}
+      cropOrigin: {x: 79, y: 320}
+      rearRadius: 139
+      frontRadius: 134
+    - id: midnight_viper
+      assembled: {fileID: 21300000, guid: 9d956c474874ae048bfb2a65e2329122, type: 2}
+      body: {fileID: 21300000, guid: 69de835e1462c3a4e93454608de404ff, type: 3}
+      rear: {fileID: 21300000, guid: c56cd421ac9806e41872f8d4f17b3238, type: 3}
+      front: {fileID: 21300000, guid: 00d386d2b818cb34e93c5459637fcdb8, type: 3}
+      fallback: {fileID: 21300000, guid: 30c8b9e2a68c45d4f885dfde616aa7da, type: 2}
+      rearCenter: {x: 318, y: 655}
+      frontCenter: {x: 1090, y: 668}
+      cropOrigin: {x: 79, y: 320}
+      rearRadius: 139
+      frontRadius: 134
+    - id: arctic_fang
+      assembled: {fileID: 21300000, guid: 003b594e655739d44b4ebcf15c2e2843, type: 2}
+      body: {fileID: 21300000, guid: 0a1ee113ea463144785e014e615cf2cd, type: 3}
+      rear: {fileID: 21300000, guid: 2d9557913694265448df398e00903386, type: 3}
+      front: {fileID: 21300000, guid: f4b702de567e7214e9c38b28c1a7f702, type: 3}
+      fallback: {fileID: 21300000, guid: c3f59e5eb2905b84bacf426036569ec9, type: 2}
+      rearCenter: {x: 318, y: 655}
+      frontCenter: {x: 1090, y: 668}
+      cropOrigin: {x: 79, y: 320}
+      rearRadius: 139
+      frontRadius: 134
+    - id: toxic_strike
+      assembled: {fileID: 21300000, guid: b9c47c04da7143948b0d48313ec6f104, type: 2}
+      body: {fileID: 21300000, guid: 35bd343c8fcc2e64eab711a0dd7ab2e5, type: 3}
+      rear: {fileID: 21300000, guid: 120e56f924ad87149825b5bbd02f7f1a, type: 3}
+      front: {fileID: 21300000, guid: 57e2a76fe0dafed45b69d83ceabd1687, type: 3}
+      fallback: {fileID: 21300000, guid: b6f6b18702df7d04aaec603e42ba5563, type: 2}
+      rearCenter: {x: 318, y: 655}
+      frontCenter: {x: 1090, y: 668}
+      cropOrigin: {x: 79, y: 320}
+      rearRadius: 139
+      frontRadius: 134
+    - id: royal_crimson
+      assembled: {fileID: 21300000, guid: 86f40f5023f28e54e80a3b0f1f585031, type: 2}
+      body: {fileID: 21300000, guid: 00baf236635c1264e8802266a74319f3, type: 3}
+      rear: {fileID: 21300000, guid: 3f2cf1ece57a79b408bf2a65acda76d2, type: 3}
+      front: {fileID: 21300000, guid: 1c6b19ad58df0fb48b4cfef36786a8dd, type: 3}
+      fallback: {fileID: 21300000, guid: dab296098f687c0408e255ab2bd7fde5, type: 2}
+      rearCenter: {x: 318, y: 655}
+      frontCenter: {x: 1090, y: 668}
+      cropOrigin: {x: 79, y: 320}
+      rearRadius: 139
+      frontRadius: 134
+    - id: plasma_serpent
+      assembled: {fileID: 21300000, guid: bec27663aecec6941a25bf57874a4cc0, type: 2}
+      body: {fileID: 21300000, guid: 35efcb42eb7d8764ea405371c4dd05f6, type: 3}
+      rear: {fileID: 21300000, guid: 046eb942f05dcbd4cbb06499538555f4, type: 3}
+      front: {fileID: 21300000, guid: 365649c1311b2bf468a100824dd636ef, type: 3}
+      fallback: {fileID: 21300000, guid: 33c3efd4828206a43a3e02712959948c, type: 2}
+      rearCenter: {x: 318, y: 655}
+      frontCenter: {x: 1090, y: 668}
+      cropOrigin: {x: 79, y: 320}
+      rearRadius: 139
+      frontRadius: 134
+    fallbackBody: {fileID: 21300000, guid: d58d9d94a0343c54886245be54557637, type: 2}
+    fallbackQuality: 'ART_REWORK_REQUIRED: reused older source, enlarged canvas does not add detail'
+    fallbackBaked: 1
+  - id: thunder_beast
+    width: 1448
+    height: 1086
+    skins:
+    - id: default
+      assembled: {fileID: 21300000, guid: 9284199caf6a98145973fd7682daeb0e, type: 2}
+      body: {fileID: 21300000, guid: df21047fc4ae5304880bfa5c2184738f, type: 3}
+      rear: {fileID: 21300000, guid: bc6f79a39f8fc2f43a39baa5d195573b, type: 3}
+      front: {fileID: 21300000, guid: 127e2d302f81fc74f81105df25599eee, type: 3}
+      fallback: {fileID: 21300000, guid: 5acbf9f0014c35148ad4d90bf868e9f0, type: 2}
+      rearCenter: {x: 325, y: 760}
+      frontCenter: {x: 1052, y: 760}
+      cropOrigin: {x: 51, y: 212}
+      rearRadius: 155
+      frontRadius: 155
+    - id: blackout_beast
+      assembled: {fileID: 21300000, guid: 12a32e1ee0755a54aaec5deb907d3dae, type: 2}
+      body: {fileID: 21300000, guid: 5ae540d1a21ab06439ccec259de60517, type: 3}
+      rear: {fileID: 21300000, guid: 5462f254d79f540499c132929891f45d, type: 3}
+      front: {fileID: 21300000, guid: 9ec6e73ff59821f4ba9063443441940c, type: 3}
+      fallback: {fileID: 21300000, guid: f69ff6efe48609845b8b73a19337174f, type: 2}
+      rearCenter: {x: 325, y: 760}
+      frontCenter: {x: 1052, y: 760}
+      cropOrigin: {x: 51, y: 212}
+      rearRadius: 155
+      frontRadius: 155
+    - id: frozen_thunder
+      assembled: {fileID: 21300000, guid: bfd9f09b114daa34597ed4877afd496a, type: 2}
+      body: {fileID: 21300000, guid: 9467e1cee09bc784ca3da996673c9f00, type: 3}
+      rear: {fileID: 21300000, guid: b187c5e38ce434241aa70ae20c6bb497, type: 3}
+      front: {fileID: 21300000, guid: 44ce5cf544b2f7e46bed0ec721052d36, type: 3}
+      fallback: {fileID: 21300000, guid: 9f4eb8b4cde40db4a9bd16a0b30ec9e6, type: 2}
+      rearCenter: {x: 325, y: 760}
+      frontCenter: {x: 1052, y: 760}
+      cropOrigin: {x: 51, y: 212}
+      rearRadius: 155
+      frontRadius: 155
+    - id: molten_thunder
+      assembled: {fileID: 21300000, guid: c3eb5e7c56c6bfa47b282ac6f2d339de, type: 2}
+      body: {fileID: 21300000, guid: f976bac47d253834a91781ba0bdc46c0, type: 3}
+      rear: {fileID: 21300000, guid: 0a0e993325f4a964b8e29896ef6a2c92, type: 3}
+      front: {fileID: 21300000, guid: e24a478c3242110449315411528145c1, type: 3}
+      fallback: {fileID: 21300000, guid: a13c2ff109832ed42a70928dd03e6d12, type: 2}
+      rearCenter: {x: 325, y: 760}
+      frontCenter: {x: 1052, y: 760}
+      cropOrigin: {x: 51, y: 212}
+      rearRadius: 155
+      frontRadius: 155
+    - id: golden_titan
+      assembled: {fileID: 21300000, guid: 385cd8bcaa664974ca39401487a4a79c, type: 2}
+      body: {fileID: 21300000, guid: cfec2ccd34b5fbb44a424a8c1fdcd990, type: 3}
+      rear: {fileID: 21300000, guid: 0e6473f2049629046a5ecb530010f01d, type: 3}
+      front: {fileID: 21300000, guid: a54a4986b96e06e48a93d6eb5f86a009, type: 3}
+      fallback: {fileID: 21300000, guid: 319810a1073b1f24ea14b41c8b6e80a8, type: 2}
+      rearCenter: {x: 325, y: 760}
+      frontCenter: {x: 1052, y: 760}
+      cropOrigin: {x: 51, y: 212}
+      rearRadius: 155
+      frontRadius: 155
+    - id: volt_overdrive
+      assembled: {fileID: 21300000, guid: 5a8788e0974a74a4e9d74ece5b2c4784, type: 2}
+      body: {fileID: 21300000, guid: 71db07f41be6fbb4abfee93c42787ce2, type: 3}
+      rear: {fileID: 21300000, guid: 08ed130e96e6ed647adfcd5c967cc12b, type: 3}
+      front: {fileID: 21300000, guid: 8e689a7aaa4801d4fb6be6072e47de6e, type: 3}
+      fallback: {fileID: 21300000, guid: 45dbb7b82dbecce4ea8350977e6db7e7, type: 2}
+      rearCenter: {x: 325, y: 760}
+      frontCenter: {x: 1052, y: 760}
+      cropOrigin: {x: 51, y: 212}
+      rearRadius: 155
+      frontRadius: 155
+    fallbackBody: {fileID: 21300000, guid: 9bda91463a049bc47a7f20b57222a4cd, type: 2}
+    fallbackQuality: 'ART_REWORK_REQUIRED: reused older source, enlarged canvas does not add detail'
+    fallbackBaked: 1
+  - id: iron_scorpion
+    width: 1448
+    height: 1086
+    skins:
+    - id: default
+      assembled: {fileID: 21300000, guid: 6129760ad170a8745808de3c430144d5, type: 2}
+      body: {fileID: 21300000, guid: 0f21122d078a7ec4b91685f65cd7b7b0, type: 3}
+      rear: {fileID: 21300000, guid: 2f8bf305833d8ba41b7bae4b446d8321, type: 3}
+      front: {fileID: 21300000, guid: 04c9ed17249d6034aba5624528fce025, type: 3}
+      fallback: {fileID: 21300000, guid: 8ba5655eab2f44540bb86bf3eec046a2, type: 2}
+      rearCenter: {x: 352, y: 770}
+      frontCenter: {x: 1065, y: 765}
+      cropOrigin: {x: 96, y: 223}
+      rearRadius: 151
+      frontRadius: 151
+    - id: black_scorpion
+      assembled: {fileID: 21300000, guid: fb4aab4ab8eec7844b82018e3b0696ca, type: 2}
+      body: {fileID: 21300000, guid: 598cae1c2d54f884293e2d8a51c971c6, type: 3}
+      rear: {fileID: 21300000, guid: 335c6efbe46078c4baf89368e076b76e, type: 3}
+      front: {fileID: 21300000, guid: 13b835b5785081249b4c138010ba6e02, type: 3}
+      fallback: {fileID: 21300000, guid: c3763908113e8414fb95dd02f4398c0c, type: 2}
+      rearCenter: {x: 352, y: 770}
+      frontCenter: {x: 1065, y: 765}
+      cropOrigin: {x: 96, y: 223}
+      rearRadius: 151
+      frontRadius: 151
+    - id: arctic_armor
+      assembled: {fileID: 21300000, guid: 5c71ee22cf116924792346e60c9b1dc7, type: 2}
+      body: {fileID: 21300000, guid: 0e1eadaa10c18184491f90cbbad12724, type: 3}
+      rear: {fileID: 21300000, guid: d2058cc5d9ffd8f4c91ea53beeb30326, type: 3}
+      front: {fileID: 21300000, guid: c77832ea42b9ead47951cb0d19313566, type: 3}
+      fallback: {fileID: 21300000, guid: 21b36348b4ebbdb4dbfd2fadb0edb818, type: 2}
+      rearCenter: {x: 352, y: 770}
+      frontCenter: {x: 1065, y: 765}
+      cropOrigin: {x: 96, y: 223}
+      rearRadius: 151
+      frontRadius: 151
+    - id: venom_strike
+      assembled: {fileID: 21300000, guid: 2a5a6d3a71e6fc34690382b4027ee0b4, type: 2}
+      body: {fileID: 21300000, guid: 29818e1628a30bc4cbc35ed13c8c0531, type: 3}
+      rear: {fileID: 21300000, guid: 8584259a4b0b2864d83ffc54c634e2bf, type: 3}
+      front: {fileID: 21300000, guid: 8b18f3035868ca44bb1abbb9cce9cdb0, type: 3}
+      fallback: {fileID: 21300000, guid: caee52f99d0d9c14e8f4ee277af3693f, type: 2}
+      rearCenter: {x: 352, y: 770}
+      frontCenter: {x: 1065, y: 765}
+      cropOrigin: {x: 96, y: 223}
+      rearRadius: 151
+      frontRadius: 151
+    - id: royal_scorpion
+      assembled: {fileID: 21300000, guid: 2393f7b5d598bee4294f5e2c8408c0a4, type: 2}
+      body: {fileID: 21300000, guid: 23cc5c3cd26d17f4d92680b05b3b7188, type: 3}
+      rear: {fileID: 21300000, guid: 826c2a4ea558a3e46b947346b22d5a5b, type: 3}
+      front: {fileID: 21300000, guid: c872b306ae5307647bb42cd45f35c746, type: 3}
+      fallback: {fileID: 21300000, guid: ee81688b1e9797c4191cc94570978024, type: 2}
+      rearCenter: {x: 352, y: 770}
+      frontCenter: {x: 1065, y: 765}
+      cropOrigin: {x: 96, y: 223}
+      rearRadius: 151
+      frontRadius: 151
+    - id: plasma_armor
+      assembled: {fileID: 21300000, guid: 4f4838d314100194cb3903d5f764653e, type: 2}
+      body: {fileID: 21300000, guid: 92921390effcfe1488206cbe12dd7960, type: 3}
+      rear: {fileID: 21300000, guid: 0889d806ece6d664a943ed73344b759d, type: 3}
+      front: {fileID: 21300000, guid: a4fd605e5684a3841b1a512a251fefb3, type: 3}
+      fallback: {fileID: 21300000, guid: a65d99dd21e81354b9c8eeedf9400c41, type: 2}
+      rearCenter: {x: 352, y: 770}
+      frontCenter: {x: 1065, y: 765}
+      cropOrigin: {x: 96, y: 223}
+      rearRadius: 151
+      frontRadius: 151
+    fallbackBody: {fileID: 21300000, guid: 1733cb0a394991b4391a5766c3a4a690, type: 2}
+    fallbackQuality: New v5 garage illustration; visual-only wheels, race rig not supplied
+    fallbackBaked: 1
+  bodyMaterial: {fileID: 2100000, guid: 3aa1608cdb92b334e88df65cc136d5e2, type: 2}

@@ -1,0 +1,71 @@
+{
+  "level": 21,
+  "title": "Red Canyon Run - Last Horizon",
+  "theme": "red_canyon",
+  "difficulty": "very_hard",
+  "design_role": "advanced finale",
+  "layout_pattern": "high speed dune rollers -> very steep mesa climb -> arch crossing -> long jump gap with safe landing -> double-ramp sprint",
+  "length_target_m": 460,
+  "terrain_features": [
+    {
+      "id": "speed_rollers",
+      "sequence": 1,
+      "description": "Several rising rollers that encourage speed but remain clear at race camera zoom"
+    },
+    {
+      "id": "mesa_climb",
+      "sequence": 2,
+      "description": "Steep high-altitude climb tuned in live Play Mode, not just the concept image"
+    },
+    {
+      "id": "arch_crossing",
+      "sequence": 3,
+      "description": "Wide stone arch crossing with reliable continuous collision"
+    },
+    {
+      "id": "jump_gap",
+      "sequence": 4,
+      "description": "Long leap tuned to current game vehicles, with no forced softlock"
+    },
+    {
+      "id": "final_ramps",
+      "sequence": 5,
+      "description": "Two compact hard ramps and clear finish space"
+    }
+  ],
+  "hazards": [
+    "technical double jump",
+    "rock obstacles placed off driving line"
+  ],
+  "checkpoint_plan": "after mesa climb before long jump",
+  "coin_plan": "stunt reward arc balanced with no forced jump failures",
+  "status": "DESIGN_CONCEPT_NOT_TESTED",
+  "asset_manifest": "Documentation/asset_manifest.json",
+  "use_existing_game_assets": {
+    "start_marker": true,
+    "finish_marker": true,
+    "checkpoint_markers": true,
+    "cones": true,
+    "coins": true,
+    "rivals": true,
+    "racing_hud": true
+  },
+  "new_visual_assets_allowed": [
+    "background mesas",
+    "rock cliffs",
+    "canyon pillars",
+    "natural arch/bridge visual",
+    "sandy terrain sprites",
+    "wooden bridge visual",
+    "dry vegetation",
+    "dust effects"
+  ],
+  "hard_constraints": [
+    "Do not overwrite Levels 1\u201318.",
+    "Do not overwrite Levels 22\u201324.",
+    "Keep Level 25 reserved.",
+    "Do not modify shared physics or vehicle sizes.",
+    "Geometry and colliders must match drivable profile and be individually tested.",
+    "Do not treat concept art as actual collider topology."
+  ]
+}

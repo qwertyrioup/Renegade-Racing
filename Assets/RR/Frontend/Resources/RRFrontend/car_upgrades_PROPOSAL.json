@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "status": "PROPOSED_NOT_PREVIOUSLY_AGREED",
+  "headline": "Optional 5-tier per-vehicle upgrades, paid with earned coins; gameplay modifiers require individual car tests",
+  "max_upgrade_level": 5,
+  "enabled_by_default": false,
+  "enable_only_after_level_1_to_18_regression_pass": true,
+  "applies_to": "all 22 ownable cars; no upgrade purchases until car owned",
+  "purchase_currency": "COIN",
+  "iap_available": false,
+  "price_provenance": "NEW PROPOSAL, NOT A RECOVERED AGREEMENT",
+  "shared_upgrade_costs_coins_by_target_level": {
+    "1": 250,
+    "2": 500,
+    "3": 1000,
+    "4": 1750,
+    "5": 2750
+  },
+  "upgrade_categories": [
+    {
+      "id": "engine",
+      "label": "Engine / Top Speed",
+      "stat_ui": "speed",
+      "flash_stat_reference": "statsTopSpeed",
+      "effect": "Optional top speed modifier, mapped to real Unity car controller only after inspection",
+      "proposed_cumulative_bonus_percent_by_level": [
+        0,
+        1.5,
+        3,
+        4.5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "acceleration",
+      "label": "Acceleration",
+      "stat_ui": "acceleration",
+      "flash_stat_reference": "statsAcceleration",
+      "effect": "Optional acceleration modifier after car-specific tuning",
+      "proposed_cumulative_bonus_percent_by_level": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "grip",
+      "label": "Grip / Handling",
+      "stat_ui": "handling",
+      "flash_stat_reference": "statsGrip",
+      "effect": "Optional grip modifier without changing global contact/physics materials",
+      "proposed_cumulative_bonus_percent_by_level": [
+        0,
+        1.5,
+        3,
+        4.5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "turbo",
+      "label": "Turbo Efficiency",
+      "stat_ui": "turbo",
+      "flash_stat_reference": "statsTurbo",
+      "effect": "Optional turbo duration or regeneration modifier ONLY if the actual current car controller supports it",
+      "proposed_cumulative_bonus_percent_by_level": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    }
+  ],
+  "pricing_policy": {
+    "price_is_same_for_all_vehicle_types": true,
+    "premium_cars_have_no_special_real_money_upgrades": true,
+    "upgrades_are_separate_from_skins": true,
+    "max_upgrade_levels_per_car_and_category": 5,
+    "upgrade_price_is_earned_coin_only": true,
+    "no_upgrade_should_change_base_car_definition": true,
+    "upgrades_must_not_affect_rival_ai_or_other_cars": true
+  },
+  "ownership_storage_example": {
+    "vehicle_id": "morris",
+    "engine": 0,
+    "acceleration": 0,
+    "grip": 0,
+    "turbo": 0
+  },
+  "implementation_gates": [
+    "Inspect actual Unity car prefab/controller and save system before hooking in upgrade effects.",
+    "Apply upgrade effect per owned player vehicle instance only, never shared asset or scene.",
+    "Do not alter existing vehicle suspension, wheels, center of mass, or original cars tuning.",
+    "If actual controller cannot safely support a category, disable that category and report unsupported state.",
+    "Expose prices and bonuses as editable configs, not hard-coded.",
+    "Tests must compare before/after baseline drive behavior and all existing levels."
+  ]
+}

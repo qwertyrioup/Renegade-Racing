@@ -1,0 +1,66 @@
+{
+  "level": 20,
+  "title": "Red Canyon Run - Split Mesa",
+  "theme": "red_canyon",
+  "difficulty": "hard",
+  "design_role": "technical",
+  "layout_pattern": "short steep climbs -> switchback-like rolling crests -> alternating cliff ledges -> bridge landing -> rock pillar finish",
+  "length_target_m": 400,
+  "terrain_features": [
+    {
+      "id": "climb_sequence",
+      "sequence": 1,
+      "description": "Two distinct steep but drivable climbs, avoiding wheel snagging"
+    },
+    {
+      "id": "ledge_section",
+      "sequence": 2,
+      "description": "Staggered ledge outlines with smooth collider transitions"
+    },
+    {
+      "id": "bridge_ramp",
+      "sequence": 3,
+      "description": "Wooden bridge approach with grounded landing"
+    },
+    {
+      "id": "rock_pillar_finish",
+      "sequence": 4,
+      "description": "Tight hills with room for finish marker"
+    }
+  ],
+  "hazards": [
+    "difficult landing",
+    "carefully spaced obstacles using existing cone prefab only"
+  ],
+  "checkpoint_plan": "before the bridge",
+  "coin_plan": "high skill route and consistent lower safe route",
+  "status": "DESIGN_CONCEPT_NOT_TESTED",
+  "asset_manifest": "Documentation/asset_manifest.json",
+  "use_existing_game_assets": {
+    "start_marker": true,
+    "finish_marker": true,
+    "checkpoint_markers": true,
+    "cones": true,
+    "coins": true,
+    "rivals": true,
+    "racing_hud": true
+  },
+  "new_visual_assets_allowed": [
+    "background mesas",
+    "rock cliffs",
+    "canyon pillars",
+    "natural arch/bridge visual",
+    "sandy terrain sprites",
+    "wooden bridge visual",
+    "dry vegetation",
+    "dust effects"
+  ],
+  "hard_constraints": [
+    "Do not overwrite Levels 1\u201318.",
+    "Do not overwrite Levels 22\u201324.",
+    "Keep Level 25 reserved.",
+    "Do not modify shared physics or vehicle sizes.",
+    "Geometry and colliders must match drivable profile and be individually tested.",
+    "Do not treat concept art as actual collider topology."
+  ]
+}

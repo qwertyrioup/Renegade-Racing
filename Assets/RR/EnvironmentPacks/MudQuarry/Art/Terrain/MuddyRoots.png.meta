@@ -1,0 +1,3993 @@
+fileFormatVersion: 2
+guid: 837759e6f32a1244a847c80b97d56851
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1926956692711772074
+    second: MuddyRoots_0
+  - first:
+      213: 5381864154051349956
+    second: MuddyRoots_1
+  - first:
+      213: -1153409182825171565
+    second: MuddyRoots_2
+  - first:
+      213: -4767576464654006901
+    second: MuddyRoots_3
+  - first:
+      213: -3722360335835607126
+    second: MuddyRoots_4
+  - first:
+      213: 1241464657159853255
+    second: MuddyRoots_5
+  - first:
+      213: -5032537724965121831
+    second: MuddyRoots_6
+  - first:
+      213: -845800802855921612
+    second: MuddyRoots_7
+  - first:
+      213: -2416680419696261425
+    second: MuddyRoots_8
+  - first:
+      213: -2213235856911288233
+    second: MuddyRoots_9
+  - first:
+      213: -1451948741677548463
+    second: MuddyRoots_10
+  - first:
+      213: -489242814419325254
+    second: MuddyRoots_11
+  - first:
+      213: -8443034245140377978
+    second: MuddyRoots_12
+  - first:
+      213: 7770333110772004752
+    second: MuddyRoots_13
+  - first:
+      213: 244873107858921532
+    second: MuddyRoots_14
+  - first:
+      213: 7192215999039466517
+    second: MuddyRoots_15
+  - first:
+      213: 2109998347414131152
+    second: MuddyRoots_16
+  - first:
+      213: 8116589929052377745
+    second: MuddyRoots_17
+  - first:
+      213: -5756208926537998633
+    second: MuddyRoots_18
+  - first:
+      213: 9143739884594862152
+    second: MuddyRoots_19
+  - first:
+      213: -7265358487929357694
+    second: MuddyRoots_20
+  - first:
+      213: -3336596789895142237
+    second: MuddyRoots_21
+  - first:
+      213: -651808438827668724
+    second: MuddyRoots_22
+  - first:
+      213: 370740596602044134
+    second: MuddyRoots_23
+  - first:
+      213: 6482355205366125380
+    second: MuddyRoots_24
+  - first:
+      213: 6422730531546702339
+    second: MuddyRoots_25
+  - first:
+      213: 7678553039746488788
+    second: MuddyRoots_26
+  - first:
+      213: 6010922893917196579
+    second: MuddyRoots_27
+  - first:
+      213: -7266904883423114231
+    second: MuddyRoots_28
+  - first:
+      213: 8717776289912835289
+    second: MuddyRoots_29
+  - first:
+      213: 6325738763539474365
+    second: MuddyRoots_30
+  - first:
+      213: -2404991243681209911
+    second: MuddyRoots_31
+  - first:
+      213: 6162087542381800297
+    second: MuddyRoots_32
+  - first:
+      213: 1190119260811308268
+    second: MuddyRoots_33
+  - first:
+      213: -896493544527191426
+    second: MuddyRoots_34
+  - first:
+      213: 1368543381167356169
+    second: MuddyRoots_35
+  - first:
+      213: 5418867344146449103
+    second: MuddyRoots_36
+  - first:
+      213: 3430239624339229342
+    second: MuddyRoots_37
+  - first:
+      213: 5551424923881486696
+    second: MuddyRoots_38
+  - first:
+      213: -2688458764070873944
+    second: MuddyRoots_39
+  - first:
+      213: -936307173696934707
+    second: MuddyRoots_40
+  - first:
+      213: 82167577031564156
+    second: MuddyRoots_41
+  - first:
+      213: 3560791282256212286
+    second: MuddyRoots_42
+  - first:
+      213: 5014474942322287269
+    second: MuddyRoots_43
+  - first:
+      213: 6775813810248193565
+    second: MuddyRoots_44
+  - first:
+      213: 1548262406151684968
+    second: MuddyRoots_45
+  - first:
+      213: 6564133332001566236
+    second: MuddyRoots_46
+  - first:
+      213: 741793773240570485
+    second: MuddyRoots_47
+  - first:
+      213: -2248102952072053006
+    second: MuddyRoots_48
+  - first:
+      213: -495299463164790281
+    second: MuddyRoots_49
+  - first:
+      213: -7489499215381305207
+    second: MuddyRoots_50
+  - first:
+      213: 8388626031634262564
+    second: MuddyRoots_51
+  - first:
+      213: -2048390844174528019
+    second: MuddyRoots_52
+  - first:
+      213: 4931530494622228549
+    second: MuddyRoots_53
+  - first:
+      213: -3561302196099489300
+    second: MuddyRoots_54
+  - first:
+      213: -7452498329287581990
+    second: MuddyRoots_55
+  - first:
+      213: 5155748389513353364
+    second: MuddyRoots_56
+  - first:
+      213: 8867546906314999498
+    second: MuddyRoots_57
+  - first:
+      213: 4993789012772630474
+    second: MuddyRoots_58
+  - first:
+      213: 7455249834583070403
+    second: MuddyRoots_59
+  - first:
+      213: -8841763631634545500
+    second: MuddyRoots_60
+  - first:
+      213: -2390185647532081396
+    second: MuddyRoots_61
+  - first:
+      213: 7820334952322683887
+    second: MuddyRoots_62
+  - first:
+      213: 275137333807757261
+    second: MuddyRoots_63
+  - first:
+      213: -9194435786787090091
+    second: MuddyRoots_64
+  - first:
+      213: -7996426826361035850
+    second: MuddyRoots_65
+  - first:
+      213: -5581504393106286750
+    second: MuddyRoots_66
+  - first:
+      213: -3694844224937352421
+    second: MuddyRoots_67
+  - first:
+      213: 6608469789259429897
+    second: MuddyRoots_68
+  - first:
+      213: -8365336642753533050
+    second: MuddyRoots_69
+  - first:
+      213: 9040925225684121159
+    second: MuddyRoots_70
+  - first:
+      213: 8899124116534331682
+    second: MuddyRoots_71
+  - first:
+      213: -3147038449904870197
+    second: MuddyRoots_72
+  - first:
+      213: 7060461552136875585
+    second: MuddyRoots_73
+  - first:
+      213: -5745386946865579664
+    second: MuddyRoots_74
+  - first:
+      213: -4957809532090762880
+    second: MuddyRoots_75
+  - first:
+      213: -7750175601572730114
+    second: MuddyRoots_76
+  - first:
+      213: -490374619611160195
+    second: MuddyRoots_77
+  - first:
+      213: 4756997096805874620
+    second: MuddyRoots_78
+  - first:
+      213: 4754389291109832555
+    second: MuddyRoots_79
+  - first:
+      213: 7208070371301085111
+    second: MuddyRoots_80
+  - first:
+      213: -3538442831048308647
+    second: MuddyRoots_81
+  - first:
+      213: 4713227666860296467
+    second: MuddyRoots_82
+  - first:
+      213: 2981699922988865902
+    second: MuddyRoots_83
+  - first:
+      213: 8116840416845784020
+    second: MuddyRoots_84
+  - first:
+      213: -2205263094510418889
+    second: MuddyRoots_85
+  - first:
+      213: 2418178857441445144
+    second: MuddyRoots_86
+  - first:
+      213: 5315141545054196229
+    second: MuddyRoots_87
+  - first:
+      213: -6050502173371488120
+    second: MuddyRoots_88
+  - first:
+      213: 4455084893581637976
+    second: MuddyRoots_89
+  - first:
+      213: -5228853535886750862
+    second: MuddyRoots_90
+  - first:
+      213: -4700833321456481847
+    second: MuddyRoots_91
+  - first:
+      213: -6608176705500195811
+    second: MuddyRoots_92
+  - first:
+      213: -7437015496916249076
+    second: MuddyRoots_93
+  - first:
+      213: -4853822303004845594
+    second: MuddyRoots_94
+  - first:
+      213: 2529895476183161641
+    second: MuddyRoots_95
+  - first:
+      213: 892466407554756830
+    second: MuddyRoots_96
+  - first:
+      213: -4029998909247694624
+    second: MuddyRoots_97
+  - first:
+      213: -3739546365244613734
+    second: MuddyRoots_98
+  - first:
+      213: 5483449911803773862
+    second: MuddyRoots_99
+  - first:
+      213: -6214624997241759401
+    second: MuddyRoots_100
+  - first:
+      213: 1039326222841092473
+    second: MuddyRoots_101
+  - first:
+      213: -4826914333932372033
+    second: MuddyRoots_102
+  - first:
+      213: 6504589742019565435
+    second: MuddyRoots_103
+  - first:
+      213: 3112367208411903035
+    second: MuddyRoots_104
+  - first:
+      213: 2677549318579026914
+    second: MuddyRoots_105
+  - first:
+      213: 8554311062963740782
+    second: MuddyRoots_106
+  - first:
+      213: -8070771825284058797
+    second: MuddyRoots_107
+  - first:
+      213: 3630948674785188307
+    second: MuddyRoots_108
+  - first:
+      213: 6508130156790267330
+    second: MuddyRoots_109
+  - first:
+      213: 6323040762469193337
+    second: MuddyRoots_110
+  - first:
+      213: -5218858093933164537
+    second: MuddyRoots_111
+  - first:
+      213: 6165685040913273490
+    second: MuddyRoots_112
+  - first:
+      213: -5096526850792257192
+    second: MuddyRoots_113
+  - first:
+      213: 7839099809887509323
+    second: MuddyRoots_114
+  - first:
+      213: 6384061743256410041
+    second: MuddyRoots_115
+  - first:
+      213: 5519579238869041189
+    second: MuddyRoots_116
+  - first:
+      213: 6509213560486776829
+    second: MuddyRoots_117
+  - first:
+      213: -971084759309371102
+    second: MuddyRoots_118
+  - first:
+      213: 5627230089534349446
+    second: MuddyRoots_119
+  - first:
+      213: -8700715597101653872
+    second: MuddyRoots_120
+  - first:
+      213: 6162886591054969007
+    second: MuddyRoots_121
+  - first:
+      213: 3835303476250009479
+    second: MuddyRoots_122
+  - first:
+      213: 7950226973295451478
+    second: MuddyRoots_123
+  - first:
+      213: -6465588669940473024
+    second: MuddyRoots_124
+  - first:
+      213: -4625625022348439883
+    second: MuddyRoots_125
+  - first:
+      213: -3077436349062741040
+    second: MuddyRoots_126
+  - first:
+      213: -205130938115503710
+    second: MuddyRoots_127
+  - first:
+      213: 3524870070739397292
+    second: MuddyRoots_128
+  - first:
+      213: -4359960240779704
+    second: MuddyRoots_129
+  - first:
+      213: 1038620430192619632
+    second: MuddyRoots_130
+  - first:
+      213: 9049302734122703338
+    second: MuddyRoots_131
+  - first:
+      213: 6630052730500064399
+    second: MuddyRoots_132
+  - first:
+      213: -6723598541110396929
+    second: MuddyRoots_133
+  - first:
+      213: -3726744669886168551
+    second: MuddyRoots_134
+  - first:
+      213: -6252517842988799103
+    second: MuddyRoots_135
+  - first:
+      213: 4219219046881337146
+    second: MuddyRoots_136
+  - first:
+      213: 941446502225963727
+    second: MuddyRoots_137
+  - first:
+      213: 5949179554888395519
+    second: MuddyRoots_138
+  - first:
+      213: 4311720040649405958
+    second: MuddyRoots_139
+  - first:
+      213: 5516652214829325783
+    second: MuddyRoots_140
+  - first:
+      213: -4730060692135135508
+    second: MuddyRoots_141
+  - first:
+      213: -8568189117420576122
+    second: MuddyRoots_142
+  - first:
+      213: 7812661431113637300
+    second: MuddyRoots_143
+  - first:
+      213: 1403598616273742209
+    second: MuddyRoots_144
+  - first:
+      213: -3635934424961007388
+    second: MuddyRoots_145
+  - first:
+      213: 409899463459481628
+    second: MuddyRoots_146
+  - first:
+      213: -3390399902336585760
+    second: MuddyRoots_147
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MuddyRoots_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 600
+        width: 104
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6507a51f8131245e0800000000000000
+      internalID: -1926956692711772074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 599
+        width: 73
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd83ab0fe830ba40800000000000000
+      internalID: 5381864154051349956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_2
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 602
+        width: 88
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395380195744effe0800000000000000
+      internalID: -1153409182825171565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_3
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 691
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8509c0177a26ddb0800000000000000
+      internalID: -4767576464654006901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_4
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 691
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafc3881ff4875cc0800000000000000
+      internalID: -3722360335835607126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_5
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 691
+        width: 49
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4173337819a3110800000000000000
+      internalID: 1241464657159853255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_6
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 610
+        width: 77
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d093b84a95d82ab0800000000000000
+      internalID: -5032537724965121831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 635
+        width: 73
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438580ba6ac1344f0800000000000000
+      internalID: -845800802855921612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_8
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 661
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6cc5066f9367ed0800000000000000
+      internalID: -2416680419696261425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_9
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 606
+        width: 108
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75835a0e6b10941e0800000000000000
+      internalID: -2213235856911288233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_10
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 659
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cfb3cef44a9dbe0800000000000000
+      internalID: -1451948741677548463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_11
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 645
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abeaf9d904cd539f0800000000000000
+      internalID: -489242814419325254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_12
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 685
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e03ff461154da80800000000000000
+      internalID: -8443034245140377978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_13
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 626
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09775069bc4c5db60800000000000000
+      internalID: 7770333110772004752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_14
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 673
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c381af05bc6f56300800000000000000
+      internalID: 244873107858921532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_15
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 600
+        width: 43
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ce0aa5852efc360800000000000000
+      internalID: 7192215999039466517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_16
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 683
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1d7465158384d10800000000000000
+      internalID: 2109998347414131152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_17
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 640
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1921ea4798be3a070800000000000000
+      internalID: 8116589929052377745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_18
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 665
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de15c0aa76dd10b0800000000000000
+      internalID: -5756208926537998633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_19
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 671
+        width: 89
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84819dbbaf615ee70800000000000000
+      internalID: 9143739884594862152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_20
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 626
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28af911e2f24c2b90800000000000000
+      internalID: -7265358487929357694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_21
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 602
+        width: 132
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4679bc5e602b1d0800000000000000
+      internalID: -3336596789895142237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_22
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 689
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b2316adaf44f6f0800000000000000
+      internalID: -651808438827668724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_23
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 600
+        width: 57
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eef74cbb92252500800000000000000
+      internalID: 370740596602044134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_24
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 606
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44390cbd6b3f5f950800000000000000
+      internalID: 6482355205366125380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_25
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 691
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302a5eca36f122950800000000000000
+      internalID: 6422730531546702339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_26
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 657
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9d5139e43bf8a60800000000000000
+      internalID: 7678553039746488788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_27
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 663
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321923856861b6350800000000000000
+      internalID: 6010922893917196579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_28
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 598
+        width: 190
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c830f9284c62b90800000000000000
+      internalID: -7266904883423114231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_29
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 626
+        width: 86
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcc39fc853cbf870800000000000000
+      internalID: 8717776289912835289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_30
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 626
+        width: 76
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db760b6e3e989c750800000000000000
+      internalID: 6325738763539474365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_31
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 659
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1e470c431cf9ed0800000000000000
+      internalID: -2404991243681209911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_32
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 662
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96be68eb8f1248550800000000000000
+      internalID: 6162087542381800297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_33
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 659
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec22058927248010800000000000000
+      internalID: 1190119260811308268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_34
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 679
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72a60ffed30f83f0800000000000000
+      internalID: -896493544527191426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_35
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 638
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909313e44fa0ef210800000000000000
+      internalID: 1368543381167356169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_36
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 699
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc240dc932fa33b40800000000000000
+      internalID: 5418867344146449103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_37
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 659
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a853f93c8aa9f20800000000000000
+      internalID: 3430239624339229342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_38
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 612
+        width: 110
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869b4393e8f9a0d40800000000000000
+      internalID: 5551424923881486696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_39
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 675
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a415468ffca0bad0800000000000000
+      internalID: -2688458764070873944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_40
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 598
+        width: 78
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcce42716919103f0800000000000000
+      internalID: -936307173696934707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_41
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 651
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b5509d9fae32100800000000000000
+      internalID: 82167577031564156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_42
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 628
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31703a2ec87a6130800000000000000
+      internalID: 3560791282256212286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_43
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 626
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2a738646ef69540800000000000000
+      internalID: 5014474942322287269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_44
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 642
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d169708b2c6880e50800000000000000
+      internalID: 6775813810248193565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_45
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 643
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86343c194788c7510800000000000000
+      internalID: 1548262406151684968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_46
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 634
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e2148bc7c781b50800000000000000
+      internalID: 6564133332001566236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_47
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 598
+        width: 55
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572d99ea1816b4a00800000000000000
+      internalID: 741793773240570485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_48
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 598
+        width: 101
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fefc3ba6422dc0e0800000000000000
+      internalID: -2248102952072053006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_49
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 640
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9fe9033c75029f0800000000000000
+      internalID: -495299463164790281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_50
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 638
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98861a90524ff0890800000000000000
+      internalID: -7489499215381305207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_51
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 634
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42aa7215ee26a6470800000000000000
+      internalID: 8388626031634262564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_52
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 616
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de190db4167a293e0800000000000000
+      internalID: -2048390844174528019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_53
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 596
+        width: 63
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540e6f24bd0507440800000000000000
+      internalID: 4931530494622228549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_54
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 610
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1ebaf6586b39ec0800000000000000
+      internalID: -3561302196099489300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_55
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 631
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade1f992148639890800000000000000
+      internalID: -7452498329287581990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_56
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 644
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4985c3c08d5ec8740800000000000000
+      internalID: 5155748389513353364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_57
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 642
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac60504ddeadf0b70800000000000000
+      internalID: 8867546906314999498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_58
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 602
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfaf8d16a08d4540800000000000000
+      internalID: 4993789012772630474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_59
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 634
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c61d16993e567760800000000000000
+      internalID: 7455249834583070403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_60
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 634
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4847c92debb4580800000000000000
+      internalID: -8841763631634545500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_61
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 608
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ffc9b31da54ded0800000000000000
+      internalID: -2390185647532081396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_62
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 626
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3d3c98439678c60800000000000000
+      internalID: 7820334952322683887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_63
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 614
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc73f0682fb71d300800000000000000
+      internalID: 275137333807757261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_64
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 618
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5519a6abd5dc66080800000000000000
+      internalID: -9194435786787090091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_65
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 635
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3a8561b2cf60190800000000000000
+      internalID: -7996426826361035850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_66
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 622
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2671e9893538a82b0800000000000000
+      internalID: -5581504393106286750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_67
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 602
+        width: 48
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13a438e0c649bcc0800000000000000
+      internalID: -3694844224937352421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_68
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 618
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90875b9924006bb50800000000000000
+      internalID: 6608469789259429897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_69
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 602
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68bed1615aa58eb80800000000000000
+      internalID: -8365336642753533050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_70
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 610
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74635c58791d77d70800000000000000
+      internalID: 9040925225684121159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_71
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 622
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22904220c3a008b70800000000000000
+      internalID: 8899124116534331682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_72
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 624
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc9cea14397354d0800000000000000
+      internalID: -3147038449904870197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_73
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 598
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14eeb6daf5ccbf160800000000000000
+      internalID: 7060461552136875585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_74
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 610
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07939ee13094440b0800000000000000
+      internalID: -5745386946865579664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_75
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 620
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0893fa78f72523bb0800000000000000
+      internalID: -4957809532090762880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_76
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 614
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efaab514a58d17490800000000000000
+      internalID: -7750175601572730114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_77
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 608
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71a53fa1e6d139f0800000000000000
+      internalID: -490374619611160195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_78
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 608
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbbda8e7af340240800000000000000
+      internalID: 4756997096805874620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_79
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 610
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67d584dedbfaf140800000000000000
+      internalID: 4754389291109832555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_80
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 604
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf4b6d00d5380460800000000000000
+      internalID: 7208070371301085111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_81
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 598
+        width: 39
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958865d1efce4eec0800000000000000
+      internalID: -3538442831048308647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31940cc579fb86140800000000000000
+      internalID: 4713227666860296467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_83
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 592
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e699f804840216920800000000000000
+      internalID: 2981699922988865902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_84
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 590
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d360a0ba5fc4a070800000000000000
+      internalID: 8116840416845784020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_85
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 598
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7348d6746e45561e0800000000000000
+      internalID: -2205263094510418889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_86
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 580
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8154829dbd81f8120800000000000000
+      internalID: 2418178857441445144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_87
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 572
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50250eb031d23c940800000000000000
+      internalID: 5315141545054196229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_88
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 578
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888a67b845c480ca0800000000000000
+      internalID: -6050502173371488120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_89
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 582
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859742e4b14a3dd30800000000000000
+      internalID: 4455084893581637976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_90
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 580
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bcceaa9616f67b0800000000000000
+      internalID: -5228853535886750862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_91
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 582
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9444e000943ceb0800000000000000
+      internalID: -4700833321456481847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_92
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 588
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1456a74c4a0b44a0800000000000000
+      internalID: -6608176705500195811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_93
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 128
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c065b3dfec96ac890800000000000000
+      internalID: -7437015496916249076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_94
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 134
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e917820552c3acb0800000000000000
+      internalID: -4853822303004845594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_95
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 130
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bd3c8188efb1320800000000000000
+      internalID: 2529895476183161641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_96
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 114
+        width: 65
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0354c187da26c00800000000000000
+      internalID: 892466407554756830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_97
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 128
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8541908519218c0800000000000000
+      internalID: -4029998909247694624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_98
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 132
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bdd7ec4667a1cc0800000000000000
+      internalID: -3739546365244613734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_99
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 130
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a306b864a0291c40800000000000000
+      internalID: 5483449911803773862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_100
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 124
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7595423dd7731c9a0800000000000000
+      internalID: -6214624997241759401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_101
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 126
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979113e61bd6c6e00800000000000000
+      internalID: 1039326222841092473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_102
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 130
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf38b4ccfa530db0800000000000000
+      internalID: -4826914333932372033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_103
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 131
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77d9b658e1f44a50800000000000000
+      internalID: 6504589742019565435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_104
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 114
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3437fb6c79513b20800000000000000
+      internalID: 3112367208411903035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_105
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 116
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebfd724be0982520800000000000000
+      internalID: 2677549318579026914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_106
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 117
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60e52ec69407b670800000000000000
+      internalID: 8554311062963740782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_107
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 123
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35176b229cbdeff80800000000000000
+      internalID: -8070771825284058797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_108
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 120
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d91f360598b36230800000000000000
+      internalID: 3630948674785188307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_109
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 106
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdbd7365e5815a50800000000000000
+      internalID: 6508130156790267330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_110
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 91
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9769a439214ffb750800000000000000
+      internalID: 6323040762469193337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_111
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 103
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70801f9d634e297b0800000000000000
+      internalID: -5218858093933164537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_112
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 114
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2925394a0e9e09550800000000000000
+      internalID: 6165685040913273490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_113
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 104
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859894ee4df7549b0800000000000000
+      internalID: -5096526850792257192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_114
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 103
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b5d276eb31acc60800000000000000
+      internalID: 7839099809887509323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_115
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 97
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b795fec45eb89850800000000000000
+      internalID: 6384061743256410041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_116
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 83
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5200962e21c799c40800000000000000
+      internalID: 5519579238869041189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_117
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 63
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff48f7fe3f555a50800000000000000
+      internalID: 6509213560486776829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_118
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 93
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229b1927e830682f0800000000000000
+      internalID: -971084759309371102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_119
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 83
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680a51cb3ffe71e40800000000000000
+      internalID: 5627230089534349446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_120
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 85
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0902e074349d04780800000000000000
+      internalID: -8700715597101653872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_121
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 79
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa879d2c3b8f68550800000000000000
+      internalID: 6162886591054969007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_122
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 81
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fd3bbf03cb93530800000000000000
+      internalID: 3835303476250009479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_123
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d11036f41e45e60800000000000000
+      internalID: 7950226973295451478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_124
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 71
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04368606c5d9546a0800000000000000
+      internalID: -6465588669940473024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_125
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 75
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be43cebc8a7ecfb0800000000000000
+      internalID: -4625625022348439883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_126
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 87
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d38d3b02ffba45d0800000000000000
+      internalID: -3077436349062741040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_127
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 69
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9ce25af7a372df0800000000000000
+      internalID: -205130938115503710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_128
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 60
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caae3dd57aadae030800000000000000
+      internalID: 3524870070739397292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_129
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 63
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e0d96a3a280fff0800000000000000
+      internalID: -4359960240779704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_130
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 73
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070381647cbe96e00800000000000000
+      internalID: 1038620430192619632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_131
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 65
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9da5434e4959d70800000000000000
+      internalID: 9049302734122703338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_132
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 71
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84a093b4dda20c50800000000000000
+      internalID: 6630052730500064399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_133
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 69
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7b7c000caf0b2a0800000000000000
+      internalID: -6723598541110396929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_134
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 62
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912cad6c771f74cc0800000000000000
+      internalID: -3726744669886168551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_135
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 61
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b6cd826289a39a0800000000000000
+      internalID: -6252517842988799103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_136
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 70
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f9ce66e5dad8a30800000000000000
+      internalID: 4219219046881337146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_137
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 73
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca66341b90b01d00800000000000000
+      internalID: 941446502225963727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_138
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 46
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaa32af84bbf8250800000000000000
+      internalID: 5949179554888395519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_139
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 63
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60637d1588e46db30800000000000000
+      internalID: 4311720040649405958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_140
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd164ef5f51f8c40800000000000000
+      internalID: 5516652214829325783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_141
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 55
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce63f378cd27b5eb0800000000000000
+      internalID: -4730060692135135508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_142
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 55
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68267c7d46da71980800000000000000
+      internalID: -8568189117420576122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_143
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 15
+        width: 58
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd5ce7ad262c6c60800000000000000
+      internalID: 7812661431113637300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_144
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 25
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189e93241859a7310800000000000000
+      internalID: 1403598616273742209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_145
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 23
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0c59d87e09a8dc0800000000000000
+      internalID: -3635934424961007388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_146
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 31
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c182029e36140b500800000000000000
+      internalID: 409899463459481628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuddyRoots_147
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 35
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef65be7041e2f0d0800000000000000
+      internalID: -3390399902336585760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MuddyRoots_0: -1926956692711772074
+      MuddyRoots_1: 5381864154051349956
+      MuddyRoots_10: -1451948741677548463
+      MuddyRoots_100: -6214624997241759401
+      MuddyRoots_101: 1039326222841092473
+      MuddyRoots_102: -4826914333932372033
+      MuddyRoots_103: 6504589742019565435
+      MuddyRoots_104: 3112367208411903035
+      MuddyRoots_105: 2677549318579026914
+      MuddyRoots_106: 8554311062963740782
+      MuddyRoots_107: -8070771825284058797
+      MuddyRoots_108: 3630948674785188307
+      MuddyRoots_109: 6508130156790267330
+      MuddyRoots_11: -489242814419325254
+      MuddyRoots_110: 6323040762469193337
+      MuddyRoots_111: -5218858093933164537
+      MuddyRoots_112: 6165685040913273490
+      MuddyRoots_113: -5096526850792257192
+      MuddyRoots_114: 7839099809887509323
+      MuddyRoots_115: 6384061743256410041
+      MuddyRoots_116: 5519579238869041189
+      MuddyRoots_117: 6509213560486776829
+      MuddyRoots_118: -971084759309371102
+      MuddyRoots_119: 5627230089534349446
+      MuddyRoots_12: -8443034245140377978
+      MuddyRoots_120: -8700715597101653872
+      MuddyRoots_121: 6162886591054969007
+      MuddyRoots_122: 3835303476250009479
+      MuddyRoots_123: 7950226973295451478
+      MuddyRoots_124: -6465588669940473024
+      MuddyRoots_125: -4625625022348439883
+      MuddyRoots_126: -3077436349062741040
+      MuddyRoots_127: -205130938115503710
+      MuddyRoots_128: 3524870070739397292
+      MuddyRoots_129: -4359960240779704
+      MuddyRoots_13: 7770333110772004752
+      MuddyRoots_130: 1038620430192619632
+      MuddyRoots_131: 9049302734122703338
+      MuddyRoots_132: 6630052730500064399
+      MuddyRoots_133: -6723598541110396929
+      MuddyRoots_134: -3726744669886168551
+      MuddyRoots_135: -6252517842988799103
+      MuddyRoots_136: 4219219046881337146
+      MuddyRoots_137: 941446502225963727
+      MuddyRoots_138: 5949179554888395519
+      MuddyRoots_139: 4311720040649405958
+      MuddyRoots_14: 244873107858921532
+      MuddyRoots_140: 5516652214829325783
+      MuddyRoots_141: -4730060692135135508
+      MuddyRoots_142: -8568189117420576122
+      MuddyRoots_143: 7812661431113637300
+      MuddyRoots_144: 1403598616273742209
+      MuddyRoots_145: -3635934424961007388
+      MuddyRoots_146: 409899463459481628
+      MuddyRoots_147: -3390399902336585760
+      MuddyRoots_15: 7192215999039466517
+      MuddyRoots_16: 2109998347414131152
+      MuddyRoots_17: 8116589929052377745
+      MuddyRoots_18: -5756208926537998633
+      MuddyRoots_19: 9143739884594862152
+      MuddyRoots_2: -1153409182825171565
+      MuddyRoots_20: -7265358487929357694
+      MuddyRoots_21: -3336596789895142237
+      MuddyRoots_22: -651808438827668724
+      MuddyRoots_23: 370740596602044134
+      MuddyRoots_24: 6482355205366125380
+      MuddyRoots_25: 6422730531546702339
+      MuddyRoots_26: 7678553039746488788
+      MuddyRoots_27: 6010922893917196579
+      MuddyRoots_28: -7266904883423114231
+      MuddyRoots_29: 8717776289912835289
+      MuddyRoots_3: -4767576464654006901
+      MuddyRoots_30: 6325738763539474365
+      MuddyRoots_31: -2404991243681209911
+      MuddyRoots_32: 6162087542381800297
+      MuddyRoots_33: 1190119260811308268
+      MuddyRoots_34: -896493544527191426
+      MuddyRoots_35: 1368543381167356169
+      MuddyRoots_36: 5418867344146449103
+      MuddyRoots_37: 3430239624339229342
+      MuddyRoots_38: 5551424923881486696
+      MuddyRoots_39: -2688458764070873944
+      MuddyRoots_4: -3722360335835607126
+      MuddyRoots_40: -936307173696934707
+      MuddyRoots_41: 82167577031564156
+      MuddyRoots_42: 3560791282256212286
+      MuddyRoots_43: 5014474942322287269
+      MuddyRoots_44: 6775813810248193565
+      MuddyRoots_45: 1548262406151684968
+      MuddyRoots_46: 6564133332001566236
+      MuddyRoots_47: 741793773240570485
+      MuddyRoots_48: -2248102952072053006
+      MuddyRoots_49: -495299463164790281
+      MuddyRoots_5: 1241464657159853255
+      MuddyRoots_50: -7489499215381305207
+      MuddyRoots_51: 8388626031634262564
+      MuddyRoots_52: -2048390844174528019
+      MuddyRoots_53: 4931530494622228549
+      MuddyRoots_54: -3561302196099489300
+      MuddyRoots_55: -7452498329287581990
+      MuddyRoots_56: 5155748389513353364
+      MuddyRoots_57: 8867546906314999498
+      MuddyRoots_58: 4993789012772630474
+      MuddyRoots_59: 7455249834583070403
+      MuddyRoots_6: -5032537724965121831
+      MuddyRoots_60: -8841763631634545500
+      MuddyRoots_61: -2390185647532081396
+      MuddyRoots_62: 7820334952322683887
+      MuddyRoots_63: 275137333807757261
+      MuddyRoots_64: -9194435786787090091
+      MuddyRoots_65: -7996426826361035850
+      MuddyRoots_66: -5581504393106286750
+      MuddyRoots_67: -3694844224937352421
+      MuddyRoots_68: 6608469789259429897
+      MuddyRoots_69: -8365336642753533050
+      MuddyRoots_7: -845800802855921612
+      MuddyRoots_70: 9040925225684121159
+      MuddyRoots_71: 8899124116534331682
+      MuddyRoots_72: -3147038449904870197
+      MuddyRoots_73: 7060461552136875585
+      MuddyRoots_74: -5745386946865579664
+      MuddyRoots_75: -4957809532090762880
+      MuddyRoots_76: -7750175601572730114
+      MuddyRoots_77: -490374619611160195
+      MuddyRoots_78: 4756997096805874620
+      MuddyRoots_79: 4754389291109832555
+      MuddyRoots_8: -2416680419696261425
+      MuddyRoots_80: 7208070371301085111
+      MuddyRoots_81: -3538442831048308647
+      MuddyRoots_82: 4713227666860296467
+      MuddyRoots_83: 2981699922988865902
+      MuddyRoots_84: 8116840416845784020
+      MuddyRoots_85: -2205263094510418889
+      MuddyRoots_86: 2418178857441445144
+      MuddyRoots_87: 5315141545054196229
+      MuddyRoots_88: -6050502173371488120
+      MuddyRoots_89: 4455084893581637976
+      MuddyRoots_9: -2213235856911288233
+      MuddyRoots_90: -5228853535886750862
+      MuddyRoots_91: -4700833321456481847
+      MuddyRoots_92: -6608176705500195811
+      MuddyRoots_93: -7437015496916249076
+      MuddyRoots_94: -4853822303004845594
+      MuddyRoots_95: 2529895476183161641
+      MuddyRoots_96: 892466407554756830
+      MuddyRoots_97: -4029998909247694624
+      MuddyRoots_98: -3739546365244613734
+      MuddyRoots_99: 5483449911803773862
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

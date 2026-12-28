@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 715c9c799b4a41d46a7245e4303f2ed8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5978195973577877762
+    second: 15_Grey_Rock_Cluster_0
+  - first:
+      213: 6026801533539368116
+    second: 15_Grey_Rock_Cluster_1
+  - first:
+      213: 8207306006459482112
+    second: 15_Grey_Rock_Cluster_2
+  - first:
+      213: -5157111788316602804
+    second: 15_Grey_Rock_Cluster_3
+  - first:
+      213: 4138159317401100299
+    second: 15_Grey_Rock_Cluster_4
+  - first:
+      213: -1023405426141055847
+    second: 15_Grey_Rock_Cluster_5
+  - first:
+      213: -3950363356411164105
+    second: 15_Grey_Rock_Cluster_6
+  - first:
+      213: -4065013357019006537
+    second: 15_Grey_Rock_Cluster_7
+  - first:
+      213: 8609789100918864897
+    second: 15_Grey_Rock_Cluster_8
+  - first:
+      213: 91399346811756375
+    second: 15_Grey_Rock_Cluster_9
+  - first:
+      213: 135216487500320680
+    second: 15_Grey_Rock_Cluster_10
+  - first:
+      213: -698266467150999876
+    second: 15_Grey_Rock_Cluster_11
+  - first:
+      213: -1070629626707904349
+    second: 15_Grey_Rock_Cluster_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_0
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 710
+        width: 34
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209a7ca6091d6f250800000000000000
+      internalID: 5978195973577877762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_1
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 716
+        width: 52
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcb46a301083a350800000000000000
+      internalID: 6026801533539368116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_2
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 710
+        width: 42
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00082f5245536e170800000000000000
+      internalID: 8207306006459482112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_3
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 191
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ec86ee6224e68b0800000000000000
+      internalID: -5157111788316602804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_4
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 209
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b006aa969f1bd6930800000000000000
+      internalID: 4138159317401100299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_5
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 6
+        width: 1947
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994b7a9ef222cc1f0800000000000000
+      internalID: -1023405426141055847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_6
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 41
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a846f057d7d29c0800000000000000
+      internalID: -3950363356411164105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_7
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 59
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9f9af93eb2697c0800000000000000
+      internalID: -4065013357019006537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_8
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 0
+        width: 156
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c7c47129d1c7770800000000000000
+      internalID: 8609789100918864897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_9
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 0
+        width: 224
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fda6fb837b44100800000000000000
+      internalID: 91399346811756375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_10
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 3
+        width: 63
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af8b31dda260e100800000000000000
+      internalID: 135216487500320680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_11
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 3
+        width: 127
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbec5e209524f46f0800000000000000
+      internalID: -698266467150999876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Grey_Rock_Cluster_12
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 4
+        width: 109
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8f016e60c5421f0800000000000000
+      internalID: -1070629626707904349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      15_Grey_Rock_Cluster_0: 5978195973577877762
+      15_Grey_Rock_Cluster_1: 6026801533539368116
+      15_Grey_Rock_Cluster_10: 135216487500320680
+      15_Grey_Rock_Cluster_11: -698266467150999876
+      15_Grey_Rock_Cluster_12: -1070629626707904349
+      15_Grey_Rock_Cluster_2: 8207306006459482112
+      15_Grey_Rock_Cluster_3: -5157111788316602804
+      15_Grey_Rock_Cluster_4: 4138159317401100299
+      15_Grey_Rock_Cluster_5: -1023405426141055847
+      15_Grey_Rock_Cluster_6: -3950363356411164105
+      15_Grey_Rock_Cluster_7: -4065013357019006537
+      15_Grey_Rock_Cluster_8: 8609789100918864897
+      15_Grey_Rock_Cluster_9: 91399346811756375
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

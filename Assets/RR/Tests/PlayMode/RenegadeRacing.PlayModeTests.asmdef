@@ -1,0 +1,5 @@
+{
+    "name": "RenegadeRacing.PlayModeTests",
+    "references": ["RenegadeRacing"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

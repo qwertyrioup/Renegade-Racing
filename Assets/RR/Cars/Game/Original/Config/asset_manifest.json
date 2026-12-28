@@ -1,0 +1,116 @@
+{
+  "version": "2.0",
+  "car_count": 12,
+  "skin_count": 72,
+  "wheel_count": 24,
+  "garage_preview_count": 72,
+  "car_ids": [
+    "morris",
+    "littlefoot",
+    "the_bug",
+    "mr_whiffy",
+    "the_duke",
+    "routemaster",
+    "big_blue",
+    "bandit",
+    "micro_machine",
+    "death_ink",
+    "the_delorean",
+    "legendary"
+  ],
+  "skins_per_car": [
+    "default",
+    "shadow",
+    "frost",
+    "flame",
+    "gold",
+    "neon"
+  ],
+  "disclosure": "2 freshly illustrated cars, 10 restyled source illustrations; no original-race physics changes",
+  "records": [
+    {
+      "id": "morris",
+      "name": "Morris",
+      "skin_count": 6,
+      "source": "New individually illustrated Morris artwork (approved direction)",
+      "price_coins": 0
+    },
+    {
+      "id": "littlefoot",
+      "name": "Littlefoot",
+      "skin_count": 6,
+      "source": "New individually illustrated Littlefoot body and wheel pair",
+      "price_coins": 1500
+    },
+    {
+      "id": "the_bug",
+      "name": "The Bug",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 2500
+    },
+    {
+      "id": "mr_whiffy",
+      "name": "Mr Whiffy",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 3500
+    },
+    {
+      "id": "the_duke",
+      "name": "The Duke",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 4500
+    },
+    {
+      "id": "routemaster",
+      "name": "Routemaster",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 5500
+    },
+    {
+      "id": "big_blue",
+      "name": "Big Blue",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 6500
+    },
+    {
+      "id": "bandit",
+      "name": "Bandit",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 8500
+    },
+    {
+      "id": "micro_machine",
+      "name": "Micro Machine",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 10000
+    },
+    {
+      "id": "death_ink",
+      "name": "Death Ink",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 12000
+    },
+    {
+      "id": "the_delorean",
+      "name": "The DeLorean",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 15000
+    },
+    {
+      "id": "legendary",
+      "name": "Legendary",
+      "skin_count": 6,
+      "source": "WorldMatched remaster of prior Style A artwork",
+      "price_coins": 25000
+    }
+  ]
+}

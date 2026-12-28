@@ -1,0 +1,477 @@
+{
+  "schema_version": "rr_custom_environment_level_v2_concept",
+  "level_number": 24,
+  "level_id": "Level24_ThunderRidge",
+  "display_name": "Thunder Ridge",
+  "biome": "dirt_rain",
+  "difficulty": "very_hard",
+  "pattern_name": "four long storm ridges, a tall middle summit and cascading muddy valleys",
+  "design_intent": "Storm finale: relentless rain, tall slippery ridge, rough splash basins, and an exposed final climb; high challenge without global car changes.",
+  "status": "DESIGN_ONLY_not_tested_in_Unity",
+  "is_additive_new_scene": true,
+  "target_scene": "Assets/RR/Scenes/Custom/Level24_ThunderRidge.unity",
+  "shared_art_root": "Art/dirt_rain/",
+  "concept_reference": "References/dirt_rain/RainyDirt01_level_concept.png",
+  "terrain": {
+    "ground_type": "deep_wet_mud",
+    "track_length_meters_approx": 450,
+    "sample_step_meters_proposed": 0.33,
+    "interpolation_proposed": "monotonic_piecewise_cubic_or_existing_project_spline_with_no_overshoot",
+    "continuous_ground_profile": true,
+    "knots": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 16,
+        "y": 0
+      },
+      {
+        "x": 31,
+        "y": -1.5
+      },
+      {
+        "x": 46,
+        "y": -3.5
+      },
+      {
+        "x": 61,
+        "y": -2.5
+      },
+      {
+        "x": 76,
+        "y": 1.5
+      },
+      {
+        "x": 91,
+        "y": 5.8
+      },
+      {
+        "x": 106,
+        "y": 7.9
+      },
+      {
+        "x": 121,
+        "y": 5.6
+      },
+      {
+        "x": 136,
+        "y": 0.3
+      },
+      {
+        "x": 151,
+        "y": -3.1
+      },
+      {
+        "x": 166,
+        "y": -2.2
+      },
+      {
+        "x": 181,
+        "y": 2.0
+      },
+      {
+        "x": 196,
+        "y": 6.7
+      },
+      {
+        "x": 211,
+        "y": 11.0
+      },
+      {
+        "x": 226,
+        "y": 13.0
+      },
+      {
+        "x": 241,
+        "y": 9.8
+      },
+      {
+        "x": 256,
+        "y": 3.0
+      },
+      {
+        "x": 271,
+        "y": -2.2
+      },
+      {
+        "x": 286,
+        "y": -4.0
+      },
+      {
+        "x": 301,
+        "y": -2.8
+      },
+      {
+        "x": 316,
+        "y": 1.9
+      },
+      {
+        "x": 331,
+        "y": 6.8
+      },
+      {
+        "x": 346,
+        "y": 9.6
+      },
+      {
+        "x": 361,
+        "y": 6.6
+      },
+      {
+        "x": 376,
+        "y": 0.1
+      },
+      {
+        "x": 391,
+        "y": -3.5
+      },
+      {
+        "x": 406,
+        "y": -1.8
+      },
+      {
+        "x": 421,
+        "y": 2.0
+      },
+      {
+        "x": 435,
+        "y": 1.4
+      },
+      {
+        "x": 450,
+        "y": 1.4
+      }
+    ],
+    "note": "World unit is assumed to approximate 1 meter only for initial design; Codex must reconcile with current scene/collider scale."
+  },
+  "start": {
+    "x": 8,
+    "spawn_on_terrain_with_vehicle_clearance": true
+  },
+  "finish": {
+    "x": 441,
+    "trigger_only": true
+  },
+  "checkpoints": [
+    {
+      "id": "cp1",
+      "x": 113,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp2",
+      "x": 232,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp3",
+      "x": 355,
+      "activation": "crossing_trigger"
+    }
+  ],
+  "coins": [
+    {
+      "x": 19,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 31,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 41,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 55,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 64,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 78,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 88,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 102,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 112,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 125,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 137,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 149,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 160,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 173,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 186,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 195,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 208,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 221,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 232,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 243,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 255,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 268,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 278,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 292,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 304,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 313,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 326,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 338,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 350,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 361,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 375,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 387,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 397,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 411,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 420,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 432,
+      "height_above_ground_m_proposed": 1.45
+    }
+  ],
+  "course_landmarks": [
+    {
+      "id": "opening_splash",
+      "from_x": 31,
+      "to_x": 61
+    },
+    {
+      "id": "ridge_one",
+      "from_x": 76,
+      "to_x": 136
+    },
+    {
+      "id": "high_middle_summit",
+      "from_x": 181,
+      "to_x": 256
+    },
+    {
+      "id": "deep_storm_trough",
+      "from_x": 271,
+      "to_x": 301
+    },
+    {
+      "id": "ridge_three",
+      "from_x": 316,
+      "to_x": 376
+    },
+    {
+      "id": "final_slippery_exit",
+      "from_x": 376,
+      "to_x": 435
+    }
+  ],
+  "decorations": [
+    {
+      "asset_id": "slippery_warning",
+      "x": 20,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 46,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "broken_fence",
+      "x": 95,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wet_rocks",
+      "x": 135,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 151,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wet_rocks",
+      "x": 200,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "broken_fence",
+      "x": 244,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "slippery_warning",
+      "x": 269,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 286,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_tires",
+      "x": 336,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 391,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "broken_fence",
+      "x": 419,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "finish_banner",
+      "x": 442,
+      "collision": "none_until_individually_tested"
+    }
+  ],
+  "weather": {
+    "rain": "torrential",
+    "storm_intensity": 0.95,
+    "fog_intensity": 0.32,
+    "lightning": "visual_background_only",
+    "sky": "dark_storm",
+    "surface_grip_multiplier_proposed": 0.82
+  },
+  "puddles": [
+    {
+      "from_x": 36,
+      "to_x": 57,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    },
+    {
+      "from_x": 140,
+      "to_x": 163,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    },
+    {
+      "from_x": 276,
+      "to_x": 302,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    },
+    {
+      "from_x": 381,
+      "to_x": 405,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    }
+  ],
+  "physics_guards": {
+    "no_changes_to_shared_vehicle_code": true,
+    "wet_surface_friction": "OFF_by_default_until_scene_isolated_tests",
+    "no_invisible_blocking_props": true,
+    "no_collision_gaps_without_tested_vehicle_speeds": true,
+    "rough_track_surface": "art_and_particles_not_wheel_snagging_small_collision_teeth",
+    "no_global_physics_material_changes": true
+  },
+  "rivals": {
+    "reuse_level_1_replays": false,
+    "requires_new_per_level_recordings_or_safe_adaptive_AI": true,
+    "rival_count": "match_existing_game_scaling_only_after_test"
+  },
+  "testing_requirements": [
+    "Heavy storm overlay should not obscure ground edge",
+    "High middle summit must remain traversable by starter car",
+    "No gap or ramp collision until full test suite",
+    "Localized wet grip should be optional and togglable",
+    "Vehicle can reach finish with starter car and all available original vehicles",
+    "Real ground collision profile matches visible track edge",
+    "Start, checkpoints, coins and finish trigger once",
+    "No edits to scenes or recorded AI of levels 01–18",
+    "Android device/profile visual and frame-rate test"
+  ]
+}

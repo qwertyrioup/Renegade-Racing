@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="23" result="Failed(Child)" total="23" passed="22" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 14:42:31Z" end-time="2026-12-07 14:43:26Z" duration="54.6064283">
+  <test-suite type="TestSuite" id="1223" name="Renegade Racing" fullname="Renegade Racing" runstate="Runnable" testcasecount="175" result="Failed" site="Child" start-time="2026-12-07 14:42:31Z" end-time="2026-12-07 14:43:26Z" duration="54.606428" total="23" passed="22" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1317" name="RenegadeRacing.PlayModeTests.dll" fullname="C:/Users/Majri/Documents/RenegadeRacing-Cleaned/Library/ScriptAssemblies/RenegadeRacing.PlayModeTests.dll" runstate="Runnable" testcasecount="80" result="Passed" start-time="2026-12-07 14:42:31Z" end-time="2026-12-07 14:43:05Z" duration="34.105546" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="2296" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1224" name="CampaignAcceptanceTests" fullname="CampaignAcceptanceTests" classname="CampaignAcceptanceTests" runstate="Runnable" testcasecount="38" result="Passed" start-time="2026-12-07 14:42:31Z" end-time="2026-12-07 14:42:59Z" duration="28.049219" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1261" name="CoinRestartAndImpactContact" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-12-07 14:42:31Z" end-time="2026-12-07 14:42:59Z" duration="28.041806" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+          <test-case id="1244" name="CoinRestartAndImpactContact(2)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(2)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="630301623" result="Passed" start-time="2026-12-07 14:42:31Z" end-time="2026-12-07 14:42:33Z" duration="2.031158" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Android.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.iOS.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/GoogleMobileAds/GoogleMobileAds.Unity.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Android/googlemobileads-unity.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Android/googlemobileads-unity.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1245" name="CoinRestartAndImpactContact(3)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(3)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1270242817" result="Passed" start-time="2026-12-07 14:42:33Z" end-time="2026-12-07 14:42:35Z" duration="1.689080" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1246" name="CoinRestartAndImpactContact(4)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(4)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="413246046" result="Passed" start-time="2026-12-07 14:42:35Z" end-time="2026-12-07 14:42:36Z" duration="1.679907" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1247" name="CoinRestartAndImpactContact(5)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(5)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="951047248" result="Passed" start-time="2026-12-07 14:42:36Z" end-time="2026-12-07 14:42:38Z" duration="1.596670" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1248" name="CoinRestartAndImpactContact(6)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(6)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="52149812" result="Passed" start-time="2026-12-07 14:42:38Z" end-time="2026-12-07 14:42:40Z" duration="1.617888" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1249" name="CoinRestartAndImpactContact(7)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(7)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1873936726" result="Passed" start-time="2026-12-07 14:42:40Z" end-time="2026-12-07 14:42:41Z" duration="1.581586" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1250" name="CoinRestartAndImpactContact(8)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(8)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="5658277" result="Passed" start-time="2026-12-07 14:42:41Z" end-time="2026-12-07 14:42:43Z" duration="1.724084" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1251" name="CoinRestartAndImpactContact(9)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(9)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1638998630" result="Passed" start-time="2026-12-07 14:42:43Z" end-time="2026-12-07 14:42:45Z" duration="1.703719" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1252" name="CoinRestartAndImpactContact(10)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(10)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1245332641" result="Passed" start-time="2026-12-07 14:42:45Z" end-time="2026-12-07 14:42:46Z" duration="1.661557" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1253" name="CoinRestartAndImpactContact(11)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(11)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="86550734" result="Passed" start-time="2026-12-07 14:42:46Z" end-time="2026-12-07 14:42:48Z" duration="1.620002" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1254" name="CoinRestartAndImpactContact(12)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(12)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="227195481" result="Passed" start-time="2026-12-07 14:42:48Z" end-time="2026-12-07 14:42:49Z" duration="1.603471" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1255" name="CoinRestartAndImpactContact(13)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(13)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="566620143" result="Passed" start-time="2026-12-07 14:42:49Z" end-time="2026-12-07 14:42:51Z" duration="1.537531" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1256" name="CoinRestartAndImpactContact(14)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(14)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="399370611" result="Passed" start-time="2026-12-07 14:42:51Z" end-time="2026-12-07 14:42:53Z" duration="1.585751" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1257" name="CoinRestartAndImpactContact(15)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(15)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1209878848" result="Passed" start-time="2026-12-07 14:42:53Z" end-time="2026-12-07 14:42:54Z" duration="1.429124" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1258" name="CoinRestartAndImpactContact(16)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(16)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="871028311" result="Passed" start-time="2026-12-07 14:42:54Z" end-time="2026-12-07 14:42:56Z" duration="1.571963" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1259" name="CoinRestartAndImpactContact(17)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(17)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="645789489" result="Passed" start-time="2026-12-07 14:42:56Z" end-time="2026-12-07 14:42:57Z" duration="1.601968" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+          <test-case id="1260" name="CoinRestartAndImpactContact(18)" fullname="CampaignAcceptanceTests.CoinRestartAndImpactContact(18)" methodname="CoinRestartAndImpactContact" classname="CampaignAcceptanceTests" runstate="Runnable" seed="1813341556" result="Passed" start-time="2026-12-07 14:42:57Z" end-time="2026-12-07 14:42:59Z" duration="1.777140" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+      <test-suite type="TestFixture" id="1287" name="LevelFourGenerationTests" fullname="LevelFourGenerationTests" classname="LevelFourGenerationTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-07 14:42:59Z" end-time="2026-12-07 14:42:59Z" duration="0.485881" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1289" name="MoonlightingCoinSpinsAndPaysOnceAfterReload" fullname="LevelFourGenerationTests.MoonlightingCoinSpinsAndPaysOnceAfterReload" methodname="MoonlightingCoinSpinsAndPaysOnceAfterReload" classname="LevelFourGenerationTests" runstate="Runnable" seed="2017196296" result="Passed" start-time="2026-12-07 14:42:59Z" end-time="2026-12-07 14:42:59Z" duration="0.477985" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1311" name="LevelTwoGenerationTests" fullname="LevelTwoGenerationTests" classname="LevelTwoGenerationTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-07 14:42:59Z" end-time="2026-12-07 14:43:05Z" duration="5.534020" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1312" name="CameraKeepsSpinningCarInFrameDuringFastFall" fullname="LevelTwoGenerationTests.CameraKeepsSpinningCarInFrameDuringFastFall" methodname="CameraKeepsSpinningCarInFrameDuringFastFall" classname="LevelTwoGenerationTests" runstate="Runnable" seed="1142203106" result="Passed" start-time="2026-12-07 14:42:59Z" end-time="2026-12-07 14:43:05Z" duration="5.525115" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1373" name="RR.Frontend.Tests.dll" fullname="C:/Users/Majri/Documents/RenegadeRacing-Cleaned/Library/ScriptAssemblies/RR.Frontend.Tests.dll" runstate="Runnable" testcasecount="46" result="Passed" start-time="2026-12-07 14:43:05Z" end-time="2026-12-07 14:43:23Z" duration="18.384427" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="2296" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1366" name="ViewportBackgroundTests" fullname="ViewportBackgroundTests" classname="ViewportBackgroundTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 14:43:05Z" end-time="2026-12-07 14:43:23Z" duration="18.366116" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1367" name="SurveyAllLevelBackgroundsAndSkyZoomCoverage" fullname="ViewportBackgroundTests.SurveyAllLevelBackgroundsAndSkyZoomCoverage" methodname="SurveyAllLevelBackgroundsAndSkyZoomCoverage" classname="ViewportBackgroundTests" runstate="Runnable" seed="50403197" result="Passed" start-time="2026-12-07 14:43:05Z" end-time="2026-12-07 14:43:23Z" duration="18.358823" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="600000" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-car3’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level03/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-Ground-v4] Level05/Original AI 2 - death ink: scale=0.500, original=0.500, Y correction=0.030
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.48, -0.34), front=(0.68, -0.38), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level06/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level08/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level10/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level11/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus-Frame_01’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level14/Original AI 2 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 2 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level15/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level16/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level17/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-Ground-v4] Level18/Original AI 1 - death ink: scale=0.500, original=1.000, Y correction=-0.435
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+[DeathInk-AI-Fit-v2] Original AI 1 - death ink: rear=(-0.61, -0.57), front=(0.61, -0.57), rootScale=(0.50, 0.50, 1.00)
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1415" name="RR.RedCanyon.PlayModeTests.dll" fullname="C:/Users/Majri/Documents/RenegadeRacing-Cleaned/Library/ScriptAssemblies/RR.RedCanyon.PlayModeTests.dll" runstate="Runnable" testcasecount="30" result="Failed" site="Child" start-time="2026-12-07 14:43:23Z" end-time="2026-12-07 14:43:26Z" duration="2.099905" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="2296" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1374" name="RedCanyonTests" fullname="RedCanyonTests" classname="RedCanyonTests" runstate="Runnable" testcasecount="30" result="Failed" site="Child" start-time="2026-12-07 14:43:23Z" end-time="2026-12-07 14:43:26Z" duration="2.092547" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="ParameterizedMethod" id="1414" name="OriginalCoinRealContactPaysOnceAfterRestart" fullname="RedCanyonTests.OriginalCoinRealContactPaysOnceAfterRestart" classname="RedCanyonTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-07 14:43:23Z" end-time="2026-12-07 14:43:26Z" duration="2.083915" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-case id="1411" name="OriginalCoinRealContactPaysOnceAfterRestart(19)" fullname="RedCanyonTests.OriginalCoinRealContactPaysOnceAfterRestart(19)" methodname="OriginalCoinRealContactPaysOnceAfterRestart" classname="RedCanyonTests" runstate="Runnable" seed="83505630" result="Failed" label="Error" start-time="2026-12-07 14:43:23Z" end-time="2026-12-07 14:43:24Z" duration="0.316841" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <failure>
+              <message><![CDATA[System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+              <stack-trace><![CDATA[  at RedCanyonTests+<OriginalCoinRealContactPaysOnceAfterRestart>d__12.MoveNext () [0x000bc] in C:\Users\Majri\Documents\RenegadeRacing-Cleaned\Assets\RR\EnvironmentPacks\RedCanyon\Tests\PlayMode\RedCanyonTests.cs:274 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@80f691d4262b\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52 ]]></stack-trace>
+            </failure>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1412" name="OriginalCoinRealContactPaysOnceAfterRestart(20)" fullname="RedCanyonTests.OriginalCoinRealContactPaysOnceAfterRestart(20)" methodname="OriginalCoinRealContactPaysOnceAfterRestart" classname="RedCanyonTests" runstate="Runnable" seed="1124525511" result="Passed" start-time="2026-12-07 14:43:24Z" end-time="2026-12-07 14:43:25Z" duration="0.936946" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+]]></output>
+          </test-case>
+          <test-case id="1413" name="OriginalCoinRealContactPaysOnceAfterRestart(21)" fullname="RedCanyonTests.OriginalCoinRealContactPaysOnceAfterRestart(21)" methodname="OriginalCoinRealContactPaysOnceAfterRestart" classname="RedCanyonTests" runstate="Runnable" seed="399778243" result="Passed" start-time="2026-12-07 14:43:25Z" end-time="2026-12-07 14:43:26Z" duration="0.822981" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Material ‘UnbrandedBus’ has _TexelSize / _ST texture properties which are not supported by 2D SRP Batcher. SRP batching will be disabled for 2D Renderers using this Material.”
+Saving results to: C:/Users/Majri/AppData/LocalLow/DefaultCompany/Renegade Racing\TestResults.xml
+Saving results to: C:/Users/Majri/AppData/LocalLow/DefaultCompany/Renegade Racing\TestResults.xml
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

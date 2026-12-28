@@ -1,0 +1,1317 @@
+{
+  "version": "v5-seven-provisional",
+  "cars": [
+    {
+      "id": "desert_fang",
+      "name": "Desert Fang",
+      "price_usd": 1.99,
+      "iap_product_id": "premium.car.desert_fang",
+      "art_provenance": "NEW_HIGH_RES_2026_11_19",
+      "source_resolution": [
+        1448,
+        1086
+      ],
+      "art_style": "world-matched soft cel-shaded, muted color",
+      "skins": [
+        {
+          "id": "default",
+          "name": "Desert Classic",
+          "price": 0.0,
+          "currency": "free",
+          "iap_product_id": null,
+          "assembled_png": "Cars/desert_fang/default.png",
+          "optional_separated_body_png": "WheelLayers/Body/desert_fang/default.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/desert_fang/default/rear.png",
+              "center_px": [
+                315,
+                760
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                164,
+                609
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/desert_fang/default/front.png",
+              "center_px": [
+                1066,
+                762
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                915,
+                611
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/desert_fang/default.png",
+          "cropped_source_origin_px": [
+            3,
+            19
+          ]
+        },
+        {
+          "id": "dune_shadow",
+          "name": "Dune Shadow",
+          "price": 500,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/desert_fang/dune_shadow.png",
+          "optional_separated_body_png": "WheelLayers/Body/desert_fang/dune_shadow.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/desert_fang/dune_shadow/rear.png",
+              "center_px": [
+                315,
+                760
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                164,
+                609
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/desert_fang/dune_shadow/front.png",
+              "center_px": [
+                1066,
+                762
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                915,
+                611
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/desert_fang/dune_shadow.png",
+          "cropped_source_origin_px": [
+            3,
+            19
+          ]
+        },
+        {
+          "id": "oasis_rush",
+          "name": "Oasis Rush",
+          "price": 1500,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/desert_fang/oasis_rush.png",
+          "optional_separated_body_png": "WheelLayers/Body/desert_fang/oasis_rush.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/desert_fang/oasis_rush/rear.png",
+              "center_px": [
+                315,
+                760
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                164,
+                609
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/desert_fang/oasis_rush/front.png",
+              "center_px": [
+                1066,
+                762
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                915,
+                611
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/desert_fang/oasis_rush.png",
+          "cropped_source_origin_px": [
+            3,
+            19
+          ]
+        },
+        {
+          "id": "sandstorm_fury",
+          "name": "Sandstorm Fury",
+          "price": 4000,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/desert_fang/sandstorm_fury.png",
+          "optional_separated_body_png": "WheelLayers/Body/desert_fang/sandstorm_fury.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/desert_fang/sandstorm_fury/rear.png",
+              "center_px": [
+                315,
+                760
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                164,
+                609
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/desert_fang/sandstorm_fury/front.png",
+              "center_px": [
+                1066,
+                762
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                915,
+                611
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/desert_fang/sandstorm_fury.png",
+          "cropped_source_origin_px": [
+            3,
+            19
+          ]
+        },
+        {
+          "id": "golden_predator",
+          "name": "Golden Predator",
+          "price": 0.99,
+          "currency": "USD",
+          "iap_product_id": "premium.skin.desert_fang.golden_predator",
+          "assembled_png": "Cars/desert_fang/golden_predator.png",
+          "optional_separated_body_png": "WheelLayers/Body/desert_fang/golden_predator.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/desert_fang/golden_predator/rear.png",
+              "center_px": [
+                315,
+                760
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                164,
+                609
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/desert_fang/golden_predator/front.png",
+              "center_px": [
+                1066,
+                762
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                915,
+                611
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/desert_fang/golden_predator.png",
+          "cropped_source_origin_px": [
+            3,
+            19
+          ]
+        },
+        {
+          "id": "desert_mirage",
+          "name": "Desert Mirage",
+          "price": 1.99,
+          "currency": "USD",
+          "iap_product_id": "premium.skin.desert_fang.desert_mirage",
+          "assembled_png": "Cars/desert_fang/desert_mirage.png",
+          "optional_separated_body_png": "WheelLayers/Body/desert_fang/desert_mirage.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/desert_fang/desert_mirage/rear.png",
+              "center_px": [
+                315,
+                760
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                164,
+                609
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/desert_fang/desert_mirage/front.png",
+              "center_px": [
+                1066,
+                762
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                915,
+                611
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/desert_fang/desert_mirage.png",
+          "cropped_source_origin_px": [
+            3,
+            19
+          ]
+        }
+      ],
+      "cropped_canvas_px": [
+        1445,
+        1067
+      ],
+      "cropped_origin_px": [
+        3,
+        19
+      ]
+    },
+    {
+      "id": "crimson_viper",
+      "name": "Crimson Viper",
+      "price_usd": 3.99,
+      "iap_product_id": "premium.car.crimson_viper",
+      "art_provenance": "NEW_HIGH_RES_2026_11_19",
+      "source_resolution": [
+        1448,
+        1086
+      ],
+      "art_style": "world-matched soft cel-shaded, muted color",
+      "skins": [
+        {
+          "id": "default",
+          "name": "Scarlet Venom",
+          "price": 0.0,
+          "currency": "free",
+          "iap_product_id": null,
+          "assembled_png": "Cars/crimson_viper/default.png",
+          "optional_separated_body_png": "WheelLayers/Body/crimson_viper/default.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/crimson_viper/default/rear.png",
+              "center_px": [
+                318,
+                655
+              ],
+              "radius_px": 139,
+              "draw_top_left": [
+                179,
+                516
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/crimson_viper/default/front.png",
+              "center_px": [
+                1090,
+                668
+              ],
+              "radius_px": 134,
+              "draw_top_left": [
+                956,
+                534
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/crimson_viper/default.png",
+          "cropped_source_origin_px": [
+            3,
+            56
+          ]
+        },
+        {
+          "id": "midnight_viper",
+          "name": "Midnight Viper",
+          "price": 500,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/crimson_viper/midnight_viper.png",
+          "optional_separated_body_png": "WheelLayers/Body/crimson_viper/midnight_viper.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/crimson_viper/midnight_viper/rear.png",
+              "center_px": [
+                318,
+                655
+              ],
+              "radius_px": 139,
+              "draw_top_left": [
+                179,
+                516
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/crimson_viper/midnight_viper/front.png",
+              "center_px": [
+                1090,
+                668
+              ],
+              "radius_px": 134,
+              "draw_top_left": [
+                956,
+                534
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/crimson_viper/midnight_viper.png",
+          "cropped_source_origin_px": [
+            3,
+            56
+          ]
+        },
+        {
+          "id": "arctic_fang",
+          "name": "Arctic Fang",
+          "price": 1500,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/crimson_viper/arctic_fang.png",
+          "optional_separated_body_png": "WheelLayers/Body/crimson_viper/arctic_fang.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/crimson_viper/arctic_fang/rear.png",
+              "center_px": [
+                318,
+                655
+              ],
+              "radius_px": 139,
+              "draw_top_left": [
+                179,
+                516
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/crimson_viper/arctic_fang/front.png",
+              "center_px": [
+                1090,
+                668
+              ],
+              "radius_px": 134,
+              "draw_top_left": [
+                956,
+                534
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/crimson_viper/arctic_fang.png",
+          "cropped_source_origin_px": [
+            3,
+            56
+          ]
+        },
+        {
+          "id": "toxic_strike",
+          "name": "Toxic Strike",
+          "price": 4000,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/crimson_viper/toxic_strike.png",
+          "optional_separated_body_png": "WheelLayers/Body/crimson_viper/toxic_strike.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/crimson_viper/toxic_strike/rear.png",
+              "center_px": [
+                318,
+                655
+              ],
+              "radius_px": 139,
+              "draw_top_left": [
+                179,
+                516
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/crimson_viper/toxic_strike/front.png",
+              "center_px": [
+                1090,
+                668
+              ],
+              "radius_px": 134,
+              "draw_top_left": [
+                956,
+                534
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/crimson_viper/toxic_strike.png",
+          "cropped_source_origin_px": [
+            3,
+            56
+          ]
+        },
+        {
+          "id": "royal_crimson",
+          "name": "Royal Crimson",
+          "price": 0.99,
+          "currency": "USD",
+          "iap_product_id": "premium.skin.crimson_viper.royal_crimson",
+          "assembled_png": "Cars/crimson_viper/royal_crimson.png",
+          "optional_separated_body_png": "WheelLayers/Body/crimson_viper/royal_crimson.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/crimson_viper/royal_crimson/rear.png",
+              "center_px": [
+                318,
+                655
+              ],
+              "radius_px": 139,
+              "draw_top_left": [
+                179,
+                516
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/crimson_viper/royal_crimson/front.png",
+              "center_px": [
+                1090,
+                668
+              ],
+              "radius_px": 134,
+              "draw_top_left": [
+                956,
+                534
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/crimson_viper/royal_crimson.png",
+          "cropped_source_origin_px": [
+            3,
+            56
+          ]
+        },
+        {
+          "id": "plasma_serpent",
+          "name": "Plasma Serpent",
+          "price": 1.99,
+          "currency": "USD",
+          "iap_product_id": "premium.skin.crimson_viper.plasma_serpent",
+          "assembled_png": "Cars/crimson_viper/plasma_serpent.png",
+          "optional_separated_body_png": "WheelLayers/Body/crimson_viper/plasma_serpent.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/crimson_viper/plasma_serpent/rear.png",
+              "center_px": [
+                318,
+                655
+              ],
+              "radius_px": 139,
+              "draw_top_left": [
+                179,
+                516
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/crimson_viper/plasma_serpent/front.png",
+              "center_px": [
+                1090,
+                668
+              ],
+              "radius_px": 134,
+              "draw_top_left": [
+                956,
+                534
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/crimson_viper/plasma_serpent.png",
+          "cropped_source_origin_px": [
+            3,
+            56
+          ]
+        }
+      ],
+      "cropped_canvas_px": [
+        1431,
+        1012
+      ],
+      "cropped_origin_px": [
+        3,
+        56
+      ]
+    },
+    {
+      "id": "thunder_beast",
+      "name": "Thunder Beast",
+      "price_usd": 2.99,
+      "iap_product_id": "premium.car.thunder_beast",
+      "art_provenance": "NEW_HIGH_RES_2026_11_19",
+      "source_resolution": [
+        1448,
+        1086
+      ],
+      "art_style": "world-matched soft cel-shaded, muted color",
+      "skins": [
+        {
+          "id": "default",
+          "name": "Stormbreaker Blue",
+          "price": 0.0,
+          "currency": "free",
+          "iap_product_id": null,
+          "assembled_png": "Cars/thunder_beast/default.png",
+          "optional_separated_body_png": "WheelLayers/Body/thunder_beast/default.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/thunder_beast/default/rear.png",
+              "center_px": [
+                325,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                170,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/thunder_beast/default/front.png",
+              "center_px": [
+                1052,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                897,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/thunder_beast/default.png",
+          "cropped_source_origin_px": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "blackout_beast",
+          "name": "Blackout Beast",
+          "price": 500,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/thunder_beast/blackout_beast.png",
+          "optional_separated_body_png": "WheelLayers/Body/thunder_beast/blackout_beast.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/thunder_beast/blackout_beast/rear.png",
+              "center_px": [
+                325,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                170,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/thunder_beast/blackout_beast/front.png",
+              "center_px": [
+                1052,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                897,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/thunder_beast/blackout_beast.png",
+          "cropped_source_origin_px": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "frozen_thunder",
+          "name": "Frozen Thunder",
+          "price": 1500,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/thunder_beast/frozen_thunder.png",
+          "optional_separated_body_png": "WheelLayers/Body/thunder_beast/frozen_thunder.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/thunder_beast/frozen_thunder/rear.png",
+              "center_px": [
+                325,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                170,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/thunder_beast/frozen_thunder/front.png",
+              "center_px": [
+                1052,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                897,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/thunder_beast/frozen_thunder.png",
+          "cropped_source_origin_px": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "molten_thunder",
+          "name": "Molten Thunder",
+          "price": 4000,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/thunder_beast/molten_thunder.png",
+          "optional_separated_body_png": "WheelLayers/Body/thunder_beast/molten_thunder.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/thunder_beast/molten_thunder/rear.png",
+              "center_px": [
+                325,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                170,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/thunder_beast/molten_thunder/front.png",
+              "center_px": [
+                1052,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                897,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/thunder_beast/molten_thunder.png",
+          "cropped_source_origin_px": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "golden_titan",
+          "name": "Golden Titan",
+          "price": 0.99,
+          "currency": "USD",
+          "iap_product_id": "premium.skin.thunder_beast.golden_titan",
+          "assembled_png": "Cars/thunder_beast/golden_titan.png",
+          "optional_separated_body_png": "WheelLayers/Body/thunder_beast/golden_titan.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/thunder_beast/golden_titan/rear.png",
+              "center_px": [
+                325,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                170,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/thunder_beast/golden_titan/front.png",
+              "center_px": [
+                1052,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                897,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/thunder_beast/golden_titan.png",
+          "cropped_source_origin_px": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "volt_overdrive",
+          "name": "Volt Overdrive",
+          "price": 1.99,
+          "currency": "USD",
+          "iap_product_id": "premium.skin.thunder_beast.volt_overdrive",
+          "assembled_png": "Cars/thunder_beast/volt_overdrive.png",
+          "optional_separated_body_png": "WheelLayers/Body/thunder_beast/volt_overdrive.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/thunder_beast/volt_overdrive/rear.png",
+              "center_px": [
+                325,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                170,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/thunder_beast/volt_overdrive/front.png",
+              "center_px": [
+                1052,
+                760
+              ],
+              "radius_px": 155,
+              "draw_top_left": [
+                897,
+                605
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/thunder_beast/volt_overdrive.png",
+          "cropped_source_origin_px": [
+            5,
+            0
+          ]
+        }
+      ],
+      "cropped_canvas_px": [
+        1435,
+        1084
+      ],
+      "cropped_origin_px": [
+        5,
+        0
+      ]
+    },
+    {
+      "id": "iron_scorpion",
+      "name": "Iron Scorpion",
+      "price_usd": 4.99,
+      "iap_product_id": "premium.car.iron_scorpion",
+      "art_provenance": "NEW_HIGH_RES_2026_11_19",
+      "source_resolution": [
+        1448,
+        1086
+      ],
+      "art_style": "world-matched soft cel-shaded, muted color",
+      "skins": [
+        {
+          "id": "default",
+          "name": "Desert Armor",
+          "price": 0.0,
+          "currency": "free",
+          "iap_product_id": null,
+          "assembled_png": "Cars/iron_scorpion/default.png",
+          "optional_separated_body_png": "WheelLayers/Body/iron_scorpion/default.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/iron_scorpion/default/rear.png",
+              "center_px": [
+                352,
+                770
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                201,
+                619
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/iron_scorpion/default/front.png",
+              "center_px": [
+                1065,
+                765
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                914,
+                614
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/iron_scorpion/default.png",
+          "cropped_source_origin_px": [
+            19,
+            15
+          ]
+        },
+        {
+          "id": "black_scorpion",
+          "name": "Black Scorpion",
+          "price": 500,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/iron_scorpion/black_scorpion.png",
+          "optional_separated_body_png": "WheelLayers/Body/iron_scorpion/black_scorpion.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/iron_scorpion/black_scorpion/rear.png",
+              "center_px": [
+                352,
+                770
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                201,
+                619
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/iron_scorpion/black_scorpion/front.png",
+              "center_px": [
+                1065,
+                765
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                914,
+                614
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/iron_scorpion/black_scorpion.png",
+          "cropped_source_origin_px": [
+            19,
+            15
+          ]
+        },
+        {
+          "id": "arctic_armor",
+          "name": "Arctic Armor",
+          "price": 1500,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/iron_scorpion/arctic_armor.png",
+          "optional_separated_body_png": "WheelLayers/Body/iron_scorpion/arctic_armor.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/iron_scorpion/arctic_armor/rear.png",
+              "center_px": [
+                352,
+                770
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                201,
+                619
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/iron_scorpion/arctic_armor/front.png",
+              "center_px": [
+                1065,
+                765
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                914,
+                614
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/iron_scorpion/arctic_armor.png",
+          "cropped_source_origin_px": [
+            19,
+            15
+          ]
+        },
+        {
+          "id": "venom_strike",
+          "name": "Venom Strike",
+          "price": 4000,
+          "currency": "COIN",
+          "iap_product_id": null,
+          "assembled_png": "Cars/iron_scorpion/venom_strike.png",
+          "optional_separated_body_png": "WheelLayers/Body/iron_scorpion/venom_strike.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/iron_scorpion/venom_strike/rear.png",
+              "center_px": [
+                352,
+                770
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                201,
+                619
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/iron_scorpion/venom_strike/front.png",
+              "center_px": [
+                1065,
+                765
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                914,
+                614
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/iron_scorpion/venom_strike.png",
+          "cropped_source_origin_px": [
+            19,
+            15
+          ]
+        },
+        {
+          "id": "royal_scorpion",
+          "name": "Royal Scorpion",
+          "price": 0.99,
+          "currency": "USD",
+          "iap_product_id": "premium.skin.iron_scorpion.royal_scorpion",
+          "assembled_png": "Cars/iron_scorpion/royal_scorpion.png",
+          "optional_separated_body_png": "WheelLayers/Body/iron_scorpion/royal_scorpion.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/iron_scorpion/royal_scorpion/rear.png",
+              "center_px": [
+                352,
+                770
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                201,
+                619
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/iron_scorpion/royal_scorpion/front.png",
+              "center_px": [
+                1065,
+                765
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                914,
+                614
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/iron_scorpion/royal_scorpion.png",
+          "cropped_source_origin_px": [
+            19,
+            15
+          ]
+        },
+        {
+          "id": "plasma_armor",
+          "name": "Plasma Armor",
+          "price": 1.99,
+          "currency": "USD",
+          "iap_product_id": "premium.skin.iron_scorpion.plasma_armor",
+          "assembled_png": "Cars/iron_scorpion/plasma_armor.png",
+          "optional_separated_body_png": "WheelLayers/Body/iron_scorpion/plasma_armor.png",
+          "wheels": [
+            {
+              "side": "rear",
+              "png": "WheelLayers/Wheels/iron_scorpion/plasma_armor/rear.png",
+              "center_px": [
+                352,
+                770
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                201,
+                619
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "side": "front",
+              "png": "WheelLayers/Wheels/iron_scorpion/plasma_armor/front.png",
+              "center_px": [
+                1065,
+                765
+              ],
+              "radius_px": 151,
+              "draw_top_left": [
+                914,
+                614
+              ],
+              "pivot": [
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "same_pose_pixel_recomposition_error": 0,
+          "recommended_garage_and_safe_game_png": "CroppedFull/iron_scorpion/plasma_armor.png",
+          "cropped_source_origin_px": [
+            19,
+            15
+          ]
+        }
+      ],
+      "cropped_canvas_px": [
+        1429,
+        1028
+      ],
+      "cropped_origin_px": [
+        19,
+        15
+      ]
+    }
+  ]
+}

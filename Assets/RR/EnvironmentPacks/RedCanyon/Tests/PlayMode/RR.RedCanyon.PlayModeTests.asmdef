@@ -1,0 +1,5 @@
+{
+  "name": "RR.RedCanyon.PlayModeTests",
+  "references": ["RenegadeRacing", "RR.CustomEnvironments", "RR.RedCanyon"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

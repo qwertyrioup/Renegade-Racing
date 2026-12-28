@@ -1,0 +1,842 @@
+{
+  "pack": "Red Canyon Run \u2014 Option 2 (selected)",
+  "version": "1.0",
+  "theme": "red_canyon",
+  "target_levels": [
+    19,
+    20,
+    21
+  ],
+  "provenance": "Images generated specifically for this Red Canyon Run environment concept, sliced into individual source sprite PNG files.",
+  "sprites_created": 48,
+  "asset_not_included_because_use_originals": [
+    "cones",
+    "start flag",
+    "finish/arrival flag",
+    "checkpoint signs",
+    "coins",
+    "UI",
+    "rival cars",
+    "audio"
+  ],
+  "source_image": "References/RedCanyon_Original_AssetSheet.png",
+  "assets": [
+    {
+      "asset_id": "mesa_near_left",
+      "file": "Sprites/Background/mesa_near_left.png",
+      "group": "Background",
+      "pixel_size": [
+        415,
+        162
+      ],
+      "source_box": [
+        0,
+        0,
+        426,
+        188
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "mesa_mid_left",
+      "file": "Sprites/Background/mesa_mid_left.png",
+      "group": "Background",
+      "pixel_size": [
+        368,
+        122
+      ],
+      "source_box": [
+        429,
+        0,
+        805,
+        188
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "mesa_mid_central",
+      "file": "Sprites/Background/mesa_mid_central.png",
+      "group": "Background",
+      "pixel_size": [
+        301,
+        88
+      ],
+      "source_box": [
+        806,
+        0,
+        1126,
+        188
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "mesa_far_ridge",
+      "file": "Sprites/Background/mesa_far_ridge.png",
+      "group": "Background",
+      "pixel_size": [
+        233,
+        63
+      ],
+      "source_box": [
+        1124,
+        0,
+        1404,
+        188
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "mesa_far_right",
+      "file": "Sprites/Background/mesa_far_right.png",
+      "group": "Background",
+      "pixel_size": [
+        237,
+        42
+      ],
+      "source_box": [
+        1404,
+        0,
+        1672,
+        188
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "cliff_block_wide",
+      "file": "Sprites/Canyon/cliff_block_wide.png",
+      "group": "Canyon",
+      "pixel_size": [
+        330,
+        188
+      ],
+      "source_box": [
+        0,
+        190,
+        339,
+        388
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "cliff_block_tall",
+      "file": "Sprites/Canyon/cliff_block_tall.png",
+      "group": "Canyon",
+      "pixel_size": [
+        294,
+        190
+      ],
+      "source_box": [
+        342,
+        189,
+        649,
+        390
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "cliff_pillar_wide",
+      "file": "Sprites/Canyon/cliff_pillar_wide.png",
+      "group": "Canyon",
+      "pixel_size": [
+        129,
+        174
+      ],
+      "source_box": [
+        651,
+        190,
+        805,
+        390
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "cliff_pillar_medium",
+      "file": "Sprites/Canyon/cliff_pillar_medium.png",
+      "group": "Canyon",
+      "pixel_size": [
+        89,
+        174
+      ],
+      "source_box": [
+        806,
+        190,
+        906,
+        390
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "cliff_pillar_narrow",
+      "file": "Sprites/Canyon/cliff_pillar_narrow.png",
+      "group": "Canyon",
+      "pixel_size": [
+        59,
+        160
+      ],
+      "source_box": [
+        905,
+        190,
+        983,
+        390
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "natural_arch_bridge",
+      "file": "Sprites/Canyon/natural_arch_bridge.png",
+      "group": "Canyon",
+      "pixel_size": [
+        338,
+        174
+      ],
+      "source_box": [
+        983,
+        190,
+        1329,
+        389
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "balanced_hoodoo",
+      "file": "Sprites/Canyon/balanced_hoodoo.png",
+      "group": "Canyon",
+      "pixel_size": [
+        161,
+        209
+      ],
+      "source_box": [
+        1327,
+        171,
+        1501,
+        392
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "cliff_cluster_right",
+      "file": "Sprites/Canyon/cliff_cluster_right.png",
+      "group": "Canyon",
+      "pixel_size": [
+        139,
+        174
+      ],
+      "source_box": [
+        1499,
+        186,
+        1672,
+        391
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "ground_flat_01",
+      "file": "Sprites/Terrain/ground_flat_01.png",
+      "group": "Terrain",
+      "pixel_size": [
+        211,
+        99
+      ],
+      "source_box": [
+        0,
+        399,
+        224,
+        514
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "ground_flat_02",
+      "file": "Sprites/Terrain/ground_flat_02.png",
+      "group": "Terrain",
+      "pixel_size": [
+        207,
+        101
+      ],
+      "source_box": [
+        221,
+        397,
+        444,
+        516
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "ground_flat_03",
+      "file": "Sprites/Terrain/ground_flat_03.png",
+      "group": "Terrain",
+      "pixel_size": [
+        191,
+        101
+      ],
+      "source_box": [
+        436,
+        397,
+        645,
+        516
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "ground_flat_04",
+      "file": "Sprites/Terrain/ground_flat_04.png",
+      "group": "Terrain",
+      "pixel_size": [
+        171,
+        101
+      ],
+      "source_box": [
+        641,
+        396,
+        829,
+        516
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "ground_smooth_crest",
+      "file": "Sprites/Terrain/ground_smooth_crest.png",
+      "group": "Terrain",
+      "pixel_size": [
+        217,
+        113
+      ],
+      "source_box": [
+        823,
+        390,
+        1059,
+        519
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "ground_smooth_dip",
+      "file": "Sprites/Terrain/ground_smooth_dip.png",
+      "group": "Terrain",
+      "pixel_size": [
+        200,
+        93
+      ],
+      "source_box": [
+        1054,
+        391,
+        1275,
+        519
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "ground_steep_up",
+      "file": "Sprites/Terrain/ground_steep_up.png",
+      "group": "Terrain",
+      "pixel_size": [
+        189,
+        114
+      ],
+      "source_box": [
+        1269,
+        390,
+        1495,
+        521
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "ground_slope_up",
+      "file": "Sprites/Terrain/ground_slope_up.png",
+      "group": "Terrain",
+      "pixel_size": [
+        171,
+        114
+      ],
+      "source_box": [
+        1482,
+        389,
+        1672,
+        522
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "old_wood_bridge",
+      "file": "Sprites/Props/old_wood_bridge.png",
+      "group": "Props",
+      "pixel_size": [
+        606,
+        137
+      ],
+      "source_box": [
+        0,
+        515,
+        641,
+        681
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "broken_sign_double",
+      "file": "Sprites/Props/broken_sign_double.png",
+      "group": "Props",
+      "pixel_size": [
+        150,
+        149
+      ],
+      "source_box": [
+        653,
+        515,
+        898,
+        681
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "broken_sign_split",
+      "file": "Sprites/Props/broken_sign_split.png",
+      "group": "Props",
+      "pixel_size": [
+        154,
+        149
+      ],
+      "source_box": [
+        903,
+        513,
+        1118,
+        681
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "rockfall_warning_sign",
+      "file": "Sprites/Props/rockfall_warning_sign.png",
+      "group": "Props",
+      "pixel_size": [
+        118,
+        154
+      ],
+      "source_box": [
+        1138,
+        513,
+        1329,
+        682
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "cracked_warning_sign",
+      "file": "Sprites/Props/cracked_warning_sign.png",
+      "group": "Props",
+      "pixel_size": [
+        117,
+        154
+      ],
+      "source_box": [
+        1328,
+        513,
+        1521,
+        683
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "dry_tree_large",
+      "file": "Sprites/Vegetation/dry_tree_large.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        163,
+        120
+      ],
+      "source_box": [
+        0,
+        673,
+        211,
+        827
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "dry_tree_small",
+      "file": "Sprites/Vegetation/dry_tree_small.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        105,
+        91
+      ],
+      "source_box": [
+        206,
+        670,
+        353,
+        827
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "desert_grass_gold",
+      "file": "Sprites/Vegetation/desert_grass_gold.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        101,
+        64
+      ],
+      "source_box": [
+        349,
+        665,
+        491,
+        827
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "desert_grass_spike",
+      "file": "Sprites/Vegetation/desert_grass_spike.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        91,
+        64
+      ],
+      "source_box": [
+        474,
+        667,
+        625,
+        829
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "tumbleweed_large",
+      "file": "Sprites/Vegetation/tumbleweed_large.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        105,
+        97
+      ],
+      "source_box": [
+        618,
+        666,
+        773,
+        827
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "tumbleweed_small",
+      "file": "Sprites/Vegetation/tumbleweed_small.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        61,
+        66
+      ],
+      "source_box": [
+        755,
+        682,
+        867,
+        827
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "cactus_tall",
+      "file": "Sprites/Vegetation/cactus_tall.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        100,
+        136
+      ],
+      "source_box": [
+        860,
+        669,
+        1034,
+        828
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "cactus_short",
+      "file": "Sprites/Vegetation/cactus_short.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        77,
+        103
+      ],
+      "source_box": [
+        1003,
+        681,
+        1142,
+        829
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "prickly_pear",
+      "file": "Sprites/Vegetation/prickly_pear.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        92,
+        99
+      ],
+      "source_box": [
+        1111,
+        691,
+        1298,
+        830
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "barrel_cactus_big",
+      "file": "Sprites/Vegetation/barrel_cactus_big.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        87,
+        77
+      ],
+      "source_box": [
+        1282,
+        695,
+        1444,
+        830
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "barrel_cactus_small",
+      "file": "Sprites/Vegetation/barrel_cactus_small.png",
+      "group": "Vegetation",
+      "pixel_size": [
+        65,
+        58
+      ],
+      "source_box": [
+        1416,
+        693,
+        1531,
+        830
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "rocks_large",
+      "file": "Sprites/Rocks/rocks_large.png",
+      "group": "Rocks",
+      "pixel_size": [
+        249,
+        97
+      ],
+      "source_box": [
+        0,
+        821,
+        277,
+        941
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "rocks_medium",
+      "file": "Sprites/Rocks/rocks_medium.png",
+      "group": "Rocks",
+      "pixel_size": [
+        174,
+        76
+      ],
+      "source_box": [
+        265,
+        821,
+        476,
+        941
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "rocks_small",
+      "file": "Sprites/Rocks/rocks_small.png",
+      "group": "Rocks",
+      "pixel_size": [
+        127,
+        45
+      ],
+      "source_box": [
+        465,
+        828,
+        624,
+        941
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "rocks_tiny",
+      "file": "Sprites/Rocks/rocks_tiny.png",
+      "group": "Rocks",
+      "pixel_size": [
+        76,
+        36
+      ],
+      "source_box": [
+        605,
+        831,
+        767,
+        939
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "small_stones_line",
+      "file": "Sprites/Rocks/small_stones_line.png",
+      "group": "Rocks",
+      "pixel_size": [
+        206,
+        26
+      ],
+      "source_box": [
+        755,
+        836,
+        998,
+        937
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "dust_puff_small",
+      "file": "Sprites/FX/dust_puff_small.png",
+      "group": "FX",
+      "pixel_size": [
+        35,
+        24
+      ],
+      "source_box": [
+        1009,
+        838,
+        1087,
+        937
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "dust_puff_medium",
+      "file": "Sprites/FX/dust_puff_medium.png",
+      "group": "FX",
+      "pixel_size": [
+        59,
+        40
+      ],
+      "source_box": [
+        1077,
+        839,
+        1175,
+        938
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "dust_puff_large",
+      "file": "Sprites/FX/dust_puff_large.png",
+      "group": "FX",
+      "pixel_size": [
+        85,
+        52
+      ],
+      "source_box": [
+        1158,
+        832,
+        1290,
+        940
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "dust_cloud_heavy",
+      "file": "Sprites/FX/dust_cloud_heavy.png",
+      "group": "FX",
+      "pixel_size": [
+        126,
+        63
+      ],
+      "source_box": [
+        1268,
+        830,
+        1451,
+        940
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "dust_cloud_trailing",
+      "file": "Sprites/FX/dust_cloud_trailing.png",
+      "group": "FX",
+      "pixel_size": [
+        204,
+        78
+      ],
+      "source_box": [
+        1434,
+        815,
+        1672,
+        941
+      ],
+      "transparency": true,
+      "notes": "Illustrative cutout. Inspect edges and determine tiling/scale before using in Unity."
+    },
+    {
+      "asset_id": "sky_blue_gradient",
+      "file": "Sprites/Background/sky_blue_gradient.png",
+      "group": "Background",
+      "pixel_size": [
+        1024,
+        768
+      ],
+      "transparency": false,
+      "notes": "Seamless uniform horizontal sky gradient; recolor if matching actual Unity camera sky requires adjustment."
+    }
+  ],
+  "notes": [
+    "These sprites are new illustrations, not original game assets.",
+    "Generated sheet transparency may have small edge artifacts; inspect before release.",
+    "Terrain segments are illustrative sprites, not guaranteed seamless tiles.",
+    "LevelConcepts are briefs, not tested runtime scene data.",
+    "Cutouts alpha-cleaned and most inadvertent disconnected source-fragments removed. Inspect remaining bounds and transparent edges before shipping."
+  ]
+}

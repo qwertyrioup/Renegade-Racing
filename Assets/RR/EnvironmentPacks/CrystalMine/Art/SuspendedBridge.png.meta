@@ -1,0 +1,1250 @@
+fileFormatVersion: 2
+guid: cb2a7325abb0a9b4c97c1294fae75b7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 419135709019915481
+    second: SuspendedBridge_0
+  - first:
+      213: 6257776711110807609
+    second: SuspendedBridge_1
+  - first:
+      213: 6471900157612724981
+    second: SuspendedBridge_2
+  - first:
+      213: -6419848917463732899
+    second: SuspendedBridge_3
+  - first:
+      213: -2392414719552018329
+    second: SuspendedBridge_4
+  - first:
+      213: 929810447054645376
+    second: SuspendedBridge_5
+  - first:
+      213: 6992493163575417597
+    second: SuspendedBridge_6
+  - first:
+      213: -4287938384702033393
+    second: SuspendedBridge_7
+  - first:
+      213: 5627915265472048648
+    second: SuspendedBridge_8
+  - first:
+      213: -5131689311966732401
+    second: SuspendedBridge_9
+  - first:
+      213: 3572740562796523453
+    second: SuspendedBridge_10
+  - first:
+      213: 8524181994133647707
+    second: SuspendedBridge_11
+  - first:
+      213: 3223134806142016160
+    second: SuspendedBridge_12
+  - first:
+      213: -2280298252277344807
+    second: SuspendedBridge_13
+  - first:
+      213: -205559982895478404
+    second: SuspendedBridge_14
+  - first:
+      213: 8322578258703418587
+    second: SuspendedBridge_15
+  - first:
+      213: 8555445670920061801
+    second: SuspendedBridge_16
+  - first:
+      213: 1351863606423299091
+    second: SuspendedBridge_17
+  - first:
+      213: 3815257207222689927
+    second: SuspendedBridge_18
+  - first:
+      213: -3749701386906405718
+    second: SuspendedBridge_19
+  - first:
+      213: -4943686047109520042
+    second: SuspendedBridge_20
+  - first:
+      213: 8140275400473226787
+    second: SuspendedBridge_21
+  - first:
+      213: 4481815191920075505
+    second: SuspendedBridge_22
+  - first:
+      213: 4730624890175295492
+    second: SuspendedBridge_23
+  - first:
+      213: 2677637675960537362
+    second: SuspendedBridge_24
+  - first:
+      213: -4029964256532105365
+    second: SuspendedBridge_25
+  - first:
+      213: 5896400913124317570
+    second: SuspendedBridge_26
+  - first:
+      213: 4436674749679076860
+    second: SuspendedBridge_27
+  - first:
+      213: 8474252424681957472
+    second: SuspendedBridge_28
+  - first:
+      213: -3880814114413957741
+    second: SuspendedBridge_29
+  - first:
+      213: -8858087484492048340
+    second: SuspendedBridge_30
+  - first:
+      213: 4761359414875122938
+    second: SuspendedBridge_31
+  - first:
+      213: -77144590131156429
+    second: SuspendedBridge_32
+  - first:
+      213: -2057138474443213988
+    second: SuspendedBridge_33
+  - first:
+      213: 3235891905420940212
+    second: SuspendedBridge_34
+  - first:
+      213: 9144617426425904496
+    second: SuspendedBridge_35
+  - first:
+      213: 509907572859424945
+    second: SuspendedBridge_36
+  - first:
+      213: 3302097682017557775
+    second: SuspendedBridge_37
+  - first:
+      213: 5633893136605779983
+    second: SuspendedBridge_38
+  - first:
+      213: -4590620233087494617
+    second: SuspendedBridge_39
+  - first:
+      213: -3420244261562623159
+    second: SuspendedBridge_40
+  - first:
+      213: 479669212654834945
+    second: SuspendedBridge_41
+  - first:
+      213: -4378740517715661970
+    second: SuspendedBridge_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SuspendedBridge_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 582
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d440d8e4b111d500800000000000000
+      internalID: 419135709019915481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_1
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 570
+        width: 75
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930d87d73c618d650800000000000000
+      internalID: 6257776711110807609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_2
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 514
+        width: 53
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f21d4c57eec0d950800000000000000
+      internalID: 6471900157612724981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_3
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 570
+        width: 206
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5de5e26c6d18e6a0800000000000000
+      internalID: -6419848917463732899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_4
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 566
+        width: 140
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768afa5fc7f6cced0800000000000000
+      internalID: -2392414719552018329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_5
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 539
+        width: 156
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088a32ddca957ec00800000000000000
+      internalID: 929810447054645376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_6
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 530
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa92450c735a0160800000000000000
+      internalID: 6992493163575417597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_7
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 529
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02b211f1ce2e74c0800000000000000
+      internalID: -4287938384702033393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_8
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 466
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ea570bd1f5a1e40800000000000000
+      internalID: 5627915265472048648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_9
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 127
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fdd8672c398c8b0800000000000000
+      internalID: -5131689311966732401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_10
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 128
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfad18dc9ce49130800000000000000
+      internalID: 3572740562796523453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_11
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 130
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51fd115c5afb4670800000000000000
+      internalID: 8524181994133647707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_12
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 134
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aada4f7700eabc20800000000000000
+      internalID: 3223134806142016160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_13
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 129
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5901332d0ca50e0800000000000000
+      internalID: -2280298252277344807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_14
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 136
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79ca7fd844b52df0800000000000000
+      internalID: -205559982895478404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_15
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd40865d4dcbf7370800000000000000
+      internalID: 8322578258703418587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_16
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 95
+        width: 59
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963085e428c0bb670800000000000000
+      internalID: 8555445670920061801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_17
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 128
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314a3ad99c8c2c210800000000000000
+      internalID: 1351863606423299091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_18
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 122
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780e143473482f430800000000000000
+      internalID: 3815257207222689927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_19
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 111
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa477a3947266fbc0800000000000000
+      internalID: -3749701386906405718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_20
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 114
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6556bf0abbf746bb0800000000000000
+      internalID: -4943686047109520042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_21
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 120
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eae03095118f070800000000000000
+      internalID: 8140275400473226787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_22
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 114
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2685fdb2b923e30800000000000000
+      internalID: 4481815191920075505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_23
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 112
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4001580164e86a140800000000000000
+      internalID: 4730624890175295492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_24
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 114
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21194d09741e82520800000000000000
+      internalID: 2677637675960537362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_25
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 112
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67f1ef3cd0b218c0800000000000000
+      internalID: -4029964256532105365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_26
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 115
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2895018d36934d150800000000000000
+      internalID: 5896400913124317570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_27
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 99
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf50196ad2c329d30800000000000000
+      internalID: 4436674749679076860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_28
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 114
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06829268ea79a9570800000000000000
+      internalID: 8474252424681957472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_29
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 112
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39da807df14942ac0800000000000000
+      internalID: -3880814114413957741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_30
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 114
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2894817d50c11580800000000000000
+      internalID: -8858087484492048340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_31
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 95
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afce79b392fb31240800000000000000
+      internalID: 4761359414875122938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_32
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 97
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33aa3ec676dedeef0800000000000000
+      internalID: -77144590131156429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_33
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 101
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53f509e4739373e0800000000000000
+      internalID: -2057138474443213988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_34
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 96
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b35d222b8238ec20800000000000000
+      internalID: 3235891905420940212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_35
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 95
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d76fc591538ee70800000000000000
+      internalID: 9144617426425904496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_36
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 87
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b051946c3e831700800000000000000
+      internalID: 509907572859424945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_37
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 94
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d1c46b85863dd20800000000000000
+      internalID: 3302097682017557775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_38
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 97
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0816e545fb9f2e40800000000000000
+      internalID: 5633893136605779983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_39
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 79
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726591c5837da40c0800000000000000
+      internalID: -4590620233087494617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_40
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 79
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bdd7027f9d880d0800000000000000
+      internalID: -3420244261562623159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_41
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 87
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1059bf58b9028a600800000000000000
+      internalID: 479669212654834945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuspendedBridge_42
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 79
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ba2fdd2b69b33c0800000000000000
+      internalID: -4378740517715661970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SuspendedBridge_0: 419135709019915481
+      SuspendedBridge_1: 6257776711110807609
+      SuspendedBridge_10: 3572740562796523453
+      SuspendedBridge_11: 8524181994133647707
+      SuspendedBridge_12: 3223134806142016160
+      SuspendedBridge_13: -2280298252277344807
+      SuspendedBridge_14: -205559982895478404
+      SuspendedBridge_15: 8322578258703418587
+      SuspendedBridge_16: 8555445670920061801
+      SuspendedBridge_17: 1351863606423299091
+      SuspendedBridge_18: 3815257207222689927
+      SuspendedBridge_19: -3749701386906405718
+      SuspendedBridge_2: 6471900157612724981
+      SuspendedBridge_20: -4943686047109520042
+      SuspendedBridge_21: 8140275400473226787
+      SuspendedBridge_22: 4481815191920075505
+      SuspendedBridge_23: 4730624890175295492
+      SuspendedBridge_24: 2677637675960537362
+      SuspendedBridge_25: -4029964256532105365
+      SuspendedBridge_26: 5896400913124317570
+      SuspendedBridge_27: 4436674749679076860
+      SuspendedBridge_28: 8474252424681957472
+      SuspendedBridge_29: -3880814114413957741
+      SuspendedBridge_3: -6419848917463732899
+      SuspendedBridge_30: -8858087484492048340
+      SuspendedBridge_31: 4761359414875122938
+      SuspendedBridge_32: -77144590131156429
+      SuspendedBridge_33: -2057138474443213988
+      SuspendedBridge_34: 3235891905420940212
+      SuspendedBridge_35: 9144617426425904496
+      SuspendedBridge_36: 509907572859424945
+      SuspendedBridge_37: 3302097682017557775
+      SuspendedBridge_38: 5633893136605779983
+      SuspendedBridge_39: -4590620233087494617
+      SuspendedBridge_4: -2392414719552018329
+      SuspendedBridge_40: -3420244261562623159
+      SuspendedBridge_41: 479669212654834945
+      SuspendedBridge_42: -4378740517715661970
+      SuspendedBridge_5: 929810447054645376
+      SuspendedBridge_6: 6992493163575417597
+      SuspendedBridge_7: -4287938384702033393
+      SuspendedBridge_8: 5627915265472048648
+      SuspendedBridge_9: -5131689311966732401
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

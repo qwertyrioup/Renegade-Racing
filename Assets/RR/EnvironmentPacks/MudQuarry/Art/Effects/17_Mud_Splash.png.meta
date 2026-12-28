@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: cfbd41a510448ac488cb13f0a7f0f7e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6544611543193847071
+    second: 17_Mud_Splash_0
+  - first:
+      213: -7809670936023747086
+    second: 17_Mud_Splash_1
+  - first:
+      213: -6677706169201519155
+    second: 17_Mud_Splash_2
+  - first:
+      213: -6326892768633678209
+    second: 17_Mud_Splash_3
+  - first:
+      213: -4830465619589355502
+    second: 17_Mud_Splash_4
+  - first:
+      213: -8495923122568572294
+    second: 17_Mud_Splash_5
+  - first:
+      213: 2585949794929530481
+    second: 17_Mud_Splash_6
+  - first:
+      213: 488618449716050143
+    second: 17_Mud_Splash_7
+  - first:
+      213: -2898619710626386132
+    second: 17_Mud_Splash_8
+  - first:
+      213: -8409780826263129847
+    second: 17_Mud_Splash_9
+  - first:
+      213: -8567034003515017755
+    second: 17_Mud_Splash_10
+  - first:
+      213: -2578438263189289409
+    second: 17_Mud_Splash_11
+  - first:
+      213: 329221398010398027
+    second: 17_Mud_Splash_12
+  - first:
+      213: -374677185095203376
+    second: 17_Mud_Splash_13
+  - first:
+      213: -4345124472772442029
+    second: 17_Mud_Splash_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 17_Mud_Splash_0
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 902
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea720fe97edc25a0800000000000000
+      internalID: -6544611543193847071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_1
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 908
+        width: 26
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5bc9d39a97e9390800000000000000
+      internalID: -7809670936023747086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_2
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 902
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc51f4e7e950453a0800000000000000
+      internalID: -6677706169201519155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_3
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 839
+        width: 11
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f761a995c8c5238a0800000000000000
+      internalID: -6326892768633678209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_4
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 752
+        width: 78
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218a3a4ac1db6fcb0800000000000000
+      internalID: -4830465619589355502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_5
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 851
+        width: 12
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72d540feea681a80800000000000000
+      internalID: -8495923122568572294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_6
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 764
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176d4c533a323e320800000000000000
+      internalID: 2585949794929530481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_7
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 770
+        width: 31
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8f60624ebe7c600800000000000000
+      internalID: 488618449716050143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_8
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 764
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f2b211bb806c7d0800000000000000
+      internalID: -2898619710626386132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_9
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 674
+        width: 87
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901f1bb35e47a4b80800000000000000
+      internalID: -8409780826263129847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_10
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 756
+        width: 11
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e57bc1c6f7cb1980800000000000000
+      internalID: -8567034003515017755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_11
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 1327
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36c35f8f0c873cd0800000000000000
+      internalID: -2578438263189289409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_12
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 395
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b450ed00e11a19400800000000000000
+      internalID: 329221398010398027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_13
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 406
+        width: 7
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d505f4d511eccaf0800000000000000
+      internalID: -374677185095203376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Mud_Splash_14
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 89
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358ca8f305403b3c0800000000000000
+      internalID: -4345124472772442029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      17_Mud_Splash_0: -6544611543193847071
+      17_Mud_Splash_1: -7809670936023747086
+      17_Mud_Splash_10: -8567034003515017755
+      17_Mud_Splash_11: -2578438263189289409
+      17_Mud_Splash_12: 329221398010398027
+      17_Mud_Splash_13: -374677185095203376
+      17_Mud_Splash_14: -4345124472772442029
+      17_Mud_Splash_2: -6677706169201519155
+      17_Mud_Splash_3: -6326892768633678209
+      17_Mud_Splash_4: -4830465619589355502
+      17_Mud_Splash_5: -8495923122568572294
+      17_Mud_Splash_6: 2585949794929530481
+      17_Mud_Splash_7: 488618449716050143
+      17_Mud_Splash_8: -2898619710626386132
+      17_Mud_Splash_9: -8409780826263129847
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

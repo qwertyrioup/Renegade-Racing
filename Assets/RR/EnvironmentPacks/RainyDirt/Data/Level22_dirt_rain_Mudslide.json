@@ -1,0 +1,396 @@
+{
+  "schema_version": "rr_custom_environment_level_v2_concept",
+  "level_number": 22,
+  "level_id": "Level22_Mudslide",
+  "display_name": "Mudslide",
+  "biome": "dirt_rain",
+  "difficulty": "medium",
+  "pattern_name": "repeated small muddy dips around broad modest hills",
+  "design_intent": "Rainy dirt introduction: broken puddle lanes and moderate ruts, with full rain atmosphere but no mandatory physics penalties.",
+  "status": "DESIGN_ONLY_not_tested_in_Unity",
+  "is_additive_new_scene": true,
+  "target_scene": "Assets/RR/Scenes/Custom/Level22_Mudslide.unity",
+  "shared_art_root": "Art/dirt_rain/",
+  "concept_reference": "References/dirt_rain/RainyDirt01_level_concept.png",
+  "terrain": {
+    "ground_type": "deep_wet_mud",
+    "track_length_meters_approx": 340,
+    "sample_step_meters_proposed": 0.33,
+    "interpolation_proposed": "monotonic_piecewise_cubic_or_existing_project_spline_with_no_overshoot",
+    "continuous_ground_profile": true,
+    "knots": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 13,
+        "y": 0
+      },
+      {
+        "x": 26,
+        "y": -0.8
+      },
+      {
+        "x": 39,
+        "y": -2.3
+      },
+      {
+        "x": 52,
+        "y": -1.4
+      },
+      {
+        "x": 65,
+        "y": 1.3
+      },
+      {
+        "x": 78,
+        "y": 3.0
+      },
+      {
+        "x": 91,
+        "y": 1.9
+      },
+      {
+        "x": 104,
+        "y": -1.2
+      },
+      {
+        "x": 117,
+        "y": -2.7
+      },
+      {
+        "x": 130,
+        "y": -1.6
+      },
+      {
+        "x": 143,
+        "y": 1.0
+      },
+      {
+        "x": 156,
+        "y": 2.6
+      },
+      {
+        "x": 169,
+        "y": 1.1
+      },
+      {
+        "x": 182,
+        "y": -0.8
+      },
+      {
+        "x": 195,
+        "y": -1.9
+      },
+      {
+        "x": 208,
+        "y": -0.4
+      },
+      {
+        "x": 221,
+        "y": 2.7
+      },
+      {
+        "x": 234,
+        "y": 4.6
+      },
+      {
+        "x": 247,
+        "y": 2.6
+      },
+      {
+        "x": 260,
+        "y": -0.9
+      },
+      {
+        "x": 273,
+        "y": -2.1
+      },
+      {
+        "x": 286,
+        "y": 0.1
+      },
+      {
+        "x": 299,
+        "y": 2.0
+      },
+      {
+        "x": 312,
+        "y": 1.3
+      },
+      {
+        "x": 326,
+        "y": 0
+      },
+      {
+        "x": 340,
+        "y": 0
+      }
+    ],
+    "note": "World unit is assumed to approximate 1 meter only for initial design; Codex must reconcile with current scene/collider scale."
+  },
+  "start": {
+    "x": 8,
+    "spawn_on_terrain_with_vehicle_clearance": true
+  },
+  "finish": {
+    "x": 331,
+    "trigger_only": true
+  },
+  "checkpoints": [
+    {
+      "id": "cp1",
+      "x": 109,
+      "activation": "crossing_trigger"
+    },
+    {
+      "id": "cp2",
+      "x": 225,
+      "activation": "crossing_trigger"
+    }
+  ],
+  "coins": [
+    {
+      "x": 19,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 30,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 42,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 58,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 68,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 80,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 95,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 106,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 121,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 132,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 147,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 157,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 171,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 185,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 197,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 210,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 222,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 233,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 248,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 260,
+      "height_above_ground_m_proposed": 1.35
+    },
+    {
+      "x": 272,
+      "height_above_ground_m_proposed": 1.45
+    },
+    {
+      "x": 284,
+      "height_above_ground_m_proposed": 1.7
+    },
+    {
+      "x": 299,
+      "height_above_ground_m_proposed": 2.0
+    },
+    {
+      "x": 311,
+      "height_above_ground_m_proposed": 1.65
+    },
+    {
+      "x": 324,
+      "height_above_ground_m_proposed": 1.35
+    }
+  ],
+  "course_landmarks": [
+    {
+      "id": "first_mud_trough",
+      "from_x": 26,
+      "to_x": 52
+    },
+    {
+      "id": "gentle_wet_hill",
+      "from_x": 65,
+      "to_x": 104
+    },
+    {
+      "id": "second_mud_trough",
+      "from_x": 104,
+      "to_x": 130
+    },
+    {
+      "id": "ridge",
+      "from_x": 221,
+      "to_x": 260
+    },
+    {
+      "id": "finish_splash",
+      "from_x": 264,
+      "to_x": 299
+    }
+  ],
+  "decorations": [
+    {
+      "asset_id": "slippery_warning",
+      "x": 20,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 39,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "broken_fence",
+      "x": 69,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wet_rocks",
+      "x": 87,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 117,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wet_grass",
+      "x": 161,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "slippery_warning",
+      "x": 189,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "wet_barrel",
+      "x": 218,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "muddy_puddle",
+      "x": 273,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "broken_fence",
+      "x": 295,
+      "collision": "none_until_individually_tested"
+    },
+    {
+      "asset_id": "finish_banner",
+      "x": 332,
+      "collision": "none_until_individually_tested"
+    }
+  ],
+  "weather": {
+    "rain": "heavy",
+    "storm_intensity": 0.65,
+    "fog_intensity": 0.2,
+    "lightning": "none",
+    "sky": "storm_overcast",
+    "surface_grip_multiplier_proposed": 0.92
+  },
+  "puddles": [
+    {
+      "from_x": 30,
+      "to_x": 49,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    },
+    {
+      "from_x": 108,
+      "to_x": 125,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    },
+    {
+      "from_x": 189,
+      "to_x": 202,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    },
+    {
+      "from_x": 264,
+      "to_x": 280,
+      "surface_effect": "visual_only_initially",
+      "spawn_splashes": true
+    }
+  ],
+  "physics_guards": {
+    "no_changes_to_shared_vehicle_code": true,
+    "wet_surface_friction": "OFF_by_default_until_scene_isolated_tests",
+    "no_invisible_blocking_props": true,
+    "no_collision_gaps_without_tested_vehicle_speeds": true,
+    "rough_track_surface": "art_and_particles_not_wheel_snagging_small_collision_teeth",
+    "no_global_physics_material_changes": true
+  },
+  "rivals": {
+    "reuse_level_1_replays": false,
+    "requires_new_per_level_recordings_or_safe_adaptive_AI": true,
+    "rival_count": "match_existing_game_scaling_only_after_test"
+  },
+  "testing_requirements": [
+    "No full-height rain overlay on HUD",
+    "Puddles must be nonblocking",
+    "Surface grip stays default until isolated per-scene tests",
+    "Vehicle can reach finish with starter car and all available original vehicles",
+    "Real ground collision profile matches visible track edge",
+    "Start, checkpoints, coins and finish trigger once",
+    "No edits to scenes or recorded AI of levels 01–18",
+    "Android device/profile visual and frame-rate test"
+  ]
+}

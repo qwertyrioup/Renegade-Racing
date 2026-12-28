@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "status": "UI_DESIGN_PLAN_NOT_ALREADY_IMPLEMENTED",
+  "branding": {
+    "studio_name": null,
+    "show_branding": false,
+    "name_unconfirmed": true
+  },
+  "currency": {
+    "soft": "COIN",
+    "real_money": "use_google_play_store_localized_price"
+  },
+  "design_goals": [
+    "portrait or landscape according to current Unity project; determine existing orientation",
+    "consistent with existing game art",
+    "controller/mouse/touch support",
+    "clear ownership state",
+    "no fake or placeholder premium assets"
+  ],
+  "screens": [
+    {
+      "id": "main_menu",
+      "title": "Main Menu",
+      "navigation": [
+        "Play",
+        "Garage",
+        "Store",
+        "Settings"
+      ],
+      "widgets": [
+        "current selected car preview if already supported",
+        "coin balance",
+        "garage/store entry",
+        "play last unlocked level"
+      ],
+      "warnings": [
+        "Do not override existing main menu without first inspecting it"
+      ]
+    },
+    {
+      "id": "garage",
+      "title": "Garage",
+      "navigation": [
+        "Main Menu",
+        "Store",
+        "Skins",
+        "Upgrades",
+        "Play"
+      ],
+      "widgets": [
+        "22 car carousel: All / Original / Premium",
+        "car 2D preview and sprite provenance",
+        "real owned/locked state",
+        "equip button",
+        "stats in comparable units",
+        "tabs Cars, Skins, Upgrades",
+        "coin wallet",
+        "use only existing original car sprites and verified premium art"
+      ],
+      "state": "selection persists to existing race initialization"
+    },
+    {
+      "id": "default_car_store",
+      "title": "Original Car Store",
+      "navigation": [
+        "Garage",
+        "Premium Car Store",
+        "Skins"
+      ],
+      "widgets": [
+        "12 original cars with proposed coin price",
+        "starter Morris free",
+        "coin wallet and cost",
+        "insufficient coins state",
+        "permanent ownership",
+        "buy to garage"
+      ]
+    },
+    {
+      "id": "premium_car_store",
+      "title": "Premium Car Store",
+      "navigation": [
+        "Garage",
+        "Default Car Store",
+        "Premium Bundle",
+        "Skins"
+      ],
+      "widgets": [
+        "10 premium cars with localized real-money price",
+        "rarity and stats",
+        "Google Play purchase flow",
+        "bundle for $24.99 reference price",
+        "owned badge",
+        "restore purchase option"
+      ],
+      "warnings": [
+        "Use verified entitlements",
+        "Do not enable purchase until Play Console product ready"
+      ]
+    },
+    {
+      "id": "skins_store",
+      "title": "Skins",
+      "navigation": [
+        "Garage",
+        "Default Car Store",
+        "Premium Car Store"
+      ],
+      "widgets": [
+        "six skins per car",
+        "default owned with car",
+        "500/1500/4000 coins",
+        "0.99/1.99 USD paid tiers",
+        "equipped/owned/locked state",
+        "no stats changes"
+      ],
+      "rules": [
+        "Cannot buy skin before owning vehicle",
+        "No fake art previews for missing images",
+        "Bundle cars do not automatically include paid skins"
+      ]
+    },
+    {
+      "id": "upgrades",
+      "title": "Car Upgrades",
+      "navigation": [
+        "Garage",
+        "Store"
+      ],
+      "widgets": [
+        "per-car engine/acceleration/grip/turbo upgrade bars",
+        "target level 1–5 coin price",
+        "before/after text",
+        "disabled unsupported upgrades",
+        "insufficient coins state"
+      ],
+      "rules": [
+        "Upgrade plan is new proposal, not agreed",
+        "feature initially disabled until physics regression tests pass"
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "navigation": [
+        "Main Menu"
+      ],
+      "widgets": [
+        "audio volume",
+        "graphics quality",
+        "controls options",
+        "restore purchases",
+        "legal/privacy links as needed"
+      ]
+    }
+  ],
+  "purchase_guards": [
+    "client never self-grants premium entitlements",
+    "repeated payment callbacks are idempotent",
+    "restore ownership",
+    "persist correctly",
+    "receipt/order verification before premium entitlement",
+    "handle cancellations and network failures"
+  ],
+  "explicitly_reuse": [
+    "current UI component libraries if present",
+    "current selected vehicle and spawn flow",
+    "current race scene loading",
+    "current start/finish flags",
+    "current cones",
+    "current existing collectibles",
+    "current save data"
+  ]
+}

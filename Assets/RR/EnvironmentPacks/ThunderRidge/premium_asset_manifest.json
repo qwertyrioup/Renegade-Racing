@@ -1,0 +1,229 @@
+{
+  "source": "ThunderRidge_Premium_Import\\ThunderRidge_PremiumAssetPack_v2\\Art\\ThunderRidge_Storm_SpriteSheet.png",
+  "slices": {
+    "storm_mountains": [
+      21,
+      173,
+      612,
+      297
+    ],
+    "storm_mountains_mid": [
+      641,
+      194,
+      1030,
+      297
+    ],
+    "storm_mountains_far": [
+      1060,
+      211,
+      1433,
+      297
+    ],
+    "storm_cloud": [
+      289,
+      0,
+      751,
+      135
+    ],
+    "storm_cloud_wide": [
+      700,
+      0,
+      972,
+      108
+    ],
+    "pine_large": [
+      3,
+      751,
+      126,
+      929
+    ],
+    "pine_medium": [
+      120,
+      767,
+      213,
+      929
+    ],
+    "pine_small": [
+      205,
+      802,
+      279,
+      927
+    ],
+    "dead_tree": [
+      280,
+      759,
+      422,
+      926
+    ],
+    "dead_tree_small": [
+      421,
+      800,
+      509,
+      925
+    ],
+    "bush": [
+      515,
+      798,
+      677,
+      913
+    ],
+    "grass": [
+      768,
+      807,
+      887,
+      869
+    ],
+    "mossy_rocks": [
+      885,
+      777,
+      1034,
+      903
+    ],
+    "rocks_large": [
+      885,
+      777,
+      1034,
+      903
+    ],
+    "rocks_medium": [
+      1037,
+      783,
+      1134,
+      851
+    ],
+    "rocks_small": [
+      1139,
+      801,
+      1225,
+      852
+    ],
+    "watchtower": [
+      1206,
+      579,
+      1448,
+      932
+    ],
+    "broken_fence": [
+      211,
+      974,
+      344,
+      1057
+    ],
+    "fence": [
+      9,
+      972,
+      211,
+      1065
+    ],
+    "bridge_fascia": [
+      900,
+      499,
+      1080,
+      516
+    ],
+    "wood_bridge": [
+      783,
+      449,
+      1199,
+      593
+    ],
+    "wood_ramp": [
+      8,
+      579,
+      276,
+      678
+    ],
+    "wood_ramp_steep": [
+      285,
+      605,
+      454,
+      679
+    ],
+    "puddle_large": [
+      5,
+      695,
+      202,
+      753
+    ],
+    "puddle_small": [
+      211,
+      696,
+      355,
+      753
+    ],
+    "mud_splash": [
+      530,
+      694,
+      650,
+      762
+    ],
+    "mud_splash_small": [
+      651,
+      699,
+      743,
+      764
+    ],
+    "water_splash": [
+      530,
+      694,
+      650,
+      762
+    ],
+    "mud_ruts": [
+      668,
+      610,
+      837,
+      679
+    ],
+    "wet_ground": [
+      476,
+      611,
+      651,
+      677
+    ],
+    "mud_stones": [
+      850,
+      608,
+      1020,
+      680
+    ],
+    "slippery_sign": [
+      662,
+      930,
+      754,
+      1067
+    ],
+    "arrow_sign": [
+      758,
+      932,
+      855,
+      1066
+    ],
+    "barrel_red": [
+      1007,
+      962,
+      1083,
+      1066
+    ],
+    "barrel_rust": [
+      1094,
+      965,
+      1166,
+      1068
+    ],
+    "logs": [
+      1176,
+      975,
+      1313,
+      1054
+    ],
+    "cliff_mud": [
+      177,
+      451,
+      434,
+      585
+    ]
+  },
+  "reused_ground_source": "Assets/RR/Art/Textures/mud.png",
+  "note": "RGB canvas keyed; supplied artwork only. Sky is a palette gradient; original seamless soil is copied and darkened locally; no replacement gameplay assets."
+}
